@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24T07:35:26.879853+00:00",
+  "updated": "2026-12-03T05:59:28.120422+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "Dando clases de mates ha facturado millones | Antonio Barbeito - Mundo Estudiante",
+      "show": "SeedRocket Podcast",
+      "lang": "ES",
+      "why": "Antonio Barbeito cuenta cómo rescató la academia de su padre al borde de la quiebra y la llevó a unos 4 millones al año sin inversores: captación de alumnos, competencia con colegios y plataformas, y uso de la IA en la enseñanza.",
+      "tool": "20_unit_economics_cac_ltv_y_margen",
+      "url": "https://www.youtube.com/watch?v=fWZybQL2_6c",
+      "published": "2026-12-03T05:59:28.120422+00:00",
+      "added": "2026-12-03"
+    },
     {
       "title": "Lanzó una API en un fin de semana y llegó a 5M€ de ARR en 13 meses",
       "show": "Itnig Podcast",

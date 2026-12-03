@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-03",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -380,7 +380,7 @@
       "amount": "De 2.000 a 5.000 € según perfil (2.000 € general), más 500 € si emprende una mujer y 1.000 € en municipios de menos de 5.000 habitantes",
       "for": "Personas desempleadas inscritas como demandantes de empleo que se den de alta como autónomas con domicilio fiscal en Navarra entre el 13 de octubre de 2025 y el 15 de noviembre de 2026. Hay que pedirla en el mes siguiente al alta y mantener la actividad 18 meses. El plazo termina en todo caso el 30 de noviembre de 2026.",
       "deadline": "2026-11-30",
-      "status": "abierta",
+      "status": "cerrada",
       "url": "https://www.navarra.es/es/tramites/on/-/line/Subvenciones-para-la-promocion-del-empleo-autonomo",
       "sources": [
         [
@@ -463,6 +463,136 @@
       ],
       "tool": "14_plan_negocio",
       "checked": "2026-11-24"
+    },
+    {
+      "name": "Ayudas al autoempleo 2026-2027: Programa I, establecimiento como autónomo",
+      "org": "Junta de Extremadura (SEXPE)",
+      "scope": "Extremadura",
+      "type": "Subvención",
+      "amount": "De 6.000 a 9.000 € según perfil (9.000 € mujeres), con 1.000 € más en municipios de menos de 5.000 habitantes y suplementos por relevo generacional",
+      "for": "Personas desempleadas de 18 años o más, inscritas como demandantes de empleo, que se den de alta como autónomas y trabajen en Extremadura. Hace falta un plan de empresa al darse de alta (salvo excepciones) y pedir la ayuda en los 5 meses siguientes al inicio de la actividad. Convocatoria: Resolución de 28/09/2026.",
+      "deadline": "2027-10-11",
+      "status": "abierta",
+      "url": "https://www.juntaex.es/es/w/6443",
+      "sources": [
+        [
+          "Junta de Extremadura: Ayudas al autoempleo 2026-27",
+          "https://www.juntaex.es/es/w/6443"
+        ],
+        [
+          "Junta de Extremadura: el DOE publica la convocatoria",
+          "https://www.juntaex.es/w/el-doe-publica-la-convocatoria-de-ayudas-al-empleo-autonomo-con-seis-programas-de-apoyo-al-inicio-y-mantenimiento-de-actividades-por-cuenta-propia"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Subvención para el fomento del empleo autónomo (SEF)",
+      "org": "Servicio Regional de Empleo y Formación (SEF), Región de Murcia",
+      "scope": "Murcia",
+      "type": "Subvención",
+      "amount": "Pago único de entre 6.000 y 9.000 € según sexo, edad y colectivo, con un 10 % más para víctimas de violencia de género",
+      "for": "Personas desempleadas inscritas en el SEF de colectivos prioritarios (mujeres, hombres menores de 30 o de 45 años o más, parados de larga duración, personas con discapacidad o en exclusión, perceptores del IMV) que se den de alta como autónomas a tiempo completo con domicilio fiscal en Murcia, sin haber estado en el RETA los 12 meses anteriores. Deben invertir al menos 2.500 € y mantener la actividad dos años. Se pide en los 2 meses siguientes al alta.",
+      "deadline": null,
+      "status": "permanente",
+      "url": "https://sede.carm.es/web/procedimiento/2097",
+      "sources": [
+        [
+          "Sede electrónica CARM, procedimiento 2097",
+          "https://sede.carm.es/web/procedimiento/2097"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Préstamo ICF Avalis para pymes y autónomos",
+      "org": "Institut Català de Finances (ICF) y Avalis de Catalunya",
+      "scope": "Cataluña",
+      "type": "Préstamo",
+      "amount": "De 25.000 a 250.000 € a Euríbor 12 meses + 1,50 %, hasta 5 años para circulante o 10 para inversión, con carencia opcional y aval del 100 % de Avalis",
+      "for": "Pymes y personas autónomas con sede social u operativa en Cataluña que necesiten financiar inversión o circulante. La ficha no aclara si admite empresas recién creadas, así que conviene consultarlo antes. Se solicita en el Espai Client del ICF.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://integracio.icf.gencat.cat/en/prestecs/pimes/icf-avalis-pimes-autonoms",
+      "sources": [
+        [
+          "ICF: ficha del préstamo ICF Avalis",
+          "https://integracio.icf.gencat.cat/en/prestecs/pimes/icf-avalis-pimes-autonoms"
+        ]
+      ],
+      "tool": "18_mapa_de_financiacion",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Programa I de promoción del empleo autónomo 2026",
+      "org": "Xunta de Galicia (Consellería de Emprego, Comercio e Emigración)",
+      "scope": "Galicia",
+      "type": "Subvención",
+      "amount": "Inicio de actividad: 2.000 € en general o 4.000 € para colectivos prioritarios, con incrementos del 15 % hasta 7.000 €, más una línea compatible equivalente a 12 meses de cuota reducida (960 €)",
+      "for": "Personas desempleadas que se establezcan como autónomas en Galicia. La cuantía de 4.000 € es para menores de 30 años, mayores de 52, parados de larga duración, personas con discapacidad o en riesgo de exclusión, emigrantes retornados y personas extranjeras. Procedimiento TR341D. Suele convocarse a principios de año.",
+      "deadline": "2026-09-30",
+      "status": "cerrada",
+      "url": "https://www.xunta.gal/gl/notas-de-prensa/-/nova/024526/xunta-aposta-polas-persoas-autonomas-cunha-nova-convocatoria-das-axudas-para",
+      "sources": [
+        [
+          "Xunta de Galicia, nota de prensa (15/05/2026)",
+          "https://www.xunta.gal/gl/notas-de-prensa/-/nova/024526/xunta-aposta-polas-persoas-autonomas-cunha-nova-convocatoria-das-axudas-para"
+        ],
+        [
+          "Orden de 30/12/2025, DOG nº 23 de 04/02/2026 (copia del Concello de Arteixo)",
+          "https://arteixo.org/wp-content/uploads/2026/02/Programas-de-axudas-autonomos.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Ayuda al fomento del empleo autónomo 2026",
+      "org": "Principado de Asturias (Consejería de Ciencia, Industria y Empleo)",
+      "scope": "Asturias",
+      "type": "Subvención",
+      "amount": "Pago único de 3.400, 3.800, 4.200 o 4.600 € según la situación demográfica del concejo del domicilio fiscal",
+      "for": "Personas que se dieron de alta como autónomas entre el 1 de enero y el 31 de diciembre de 2025 estando desempleadas e inscritas en una oficina de empleo de Asturias, con domicilio fiscal en Asturias y compromiso de mantener la actividad dos años. La próxima convocatoria cubrirá previsiblemente las altas de 2026.",
+      "deadline": "2026-06-19",
+      "status": "cerrada",
+      "url": "https://www.idepa.es/detalle-ayuda/-/asset_publisher/EorU9gEBOv3g/content/ayudas-al-fomento-del-empleo-autonomo",
+      "sources": [
+        [
+          "IDEPA: ficha de la ayuda",
+          "https://www.idepa.es/detalle-ayuda/-/asset_publisher/EorU9gEBOv3g/content/ayudas-al-fomento-del-empleo-autonomo"
+        ],
+        [
+          "Asturias Emprende",
+          "https://asturiasemprende.es/ayudas/ayuda-al-fomento-del-empleo-autonomo/"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Autoempleo: establecimiento y tarifa plana de personas autónomas 2026",
+      "org": "Junta de Comunidades de Castilla-La Mancha (Consejería de Economía, Empresas y Empleo)",
+      "scope": "Castilla-La Mancha",
+      "type": "Subvención",
+      "amount": "3.000 € por establecerse como autónomo (ampliable en zonas despobladas o prioritarias), 960 € por tarifa plana y 2.000 € por consolidación, con un crédito total de 22 millones",
+      "for": "Personas desempleadas que se den de alta como autónomas en Castilla-La Mancha, incluidas socias únicas de SLU y personas en comunidades de bienes o sociedades civiles. La convocatoria 2026 cubría altas del 1 de julio de 2025 al 30 de junio de 2026 (Decreto 25/2025, DOCM de 08/01/2026).",
+      "deadline": "2026-07-15",
+      "status": "cerrada",
+      "url": "https://fondosestructurales.castillalamancha.es/sites/default/files/2026-05/FW_01-4a.06-2025-00539.pdf",
+      "sources": [
+        [
+          "JCCM Fondos Estructurales: ficha de la operación",
+          "https://fondosestructurales.castillalamancha.es/sites/default/files/2026-05/FW_01-4a.06-2025-00539.pdf"
+        ],
+        [
+          "Resolución de 23/12/2025, DOCM nº 4 de 08/01/2026 (copia del Ayto. de Noblejas)",
+          "https://noblejas.es/wp-content/uploads/2026/01/RESOLUCION-SUBVENCIONES-DECRETO-25-DE-2025-TARIFA-PLANA-AUTONOMOS.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-03"
     }
   ]
 }

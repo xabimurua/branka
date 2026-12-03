@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "url": "/noticias/ametic-y-cepyme-piden-a-las-pymes-aplicar-la-ia-a-problemas-concre-235ae0a5.html",
+      "tag": "Inteligencia artificial",
+      "title": "Ametic y Cepyme piden a las pymes aplicar la IA a problemas concretos y no comprar tecnología por comprar",
+      "body": "La patronal tecnológica y la de la pequeña y mediana empresa reunieron en Madrid el 2 de diciembre a pymes y proveedores en el primer encuentro Pyme Inteligente para hablar de usos reales de la inteligencia artificial.",
+      "lesson": "La IA no sube la productividad por sí sola: la sube cuando se aplica a un proceso concreto que ya está ordenado. Antes de pagar una herramienta, decide qué problema quieres resolver y cómo medirás si ha funcionado.",
+      "action": "Apunta durante una semana las tareas administrativas que más tiempo te quitan, elige la que más se repite y prueba con ella un único caso de uso de IA, midiendo las horas antes y después.",
+      "tool": "32_mapa_de_procesos_para_automatizar_con_ia",
+      "sources": [
+        [
+          "Forbes España",
+          "https://forbes.es/ultima-hora/1080041/ametic-y-cepyme-piden-aplicar-la-ia-a-procesos-reales-para-elevar-la-productividad-de-las-pymes/"
+        ],
+        [
+          "PressDigital",
+          "https://www.pressdigital.es/articulo/economia/2026-12-02/6118546-ametic-cepyme-piden-aplicar-ia-procesos-reales-elevar-productividad-pymes"
+        ]
+      ],
+      "paragraphs": [
+        "Ametic, la patronal de la industria digital, y Cepyme, la confederación de la pequeña y mediana empresa, celebraron el 2 de diciembre en Madrid el primer encuentro Pyme Inteligente, con Revolut Business como socio. El mensaje común fue que la digitalización y la inteligencia artificial tienen que servir para resolver problemas de negocio concretos si se quiere que las pymes ganen productividad.",
+        "La presidenta de Cepyme, Ángela de Miguel, recordó que la mayoría de las pymes no tiene departamentos especializados y necesita herramientas que le quiten trabajo rutinario. Defendió digitalizar con sentido: empezar por saber qué problema se quiere resolver y elegir la herramienta con asesoramiento y apoyo para ponerla en marcha, no al revés.",
+        "Francisco Hortigüela, presidente de Ametic, insistió en que la tecnología sola no genera productividad, sino su buena aplicación a los procesos. Recordó el objetivo de que el 90 % de las pymes tenga un nivel básico de digitalización en 2030 y pidió financiación ágil, menos burocracia y seguridad jurídica.",
+        "Las empresas tecnológicas invitadas pusieron ejemplos. Desde Sage se defendió una IA que explique qué hace y con qué reglas, en la que la máquina propone y la persona revisa y decide. InfoJobs contó que usar IA para redactar ofertas de empleo ha reducido a la mitad el tiempo hasta encontrar candidato, y AWS recordó que las pymes pierden unos diez días al mes en tareas administrativas y que no hay IA útil sin seguridad ni privacidad.",
+        "La jornada se cerró con una idea sencilla, resumida como IA sin caos: ordenar primero la empresa y sus procesos y después automatizar. Para quien está empezando es una buena noticia, porque un negocio pequeño y recién creado puede diseñar sus procesos desde cero pensando ya en qué partes se pueden delegar en herramientas."
+      ],
+      "published": "2026-12-03T05:59:28.120422+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/software-y-espacio-concentran-la-inversion-en-startups-espanolas-e-ac5b93d9.html",
+      "tag": "Financiación",
+      "title": "Software y espacio concentran la inversión en startups españolas en 2026, muy apoyada en megarrondas",
+      "body": "Según el Observatorio de Startups de la Fundación Innovación Bankinter, las startups españolas captaron 3.827 millones de euros entre enero y septiembre de 2026, un 49 % más que un año antes, y dos tercios vinieron de 16 rondas de 50 millones o más.",
+      "lesson": "Las cifras récord esconden un mercado a dos velocidades: unas pocas rondas enormes tiran del total, mientras que fuera de ellas la inversión baja. Si buscas tu primera ronda, compárate con las operaciones pequeñas, no con los titulares.",
+      "action": "Busca en el informe o en la prensa tres rondas recientes de tu sector y de tu misma fase (presemilla o semilla) y anota importe, inversores y tracción que tenían; úsalo para fijar cuánto pedir y a quién.",
+      "tool": "18_mapa_de_financiacion",
+      "sources": [
+        [
+          "El Español (Invertia)",
+          "https://www.elespanol.com/invertia/agora-del-emprendimiento/20261201/sectores-inversion-startup-captan-espana-software-espacio-lideran-ranking/1003744438004_0.html"
+        ],
+        [
+          "Prensa Mercosur",
+          "https://prensamercosur.org/2026/11/29/startups-espanolas-captan-3-827me-el-67-en-16-rondas/"
+        ]
+      ],
+      "paragraphs": [
+        "Los datos del tercer trimestre del Observatorio de Startups de la Fundación Innovación Bankinter dibujan un año fuerte en volumen: las startups españolas levantaron 3.827 millones de euros entre enero y septiembre de 2026, casi la mitad más que en el mismo periodo de 2025.",
+        "Ese crecimiento se explica sobre todo por las grandes operaciones. Dieciséis megarrondas de al menos 50 millones sumaron unos 2.560 millones, alrededor del 67 % del total. Si se quitan, el resto del mercado reunió 1.267 millones, un 8 % menos que un año antes.",
+        "Por sectores, el software encabeza el ranking con unos 931 millones en 50 operaciones, seguido del espacio y la navegación, con unos 800 millones en solo 12 rondas. En espacio, tres compañías, Open Cosmos, PLD Space y EOS-X Space, explican casi nueve de cada diez euros del sector.",
+        "La concentración se repite en otros verticales: la ronda de Fever, de 217 millones, supone prácticamente todo lo invertido en ocio y entretenimiento; Factorial, Preply y Xoople pesan cerca de tres cuartas partes o más en sus respectivas categorías. Fintech y biotecnología quedan casi empatadas en torno a 284 millones cada una, y la energía crece sin necesitar ninguna megarronda.",
+        "La lectura para quien empieza es doble. Hay dinero y apetito por la tecnología profunda, el espacio o la robótica, pero buena parte del capital se queda en compañías ya grandes. En fases tempranas la competencia por cada ronda es mayor, así que conviene llegar con tracción demostrable y una lista de inversores bien elegida."
+      ],
+      "published": "2026-12-03T05:59:28.120422+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/planet-a-lanza-un-segundo-fondo-de-200-millones-para-tecnologia-pr-e4891cbb.html",
+      "tag": "Financiación",
+      "title": "Planet A lanza un segundo fondo de 200 millones para tecnología profunda europea",
+      "body": "El inversor alemán de capital riesgo en fases tempranas Planet A ha anunciado su Fondo II, de 200 millones de euros, para invertir en tecnologías de base europeas, de la energía y la industria al espacio y la biología computacional.",
+      "lesson": "Los fondos europeos de tecnología profunda buscan cada vez más proyectos que reduzcan la dependencia de Europa en energía, industria o infraestructura digital, y piden medirlo. Si tu startup aporta algo así, cuantifícalo desde el principio.",
+      "action": "Escribe en una diapositiva qué dependencia, emisión o problema estructural reduce tu producto, con un número estimado y cómo lo calculas, y añádela a tu pitch para inversores de impacto o deeptech.",
+      "tool": "29_financiacion_de_impacto_y_blended_finance",
+      "sources": [
+        [
+          "Tech.eu",
+          "https://tech.eu/2026/12/02/planet-a-doubles-down-on-european-deeptech-with-eur200m-fund-ii/"
+        ],
+        [
+          "Tech Funding News",
+          "https://techfundingnews.com/planet-a-closes-200m-fund-ii-european-deep-tech/"
+        ]
+      ],
+      "paragraphs": [
+        "Planet A, un fondo de capital riesgo alemán especializado en tecnología profunda en fases tempranas, anunció el 2 de diciembre su segundo fondo, de 200 millones de euros. Su primer fondo, de 160 millones, se centró en tecnologías para grandes retos ambientales e invirtió en 29 empresas de 10 países europeos.",
+        "El nuevo vehículo mantiene los sectores de siempre, energía, bioeconomía, fabricación e infraestructuras, y suma el espacio, la biología computacional y la infraestructura digital crítica. Según Tech Funding News, invertirá desde presemilla hasta Serie A y podrá liderar rondas de hasta 10 millones.",
+        "Entre los inversores que ponen el dinero entran por primera vez el Fondo Europeo de Inversiones, las aseguradoras alemanas Provinzial y BarmeniaGothaer y el fondo de pensiones Abendrot, y repiten KfW Capital, el fondo danés EIFO y el grupo de distribución REWE.",
+        "El Fondo II ya ha invertido en siete compañías de cinco países, entre ellas Aris Machina, GAMA y Stær. Además, la firma ha presentado ARA, una metodología propia para medir cuánto reduce cada tecnología las dependencias críticas de Europa, que se suma a los análisis de ciclo de vida que ya hacía con su equipo científico interno.",
+        "Para quien emprende en clima, industria o espacio, el anuncio confirma una tendencia: los fondos europeos no solo miran el mercado, también el papel estratégico de la tecnología. Tener números claros sobre el impacto o la autonomía que aporta el producto se está convirtiendo en parte de la conversación con inversores."
+      ],
+      "published": "2026-12-03T05:59:28.120422+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/sierra-capta-1-750-millones-y-vale-30-000-millones-cobrando-por-re-5f45c437.html",
       "tag": "Inteligencia artificial",
       "title": "Sierra capta 1.750 millones y vale 30.000 millones cobrando por resultados",
