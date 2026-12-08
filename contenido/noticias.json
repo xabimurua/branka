@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "url": "/noticias/viktor-levanta-100-millones-de-dolares-y-ya-vale-2-000-millones-co-0fd8e85c.html",
+      "tag": "Inteligencia artificial",
+      "title": "Viktor levanta 100 millones de dólares y ya vale 2.000 millones con un empleado de IA",
+      "body": "La startup polaca Viktor ha cerrado una Serie B de 100 millones de dólares liderada por DST Global, siete meses después de su Serie A, y presenta Viktor Jobs para encargar trabajos completos a su agente de IA.",
+      "lesson": "El valor no está en responder preguntas sueltas, sino en encargarse de un trabajo con un resultado claro. Si tu agente o tu servicio solo hace tareas, el cliente te compara por precio; si te haces responsable del resultado, la conversación cambia.",
+      "action": "Escribe un trabajo completo que hoy te quita tiempo, define qué significa que esté bien hecho y prueba a entregarlo como un encargo con resultado, no como horas.",
+      "tool": "33_canvas_de_caso_de_uso_de_ia",
+      "sources": [
+        [
+          "Sifted",
+          "https://sifted.eu/articles/viktor-ai-startup-funding-round/"
+        ],
+        [
+          "SiliconANGLE",
+          "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding/"
+        ]
+      ],
+      "paragraphs": [
+        "Viktor, una startup con sede en Varsovia, anunció el 7 de diciembre una ronda Serie B de 100 millones de dólares liderada por DST Global, que la valora en 2.000 millones. Es su segunda ronda grande en siete meses: en mayo había levantado 75 millones en una Serie A liderada por Accel, con una valoración entonces de 450 millones.",
+        "La empresa vende un empleado de inteligencia artificial que vive dentro de Slack, Microsoft Teams y el correo. Sus fundadores, Fryd Wiatrowski y Peter Albert, trabajaron antes en Meta. El producto recibe peticiones de los empleados y ejecuta trabajo en distintas funciones, como marketing, ingeniería y operaciones.",
+        "Junto a la ronda, Viktor presentó Viktor Jobs, un paso más allá de las peticiones sueltas: encargos más largos, con un resultado definido y menos supervisión. Participaron en la ronda Accel, Balderton, QuantumLight, European Tech Collective, Efficient VC y Andrey Khusid, cofundador de Miro, además de inversores anteriores.",
+        "La compañía comunicó unos ingresos anualizados de unos 50 millones de dólares en septiembre y más de 80.000 equipos registrados. Son cifras comunicadas por la empresa y recogidas por la prensa, sin auditoría independiente en la cobertura consultada, así que conviene leerlas como una señal de tracción, no como un balance.",
+        "Para quien emprende, la lección está en el cambio de promesa: de ayudar con tareas a hacerse cargo de un trabajo. Eso exige definir muy bien el resultado, medirlo y asumir que, si no se consigue, el problema es tuyo. Es más difícil de vender al principio, pero mucho más difícil de sustituir después."
+      ],
+      "published": "2026-12-08T19:32:43.636683+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/datologyai-capta-100-millones-y-vale-1-000-millones-ayudando-a-emp-ea01d451.html",
+      "tag": "Inteligencia artificial",
+      "title": "DatologyAI capta 100 millones y vale 1.000 millones ayudando a empresas a entrenar su propia IA",
+      "body": "DatologyAI anunció el 7 de diciembre una Serie B de 100 millones de dólares coliderada por Bain Capital Ventures y New Enterprise Associates, que la valora en 1.000 millones.",
+      "lesson": "Entrenar un modelo propio ya no es solo cosa de gigantes: cada vez más empresas quieren usar sus propios datos para tener una IA a medida. La oportunidad para una startup pequeña está en un nicho de datos concreto, no en competir con los modelos generales.",
+      "action": "Haz una lista de los datos que solo tu empresa tiene —tickets, presupuestos, historiales— y escribe qué modelo a medida podrías entrenar con ellos y para qué tarea concreta.",
+      "tool": "03_tecnologia_disruptiva",
+      "sources": [
+        [
+          "PR Newswire",
+          "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+        ],
+        [
+          "SiliconANGLE",
+          "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models/"
+        ]
+      ],
+      "paragraphs": [
+        "DatologyAI, una startup que selecciona y prepara datos para entrenar modelos de inteligencia artificial, anunció el 7 de diciembre una Serie B de 100 millones de dólares. La ronda, coliderada por Bain Capital Ventures y New Enterprise Associates, valora la empresa en 1.000 millones de dólares.",
+        "También participaron Battery Ventures y HRT Ventures como inversores nuevos, y repitieron Amplify Partners, Felicis y Radical Ventures. La empresa dice que sus clientes incluyen a Thomson Reuters, Hudson River Trading y Deepgram, además de dos grandes tecnológicas que no nombra.",
+        "Su caso más citado es Thomson Reuters, que usó datos seleccionados de sus archivos legales y de noticias para entrenar Thomson-1, un modelo propio. La idea es sencilla: un modelo general sabe mucho de todo, pero un modelo entrenado con tus datos puede resolver mejor tus casos concretos.",
+        "El consejero delegado, Ari Morcos, dijo a Reuters que los ingresos recurrentes eran de algo menos de 3 millones de dólares a principios de 2026 y que la empresa empezó a facturar en otoño de 2025. La valoración, por tanto, apuesta sobre todo por la demanda futura, no por un negocio ya consolidado.",
+        "Morcos también dijo a Reuters que, según el caso, preparar bien los datos puede reducir el coste entre 10 y 150 veces frente a otras formas de entrenar. Es una horquilla muy amplia y depende del uso, así que no la tomes como una promesa: pruébalo con un solo conjunto de datos y mide el coste antes y después."
+      ],
+      "published": "2026-12-08T19:32:43.636683+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/hellobill-sale-del-sigilo-con-4-1-millones-para-que-un-agente-de-i-74e881eb.html",
+      "tag": "Emprendimiento",
+      "title": "helloBill sale del sigilo con 4,1 millones para que un agente de IA pague tus facturas",
+      "body": "La startup británica helloBill salió del sigilo el 8 de diciembre con 4,1 millones de euros para lanzar Bill, un agente que vigila las facturas del hogar y, con permiso del cliente, las paga a través de GoCardless.",
+      "lesson": "La confianza es el producto: nadie deja que una IA toque su dinero sin controles claros. Si tu agente va a actuar por el cliente, diseña primero el permiso, el límite y cómo se deshace una acción, y luego la automatización.",
+      "action": "Escribe qué haría tu agente sin preguntar, qué necesitaría permiso y qué nunca haría solo, y pon esos tres límites por escrito antes de automatizar nada.",
+      "tool": "11_product_market_fit",
+      "sources": [
+        [
+          "EU-Startups",
+          "https://www.eu-startups.com/2026/12/exclusive-uk-startup-hellobill-emerges-from-stealth-with-e4-1-million-to-put-ai-in-charge-of-household-bills/"
+        ],
+        [
+          "GoCardless",
+          "https://gocardless.com/blog/gocardless-hellobill-agentic-payments-uk-bills?utm_source=support&utm_medium=offline&utm_campaign=payment-lookup"
+        ]
+      ],
+      "paragraphs": [
+        "helloBill, una startup británica de inteligencia artificial, salió del sigilo el 8 de diciembre con 4,1 millones de euros, unos 3,5 millones de libras. La financiación se cerró en el primer trimestre de 2026 y se hace pública ahora, con Haatch Ventures, Side by Side, Wealth Club y Mark Blandford, fundador de Sportingbet, entre los inversores.",
+        "Su producto es Bill, un agente personal para las facturas del hogar. Vigila facturas como las de energía y banda ancha, busca errores y subidas de precio, y ayuda a gestionar la relación con los proveedores. Empieza por la energía y después ampliará a banda ancha y otros servicios del hogar.",
+        "La novedad está en el pago: helloBill es la primera empresa que integra la tecnología de pagos agénticos de GoCardless en un servicio para consumidores. Con la autorización del cliente, Bill puede pagar una factura en su nombre a través de la banca abierta, con el dinero moviéndose directamente entre cuentas.",
+        "GoCardless ya había hecho en septiembre de 2026 el primer pago agéntico en directo en Reino Unido, una donación recurrente a la organización benéfica Trussell, dentro de un programa de pruebas de la autoridad financiera británica. helloBill traslada esa tecnología a un uso cotidiano: pagar facturas.",
+        "Para quien emprende con agentes de IA, el caso muestra dónde está el listón: el agente no solo tiene que funcionar, tiene que ganarse la confianza para actuar con dinero. Empezar por un ámbito acotado, con permiso explícito y con la posibilidad de revisar cada pago, es lo que hace creíble la propuesta."
+      ],
+      "published": "2026-12-08T19:32:43.636683+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/ametic-y-cepyme-piden-a-las-pymes-aplicar-la-ia-a-problemas-concre-235ae0a5.html",
       "tag": "Inteligencia artificial",
       "title": "Ametic y Cepyme piden a las pymes aplicar la IA a problemas concretos y no comprar tecnología por comprar",

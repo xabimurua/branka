@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T05:59:28.120422+00:00",
+  "updated": "2026-12-08T19:32:43.636683+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "El cofundador de Mistral AI que reinventó el seguro médico",
+      "show": "Itnig Podcast",
+      "lang": "ES",
+      "why": "Jean-Charles Samuelian-Werve cuenta cómo construyó Alan, una aseguradora de salud centrada en la prevención, y cómo cofundó Mistral AI. Sirve para ver cómo se fijan precios en un negocio regulado, cómo se vende a empresas y cómo se usa la IA sin perder el control.",
+      "tool": "33_canvas_de_caso_de_uso_de_ia",
+      "url": "https://itnig.net/podcast/el-cofundador-de-mistral-ai-que-reinvent-el-seguro-m-d-57b183d388/",
+      "published": "2026-12-03T00:00:00+00:00",
+      "added": "2026-12-08"
+    },
     {
       "title": "Dando clases de mates ha facturado millones | Antonio Barbeito - Mundo Estudiante",
       "show": "SeedRocket Podcast",
