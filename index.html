@@ -491,13 +491,33 @@ nav.main a.navcta { animation: pulse 3.2s ease-in-out infinite; }
 .ay-src { color: var(--muted); font-size: 12.5px; }
 .bk-services{margin:42px 0;scroll-margin-top:100px}.bk-services>h2{font-size:clamp(28px,4vw,42px);margin:8px 0}.bk-services>p{color:var(--muted)}.bk-prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0 12px}.bk-price{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;min-width:0}.bk-price.bk-featured{border:2px solid var(--red);box-shadow:0 8px 28px #a52b1712}.bk-kicker{font-size:13px;font-weight:700;color:var(--brand)}.bk-price h3{font-size:24px}.bk-price p{margin:0}.bk-price .bk-amount{font-family:var(--font-display);font-size:40px;font-weight:800;line-height:1.1}.bk-amount small{font:500 15px var(--font-body);color:var(--muted)}.bk-price ul{padding-left:20px;margin:0 0 8px;flex:1}.bk-price li{margin:6px 0}.bk-price .btn{text-align:center;justify-content:center}.bk-note{font-size:14px}.bk-launch{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--surface-2);margin:24px 0}.bk-launch p{margin:8px 0 0}.bk-launch .btn{flex-shrink:0}.bk-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.bk-topics article,.bk-faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}.bk-topics p,.bk-faq p{margin:8px 0 0;color:var(--muted)}.bk-faq{display:grid;gap:10px}.bk-faq summary{cursor:pointer;font-weight:700}@media(max-width:800px){.bk-prices,.bk-topics{grid-template-columns:1fr}.bk-launch{align-items:flex-start;flex-direction:column}}
 .nav-resources{flex:0 0 auto}.nav-resources summary{list-style:none;cursor:pointer;white-space:nowrap;padding:8px 12px;border-radius:999px;font-size:15px;font-weight:600;color:#ffd9c4}.nav-resources summary::-webkit-details-marker{display:none}.nav-resources summary span{display:inline-block;margin-left:3px}.nav-resources[open] summary,.nav-resources:has(a[aria-current="page"]) summary{background:rgba(255,255,255,.16);color:#fff}.nav-resources[open] summary span{transform:rotate(180deg)}.nav-resources-menu{position:fixed;z-index:20;display:grid;gap:4px;min-width:180px;padding:8px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px #2b110b26}.nav-resources:not([open]) .nav-resources-menu{display:none}.nav-resources-menu a{color:var(--brand)!important;border-radius:8px!important;display:block}.nav-resources-menu a:hover,.nav-resources-menu a[aria-current="page"]{background:var(--surface-2)!important;color:var(--brand)!important}@media(max-width:760px){.nav-resources summary{padding:6px 10px}}
+
+/* Menú hamburguesa: solo móvil (max-width:760px, mismo breakpoint de la cabecera). En escritorio el botón está oculto. */
+.menu-toggle{display:none}
+@media (max-width:760px){
+  header.top .wrap{flex-wrap:wrap;gap:0;padding-top:8px;padding-bottom:8px}
+  .brand{width:auto;flex:1 1 auto;min-width:0;font-size:22px}
+  .menu-toggle{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;flex:0 0 auto;width:44px;height:44px;margin-left:auto;padding:10px;background:transparent;border:0;border-radius:10px;cursor:pointer}
+  .menu-toggle span{display:block;width:24px;height:2px;background:#fff;border-radius:2px;transition:transform .25s ease,opacity .2s ease}
+  .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+  .menu-toggle:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  nav.main{display:none;width:100%;margin-left:0;padding:8px 0 12px;overflow-x:visible;flex-direction:column;align-items:stretch;gap:2px}
+  nav.main.open{display:flex}
+  nav.main a{flex:none;padding:10px 12px;font-size:16px}
+  nav.main .nav-resources{flex:none}
+  nav.main .nav-resources summary{display:block;padding:10px 12px;font-size:16px}
+  nav.main a.navcta{text-align:center;margin-top:6px}
+}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#inicio"><img src="branka.png" alt="">BRANKA <small>De emprendedores a emprendedores</small></a>
-    <nav class="main" aria-label="Secciones">
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
+    <nav class="main" id="main-nav" aria-label="Secciones">
       <a href="#inicio" data-nav="inicio">Acompañamiento</a>
       <a href="#servicios" data-nav="servicios">Servicios y precios</a>
       <details class="nav-resources" id="nav-resources"><summary>Recursos <span aria-hidden="true">⌄</span></summary><div class="nav-resources-menu"><a href="#herramientas" data-nav="herramientas">Herramientas</a><a href="#aprende" data-nav="aprende">Aprende</a><a href="#ayudas" data-nav="ayudas">Ayudas</a><a href="#gratis" data-nav="gratis">Tests</a></div></details>
@@ -1526,6 +1546,27 @@ document.addEventListener("keydown", e => { if (e.key === "Escape" && resourceNa
 window.addEventListener("hashchange", () => { resourceNav.open = false; });
 window.addEventListener("resize", positionResourceMenu);
 document.querySelector("nav.main").addEventListener("scroll", positionResourceMenu, {passive:true});
+
+/* Menú hamburguesa (solo móvil; en escritorio el botón está oculto por CSS). */
+const menuToggle = document.getElementById("menu-toggle");
+const mainNav = document.getElementById("main-nav");
+function setMenu(open) {
+  mainNav.classList.toggle("open", open);
+  menuToggle.setAttribute("aria-expanded", String(open));
+  menuToggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+}
+menuToggle.addEventListener("click", () => setMenu(!mainNav.classList.contains("open")));
+mainNav.addEventListener("click", e => {
+  const link = e.target.closest("a");
+  if (!link) return;
+  if (link.closest(".nav-resources-menu")) resourceNav.open = false;
+  setMenu(false);
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && mainNav.classList.contains("open")) { setMenu(false); menuToggle.focus(); }
+});
+window.addEventListener("hashchange", () => setMenu(false));
+window.addEventListener("resize", () => { if (window.innerWidth > 760) setMenu(false); });
 route();
 
 /* Vídeos guardados: db (quién va con qué) + assets (los MP4). */
