@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:32:43.636683+00:00",
+  "updated": "2026-12-09T05:47:59.877752+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "Everyone told him to shut down 9 months in—then he hit $10M ARR 2 years later. | John Glasgow, Co-Founder & CEO of Campfire",
+      "show": "A Product Market Fit Show",
+      "lang": "EN",
+      "why": "El fundador de Campfire cuenta cómo siguió adelante cuando a los nueve meses todos le aconsejaban cerrar y qué cambió hasta llegar a 10 millones de ingresos recurrentes. Útil para decidir cuándo insistir y cuándo pivotar.",
+      "tool": "11_product_market_fit",
+      "url": "https://tunein.com/podcasts/The-Product-Market-Fit-Show-p1605469/?topicId=587581611",
+      "published": "2026-12-07T00:00:00+00:00",
+      "added": "2026-12-09"
+    },
     {
       "title": "El cofundador de Mistral AI que reinventó el seguro médico",
       "show": "Itnig Podcast",

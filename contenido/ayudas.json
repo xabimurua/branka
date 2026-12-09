@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -593,6 +593,67 @@
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
       "checked": "2026-12-03"
+    },
+    {
+      "name": "PPA 2026: promoción de emprendedores, adquisición de primeros activos",
+      "org": "ADER · Gobierno de La Rioja",
+      "scope": "La Rioja",
+      "type": "Subvención",
+      "amount": "35 % de la inversión subvencionable, más 10 a 40 puntos en municipios pequeños; proyecto entre 3.000 y 70.000 €",
+      "for": "Personas que se den de alta como autónomas y nuevas empresas creadas desde el 13 de diciembre de 2025 con domicilio fiscal en La Rioja, que no hayan ejercido una actividad igual o similar en la región en los dos años anteriores. Se resuelve por orden de llegada hasta agotar el crédito.",
+      "deadline": "2026-12-11",
+      "status": "abierta",
+      "url": "https://www.ader.es/ayudas/ayudas-por-areas/emprendedores/ppa-promocion-de-emprendedores-programa-de-adquisicion-de-primeros-activos/",
+      "sources": [
+        [
+          "ADER",
+          "https://www.ader.es/ayudas/ayudas-por-areas/emprendedores/ppa-promocion-de-emprendedores-programa-de-adquisicion-de-primeros-activos/"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "EMPRECAN Plus y EMPLEA (ayudas permanentes a empresas de nueva creación)",
+      "org": "SODERCAN · Gobierno de Cantabria",
+      "scope": "Cantabria",
+      "type": "Subvención",
+      "amount": "Hasta 67.600 € por beneficiario en EMPRECAN Plus (formación, constitución, puesta en marcha y activos fijos hasta 50.000 €); EMPLEA, de 10.000 a 16.000 € por contrato indefinido",
+      "for": "Autónomos y empresas de Cantabria de reciente creación (EMPRECAN: actividad iniciada en los dos años anteriores a la solicitud). Concesión directa y solicitud telemática en el gestor de ayudas de SODERCAN; revisa en las bases cuándo presentar los gastos.",
+      "deadline": null,
+      "status": "permanente",
+      "url": "https://jovenmania.com/comunes/noticia/id/38414/h/",
+      "sources": [
+        [
+          "Gobierno de Cantabria (Jovenmanía)",
+          "https://jovenmania.com/comunes/noticia/id/38414/h/"
+        ],
+        [
+          "Mentorday",
+          "https://mentorday.es/wikitips/subvencion-autonomos-empresas-reciente-creacion-cantabria-emprecan-emplea/"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Línea de ayudas CAIB-ISBA 2026-2027",
+      "org": "Conselleria d'Economia, Hisenda i Innovació · ISBA SGR",
+      "scope": "Illes Balears",
+      "type": "Préstamo",
+      "amount": "Ayuda para cubrir intereses, comisiones y coste del aval de préstamos avalados por ISBA para liquidez, inversión, innovación y leasing",
+      "for": "Pymes, autónomos y algunas grandes empresas con actividad en las Illes Balears que formalicen préstamos avalados por una sociedad de garantía recíproca entre el 1 de diciembre de 2025 y el 30 de noviembre de 2027.",
+      "deadline": "2027-12-03",
+      "status": "abierta",
+      "url": "https://www.caib.es/sites/politicafinancera/es/convocatoria_ayudas_2026-2027/",
+      "sources": [
+        [
+          "Govern de les Illes Balears",
+          "https://www.caib.es/sites/politicafinancera/es/convocatoria_ayudas_2026-2027/"
+        ]
+      ],
+      "tool": "18_mapa_de_financiacion",
+      "checked": "2026-12-09"
     }
   ]
 }

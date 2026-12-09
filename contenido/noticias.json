@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "url": "/noticias/lynxight-capta-15-millones-de-dolares-para-evitar-ahogamientos-en--662b9478.html",
+      "tag": "Impacto social",
+      "title": "Lynxight capta 15 millones de dólares para evitar ahogamientos en piscinas con IA",
+      "body": "La startup israelí Lynxight ha cerrado una inversión de 15 millones de dólares liderada por Egis Capital Partners para llevar a Estados Unidos su sistema que vigila a los bañistas con las cámaras que ya tienen las piscinas.",
+      "lesson": "Un problema social grave puede ser también un buen negocio si tu producto se apoya en lo que el cliente ya tiene. Lynxight no obliga a instalar cámaras nuevas: aprovecha las existentes y, además de salvar vidas, da datos de uso que ayudan a gestionar la instalación.",
+      "action": "Anota qué recurso ya tiene tu cliente (equipos, datos, personal) y piensa cómo tu solución podría funcionar encima de él en lugar de pedirle que lo sustituya.",
+      "tool": "17_impacto_positivo",
+      "sources": [
+        [
+          "Tech.eu",
+          "https://tech.eu/2026/12/08/lynxight-raises-15m-to-help-prevent-drowning-with-ai"
+        ],
+        [
+          "SiliconANGLE",
+          "https://siliconangle.com/2026/12/08/ai-swimming-safety-startup-lynxight-makes-a-splash-with-15m-in-funding/"
+        ],
+        [
+          "Tech Funding News",
+          "https://techfundingnews.com/lynxight-raises-15m-led-by-egis-capital-partners-to-turn-pool-security-cameras-into-ai-lifeguards/"
+        ]
+      ],
+      "paragraphs": [
+        "Lynxight, una empresa israelí fundada en 2019, ha anunciado una inversión de 15 millones de dólares. La lidera el fondo estadounidense Egis Capital Partners, especializado en seguridad, y repiten inversores que ya estaban en el capital, como Champel Capital, Aristagora VC y Fluidra Ventures, el brazo inversor del fabricante de equipos para piscinas Fluidra.",
+        "Su producto es una plataforma en la nube que se conecta a las cámaras de seguridad que ya tienen las piscinas. Con visión por ordenador sigue a cada bañista en tiempo real y, si detecta una situación de peligro, avisa al personal; los socorristas reciben la alerta en un reloj inteligente. Sirve tanto en piscinas con socorrista como en las que no lo tienen.",
+        "Además de la seguridad, el sistema ofrece datos de gestión: cuántas personas hay en el agua, cómo de ocupadas están las calles y cuáles son las horas punta. Es un segundo motivo de compra para el gestor de la instalación, que así no paga solo por un seguro ante una emergencia poco frecuente.",
+        "La compañía dice que su tecnología está presente en unas 1.500 piscinas, con clientes como Places Leisure, Total Fitness, la cadena Novotel o piscinas municipales de Berlín y Berna. Afirma que sus ingresos crecen unas 2,5 veces al año y que los clientes existentes aumentan su gasto, con una retención neta de ingresos del 180 %. No publica su facturación.",
+        "En total ha levantado más de 40 millones de dólares desde su creación, cerca de la mitad en el último año. El nuevo dinero se destinará sobre todo a crecer en Estados Unidos, con equipo local y alianzas, y a seguir desarrollando sus propios modelos de visión artificial."
+      ],
+      "published": "2026-12-09T05:47:59.877752+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/white-circle-capta-60-millones-de-dolares-para-vigilar-en-tiempo-r-d94a6b93.html",
+      "tag": "Inteligencia artificial",
+      "title": "White Circle capta 60 millones de dólares para vigilar en tiempo real lo que hacen los agentes de IA",
+      "body": "White Circle, que se presenta como laboratorio de seguridad de IA y plataforma de control, ha cerrado una Serie A de 60 millones de dólares liderada por DST Global Partners con una valoración de 500 millones, menos de siete meses después de su ronda semilla.",
+      "lesson": "Cuantas más tareas delegan las empresas en agentes de IA, más valor tiene poder controlarlos. Si vas a meter IA en tu negocio o en tu producto, decide antes qué puede hacer y qué no, y cómo lo vas a comprobar.",
+      "action": "Escribe hoy tres reglas que ningún asistente o agente de IA de tu empresa debe saltarse (datos que no puede usar, acciones que no puede hacer solo) y revisa si alguien las vigila.",
+      "tool": "36_datos_privacidad_y_riesgos_de_ia",
+      "sources": [
+        [
+          "Tech.eu",
+          "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/"
+        ],
+        [
+          "Let's Data Science",
+          "https://letsdatascience.com/news/white-circle-raises-60m-series-a-for-ai-agent-supervision-d4703d8a"
+        ]
+      ],
+      "paragraphs": [
+        "White Circle ha levantado 60 millones de dólares en una Serie A liderada por DST Global Partners, con una valoración de 500 millones. Entran también BOND y QuantumLight y repiten inversores como Abstract, Saga VC, SV Angel y BoxGroup. Hace menos de siete meses, en mayo, la empresa había cerrado una ronda semilla de 11 millones.",
+        "La compañía, dirigida por Denis Shilov y cofundada con Elena Iumagulova, vende una capa de control para la IA. Su plataforma aplica en tiempo real las normas que define cada cliente sobre lo que entra y sale de un modelo: textos, archivos, imágenes y también los pasos que da un agente cuando encadena varias acciones seguidas.",
+        "El objetivo es frenar respuestas dañinas, intentos de manipular al modelo con instrucciones ocultas y acciones que el agente no debería hacer por su cuenta. Antes de poner un sistema en marcha, la empresa también lo somete a pruebas de ataque para encontrar fallos, y publica herramientas en abierto, como un marco para ajustar modelos con los datos y normas de cada cliente.",
+        "Entre sus clientes cita a Lovable y a empresas de finanzas, educación y software, aunque no da cifras de ingresos ni de número de clientes. Según la propia compañía, vigilar agentes que hacen tareas de varios pasos exige muchas más consultas que vigilar los chatbots de hace dos o tres años, y por eso necesita modelos de supervisión muy rápidos.",
+        "El dinero irá a infraestructura de computación propia, a ampliar el equipo de investigación e ingeniería y a crear modelos que comprueben en milisegundos cada acción de un agente. La ronda confirma que, tras la ola de agentes de IA, crece el mercado de las herramientas para usarlos con seguridad."
+      ],
+      "published": "2026-12-09T05:47:59.877752+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/viktor-levanta-100-millones-de-dolares-y-ya-vale-2-000-millones-co-0fd8e85c.html",
       "tag": "Inteligencia artificial",
       "title": "Viktor levanta 100 millones de dólares y ya vale 2.000 millones con un empleado de IA",
