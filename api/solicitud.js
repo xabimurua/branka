@@ -87,7 +87,8 @@ module.exports = async function handler(req, res) {
     });
     return res.status(200).json({ ok: true });
   } catch (err) {
-    console.error("send_failed", err && err.message);
-    return res.status(502).json({ ok: false, error: "send_failed" });
+    console.error("send_failed", err && err.code, err && err.responseCode, err && err.message);
+    // Solo el código técnico (p. ej. EAUTH = Gmail rechaza la contraseña de aplicación), sin datos sensibles.
+    return res.status(502).json({ ok: false, error: "send_failed", code: (err && (err.code || err.responseCode)) || null });
   }
 };
