@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "url": "/noticias/factorial-compra-kenjo-y-agyn-y-lanza-su-laboratorio-de-ia-en-barc-44660827.html",
+      "tag": "Emprendimiento",
+      "title": "Factorial compra Kenjo y Agyn y lanza su laboratorio de IA en Barcelona",
+      "body": "Factorial, el unicornio barcelonés de software de RR. HH., ha comprado Kenjo, empresa alemana de RR. HH. fundada por emprendedores españoles, y Agyn, que construye infraestructura para agentes de IA en las empresas. No se han desvelado los importes. Lanza también el Factorial AI Lab en Barcelona.",
+      "lesson": "Comprar es a veces la forma más rápida de entrar en un mercado y conseguir una capacidad que tardarías años en construir. Kenjo le da a Factorial unos 1.100 clientes y un 25 % más de ingresos en Alemania, su mercado prioritario; Agyn, la infraestructura para que sus agentes trabajen con control. Lección: una adquisición se paga con encaje de producto, equipo y mercado, no solo con dinero.",
+      "action": "Escribe qué haría tu agente sin preguntar, qué necesitaría permiso y qué nunca haría solo, y pon esos tres límites por escrito antes de automatizar nada.",
+      "tool": "33_canvas_de_caso_de_uso_de_ia",
+      "sources": [
+        [
+          "PR Newswire",
+          "https://www.prnewswire.com/news-releases/factorial-acquires-kenjo-and-agyn-to-bring-ai-to-german-industry-and-launches-the-factorial-ai-lab-302962436.html"
+        ],
+        [
+          "EU-Startups",
+          "https://www.eu-startups.com/2026/12/spanish-unicorn-factorial-acquires-kenjo-and-agyn-and-launches-dedicated-ai-lab/"
+        ]
+      ],
+      "paragraphs": [
+        "Factorial anunció el 10 de diciembre la compra de Kenjo, empresa de software de recursos humanos nacida en Berlín y fundada por los emprendedores españoles David Padilla y Gonzalo Abruña, y de Agyn, una empresa británica que construye infraestructura para ejecutar agentes de IA de forma segura dentro de las empresas. No se han hecho públicos los importes de ninguna de las dos operaciones.",
+        "Kenjo tiene unos 1.100 clientes, sobre todo en industria, logística y fabricación, y la operación aumenta los ingresos de Factorial en Alemania en torno a un 25 %. Alemania es el mercado prioritario de Factorial en Europa, y Kenjo le abre la puerta a empresas con plantillas operativas, en fábrica, almacén y servicio en campo.",
+        "Junto a las compras, Factorial lanza el Factorial AI Lab, una nueva unidad que liderarán desde Barcelona los cofundadores de Agyn, Nikita Benkovich y Vitalii Valkov. El laboratorio llevará la investigación en IA a todos los productos de Factorial, empezando por One, su asistente, y trabajará en agentes que no solo responden preguntas, sino que hacen el trabajo.",
+        "Agyn había construido un plano de control de código abierto, sobre Kubernetes, que aísla a cada agente, mantiene las credenciales alejadas del modelo y registra cada ejecución. El equipo y la tecnología se integran por completo en Factorial y la marca Agyn desaparece. Los fundadores de Kenjo, David Padilla y Gonzalo Abruña, se incorporan al equipo de Producto.",
+        "Las compras siguen a la Serie D de 150 millones de dólares que Factorial cerró en junio de 2026, cuando ya dijo que parte del dinero iría a adquisiciones, y a una valoración que en 2026 ha subido a 2.500 millones de dólares. Es la tercera vía de crecimiento de Factorial este año: antes compró Empion, de evaluación de talento con IA, y YepCode, gallega, de integraciones y automatización de procesos."
+      ],
+      "published": "2026-12-11T09:06:07.542560+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/runlayer-levanta-90-millones-para-controlar-los-agentes-de-ia-con--82080cf8.html",
+      "tag": "Inteligencia artificial",
+      "title": "Runlayer levanta 90 millones para controlar los agentes de IA, con Nadella y Suleyman como inversores",
+      "body": "Runlayer, startup neoyorquina que controla los agentes de IA de las empresas, ha levantado una Serie B de 90 millones de dólares liderada por ICONIQ, con una valoración de 850 millones. Entre los inversores están Satya Nadella, consejero delegado de Microsoft, y Mustafa Suleyman, de Microsoft AI.",
+      "lesson": "Cuando los agentes empiezan a actuar por su cuenta, el control se convierte en el producto. Nadella invierte en una empresa que compite con los controles de la propia Microsoft, y eso dice mucho de dónde está el riesgo real: no en que la IA falle, sino en que actúe sin límites claros. Si vendes automatización, vende también el freno.",
+      "action": "Haz una lista de los permisos que tus agentes de IA tienen hoy en tu empresa y decide cuáles revocar, cuáles limitar y cuáles documentar antes de darles más trabajo.",
+      "tool": "03_tecnologia_disruptiva",
+      "sources": [
+        [
+          "TechCrunch",
+          "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/"
+        ],
+        [
+          "PR Newswire",
+          "https://www.prnewswire.com/news-releases/runlayer-the-control-layer-for-enterprise-ai-raises-90-million-series-b-302963272.html"
+        ]
+      ],
+      "paragraphs": [
+        "Runlayer anunció el 10 de diciembre una Serie B de 90 millones de dólares liderada por ICONIQ, que la valora en 850 millones de dólares. Es la tercera ronda de la empresa en un año y eleva su financiación total a 132 millones: antes levantó una semilla de 11 millones en noviembre de 2025 y una Serie A de 30 millones en junio de 2026.",
+        "La ronda se cerró en menos de una semana, según contó la empresa a TechCrunch, y fue preventiva: llegó antes de que la empresa necesitara el dinero. Además de ICONIQ participaron Headline, Khosla Ventures y Felicis, que ya eran inversores, y ángeles del mundo Microsoft, entre ellos Satya Nadella, consejero delegado de Microsoft, Mustafa Suleyman, responsable de Microsoft AI, y Jeff Weiner, ex consejero delegado de LinkedIn.",
+        "Runlayer vende lo que llama la capa de control para la IA empresarial: software que supervisa lo que hacen los agentes de IA dentro de una empresa, qué pueden tocar, con qué permisos y con qué registro. Su consejero delegado, Andrew Berman, es fundador por tercera vez y fue director de IA en Zapier.",
+        "El detalle que más llamó la atención es que Nadella y Suleyman inviertan a título personal en una empresa que compite, en parte, con los controles de agentes de la propia Microsoft. Para los inversores, el mensaje es que el control de los agentes es una categoría propia, no un añadido de las plataformas que los crean.",
+        "Para quien emprende con agentes, la lectura es directa: el cliente no te va a dejar actuar en su nombre solo porque tu agente funcione. Te va a pedir quién lo vigila, qué puede hacer sin preguntar y qué queda registrado. Diseñar ese control desde el principio es parte del producto, no un trámite posterior."
+      ],
+      "published": "2026-12-11T09:06:07.542560+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/conduct-levanta-100-millones-y-vale-1-350-millones-ayudando-a-las--53179665.html",
+      "tag": "Inteligencia artificial",
+      "title": "Conduct levanta 100 millones y vale 1.350 millones ayudando a las empresas a entender su software antes de cambiarlo",
+      "body": "Conduct, una startup fundada en 2024 por tres exdirectivos de Palantir, ha levantado 100 millones de dólares en una Serie B liderada por ICONIQ, con una valoración de 1.350 millones. Su plataforma usa IA para entender y cambiar el software empresarial, empezando por los ERP.",
+      "lesson": "Gran parte del dinero de la IA no está en escribir código más rápido, sino en entender qué hay que cambiar antes de tocar nada. En una gran empresa, un cambio de diez líneas puede tardar dieciocho meses en salir a producción porque nadie sabe qué toca. Quien resuelve esa pregunta previa tiene un mercado enorme y poco disputado.",
+      "action": "Escribe en una frase qué cambio concreto en tu software necesita un cliente antes de escribir código, y compárala con lo que tu equipo cree que hay que cambiar.",
+      "tool": "11_product_market_fit",
+      "sources": [
+        [
+          "TechCrunch",
+          "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+        ],
+        [
+          "SiliconANGLE",
+          "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades/"
+        ]
+      ],
+      "paragraphs": [
+        "Conduct anunció el 10 de diciembre una Serie B de 100 millones de dólares liderada por ICONIQ, con una valoración posterior de 1.350 millones de dólares. Participaron de nuevo Index Ventures y Creandum. La ronda llega menos de seis meses después de su Serie A de 60 millones, en junio de 2026, y multiplica por 4,5 su valoración anterior, que era de 300 millones.",
+        "La empresa la fundaron en 2024 Jan Philipp Haas, Philipp Höfer y Henry Thompson, los tres exdirectivos de Palantir. Su plataforma se conecta al software que una empresa ya usa, como SAP, Oracle o Salesforce, y usa IA para leer su código, su configuración y su documentación, y entender cómo funciona el negocio que hay detrás.",
+        "El problema que ataca es anterior a la programación: en una gran empresa, saber qué hay que cambiar en un sistema viejo puede llevar meses. Conduct dice que su plataforma reduce un 80 % el tiempo necesario para mapear el código personalizado de un ERP heredado, y que un cambio que puede ser de diez líneas de código puede tardar dieciocho meses en llegar a producción.",
+        "Una de las fuentes de demanda es la migración de ERP, los sistemas que gestionan compras, fabricación y contabilidad, desde sistemas heredados a otros más nuevos. El dinero irá a crecer los equipos de ingeniería y de clientes en Londres y Nueva York, y a profundizar en SAP, Salesforce y Oracle.",
+        "Para quien emprende, el caso tiene una lección clara: no compitas donde todos compiten, en generar código más rápido, si hay un cuello de botella anterior sin resolver. Entender el sistema que ya existe, y poner de acuerdo a quien pide el cambio y a quien lo construye, es un trabajo que el cliente paga porque le ahorra meses, no porque sea más moderno."
+      ],
+      "published": "2026-12-11T09:06:07.542560+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/lynxight-capta-15-millones-de-dolares-para-evitar-ahogamientos-en--662b9478.html",
       "tag": "Impacto social",
       "title": "Lynxight capta 15 millones de dólares para evitar ahogamientos en piscinas con IA",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:47:59.877752+00:00",
+  "updated": "2026-12-11T09:06:07.542560+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "Factorial compra Kenjo: así se cerró su mayor adquisición",
+      "show": "Itnig Podcast",
+      "lang": "ES",
+      "why": "David Padilla, cofundador de Kenjo, cuenta la historia detrás de la compra: la primera oferta de Factorial en 2023, los problemas de caja, la vuelta al crecimiento y a la rentabilidad, y cómo se negoció la venta. Una clase práctica de cómo se vende una empresa tras decir que no una vez.",
+      "tool": "33_canvas_de_caso_de_uso_de_ia",
+      "url": "https://itnig.net/podcast/factorial-compra-kenjo-as-se-cerr-su-mayor-adquisici-n-88199ea93b/",
+      "published": "2026-12-10T00:00:00+00:00",
+      "added": "2026-12-11"
+    },
     {
       "title": "Everyone told him to shut down 9 months in—then he hit $10M ARR 2 years later. | John Glasgow, Co-Founder & CEO of Campfire",
       "show": "A Product Market Fit Show",
