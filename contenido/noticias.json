@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "url": "/noticias/pangea-cierra-10-millones-para-crecer-con-ia-y-preparar-su-salida--3e8a931e.html",
+      "tag": "Emprendimiento",
+      "title": "Pangea cierra 10 millones para crecer con IA y preparar su salida a Bolsa",
+      "body": "La agencia española de viajes a medida ha aprobado una operación de 10 millones de euros, con 9 millones ya cubiertos y 1 millón abierto a particulares vía Dozen, para expandirse en 2027 y terminar su plataforma de IA antes de una posible salida a Bolsa en 2027 o 2028.",
+      "lesson": "Pangea no vende solo viajes: combina tiendas, asesores expertos y tecnología propia en un sector que parecía condenado a lo digital. La lección es que la IA rinde más cuando libera a las personas de tareas repetitivas y les deja el trabajo de valor, no cuando sustituye el trato que el cliente paga.",
+      "action": "Lista las tareas repetitivas de tu equipo que una IA podría asumir esta semana y decide qué harían esas personas con el tiempo liberado.",
+      "tool": "11_product_market_fit",
+      "sources": [
+        [
+          "Demócrata",
+          "https://www.democrata.es/economia/pangea-amplia-capital-en-10-millones-para-crecer-antes-de-su-salida-a-bolsa-en-2027-o-2028/"
+        ],
+        [
+          "Preferente",
+          "https://www.preferente.com/noticias-de-agencias-de-viajes/pangea-busca-10-millones-para-acelerar-su-expansion-353527.html"
+        ]
+      ],
+      "paragraphs": [
+        "Pangea anunció el 11 de diciembre una operación de 10 millones de euros para acelerar su crecimiento y preparar una posible salida a Bolsa a finales de 2027 o principios de 2028. Según su comunicado, ya ha cubierto 9 millones con inversores actuales y nuevos, y el millón restante se abre a inversores particulares a través de Dozen Investments, desde 5.000 euros y hasta el 23 de diciembre de 2026.",
+        "Preferente, citando a Expansión, matiza la estructura: 6 millones procederían de una ampliación de capital y el resto de un préstamo de CaixaBank, con una valoración de la compañía en torno a 50 millones de euros y la opción de cotizar en BME o en Euronext París. Su fundador, David Hernández, vincula la decisión final al impacto de la IA en el negocio durante los próximos doce meses.",
+        "El dinero se destinará a la expansión en España y a entrar en 2027 en Chile, Colombia, Estados Unidos y Portugal, según Preferente, y a completar su plataforma tecnológica propia construida con inteligencia artificial. El objetivo declarado es reducir las tareas repetitivas de los asesores para que dediquen más tiempo al diseño de viajes y a la atención personalizada.",
+        "Fundada en 2015, Pangea afirma crecer de media más de un 50 % anual, ser rentable desde 2022 y prever 130 millones de euros en ventas en 2026, con más de 50.000 viajeros y más de 30 tiendas entre España y México, entre locales propios y franquicias Pangea Premium Partners. Su meta es superar los 100 establecimientos en 2030.",
+        "Para quien emprende, el caso rompe un tópico: una agencia física de viajes de larga distancia crece mezclando canal presencial, franquicia y plataforma de IA. La financiación previa a Bolsa, con un tramo minorista regulado, también muestra una vía para incorporar a clientes e inversores particulares antes de cotizar, asumiendo que ni la salida ni la rentabilidad están garantizadas."
+      ],
+      "published": "2026-12-12T08:31:34.805448+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/blynt-levanta-5-56-millones-para-que-cada-empresa-entrene-su-propi-1eeb1d46.html",
+      "tag": "Inteligencia artificial",
+      "title": "Blynt levanta 5,56 millones para que cada empresa entrene su propio modelo de voz",
+      "body": "El laboratorio parisino Blynt, fundado en 2025 por exdirectivos de Sonos, ha cerrado una ronda pre-semilla de 5,56 millones de euros liderada por Daphni, con Arthur Mensch, de Mistral AI, entre los ángeles, para que las empresas creen y posean sus modelos de voz.",
+      "lesson": "Cuando un modelo genérico falla en tu vocabulario, tus clientes o tu idioma, la ventaja pasa a quien adapta el modelo a su dominio y controla el coste por uso. Blynt vende esa propiedad: no alquilar una API cerrada, sino entrenar un modelo abierto propio y desplegarlo donde quieras.",
+      "action": "Prueba tu producto de voz o chat con 20 casos reales de tus clientes y anota dónde falla el modelo genérico antes de pagar por adaptarlo.",
+      "tool": "33_canvas_de_caso_de_uso_de_ia",
+      "sources": [
+        [
+          "EU-Startups",
+          "https://www.eu-startups.com/2026/12/blynt-raises-e5-54-million-with-backing-from-arthur-mensch-to-help-companies-build-their-own-voice-ai-models/"
+        ],
+        [
+          "StartupRise",
+          "https://startuprise.co.uk/blynt-raises-e5-56mn/"
+        ]
+      ],
+      "paragraphs": [
+        "Blynt, laboratorio de IA con sede en París, anunció el 11 de diciembre una ronda pre-semilla de 5,56 millones de euros, unos 6 millones de dólares, liderada por la firma francesa Daphni. Participaron Ovni Capital, Drysdale Ventures, Irregular Expressions, Heartcore, Oprtrs Club, Kima Ventures y Station F, además de ángeles como Arthur Mensch, de Mistral AI, Romain Niccoli, de Pigment, y Charles Gorintin, de Alan.",
+        "La empresa la fundaron en 2025 David Leroy, Alexandre Caulier y Benjamin Lalanne. Leroy y Caulier ocuparon puestos clave en Sonos, donde construyeron Sonos Voice Control; Lalanne fue consejero delegado de Smooss, adquirida por Hopper. Ese historial es el argumento central de Daphni: un equipo que ya ha llevado la voz a millones de usuarios.",
+        "Su plataforma permite conectar el tráfico de voz de una empresa, evaluar modelos con su propio audio, post-entrenarlos y desplegarlos como API en streaming en días, sin un equipo dedicado de IA de voz. El cliente es dueño del modelo resultante y puede ejecutarlo en las GPU de Blynt, en su nube o en sus instalaciones, con costes que la empresa cifra en hasta 40 veces menores que las API genéricas.",
+        "El diagnóstico de Blynt es que incluso los mejores modelos en tiempo real se equivocan en torno a uno de cada cinco turnos de conversación en tráfico real, y que las pilas de voz más baratas cuestan al menos 1,85 euros por hora. Como prueba, cita su trabajo con Mallow en reconocimiento de voz infantil en francés, donde afirma haber superado a nueve API cerradas con un 50 % menos de errores críticos.",
+        "Blynt forma parte de la segunda hornada del programa europeo F/ai y figura en la lista Future 40 de Station F para 2026. Prevé incorporar socios estratégicos a su fábrica de modelos de voz en el primer trimestre de 2027, empezando por voz a texto en tiempo real y ampliando después a texto a voz y voz a voz."
+      ],
+      "published": "2026-12-12T08:31:34.805448+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/hubber-levanta-20-millones-para-asegurar-suelo-con-electricidad-en-80ef6b6c.html",
+      "tag": "Emprendimiento",
+      "title": "Hubber levanta 20 millones para asegurar suelo con electricidad en las ciudades",
+      "body": "La londinense Hubber, creada por el equipo de los supercargadores de Tesla en Reino Unido, ha cerrado una semilla sobresuscrita de 20 millones de dólares para comprar suelo urbano conectado a la red y construir centros de carga rápida para flotas, con Uber como primer cliente.",
+      "lesson": "A veces el cuello de botella no es la tecnología, sino el recurso escaso que la hace posible: en Londres, una conexión eléctrica puede tardar de siete a trece años. Quien asegura ese recurso antes que la demanda convierte una espera administrativa en una ventaja difícil de copiar.",
+      "action": "Identifica el recurso escaso que puede frenar tu crecimiento en dos años —permisos, suelo, datos o talento— y asegura hoy una primera opción sobre él.",
+      "tool": "03_tecnologia_disruptiva",
+      "sources": [
+        [
+          "Tech Funding News",
+          "https://techfundingnews.com/ex-tesla-supercharger-team-raises-20m-to-secure-london-grid-capacity-for-evs-and-ai-data-centres/"
+        ],
+        [
+          "EV Fleet World",
+          "https://evfleetworld.co.uk/ex-tesla-team-raises-15-4m-to-build-ultra-rapid-fleet-charging-hubs-in-london/"
+        ]
+      ],
+      "paragraphs": [
+        "Hubber anunció el 11 de diciembre una ronda semilla sobresuscrita de 20 millones de dólares, unos 15,4 millones de libras, coliderada por Energy Impact Partners, Extantia y Zero Infinity Partners, con Übermorgen Ventures, Endgame Capital y Angel Invest. La empresa, fundada en Londres en 2024, ya había anunciado en agosto de 2025 60 millones de libras en capital comprometido para su cartera de centros de carga.",
+        "Su modelo es asegurar suelo urbano conectado a la red antes de que llegue la demanda, porque las nuevas conexiones de alta potencia en Londres pueden tardar de siete a trece años, frente a tres a siete en otras ciudades europeas. Dice tener ya más de 50 MW de capacidad confirmada en Londres y una cartera en desarrollo de más de 150 MW.",
+        "Su primer producto, el PowerHub, es un centro de carga privado, tipo depósito, para conductores profesionales y flotas comerciales, con bahías ultrarrápidas de hasta 600 kW ampliables a 1 MW. El primero, en Southwark, abrirá a principios de 2027 con 24 bahías, será el primero de 30 sitios previstos en Londres y tendrá a Uber como primer cliente anunciado.",
+        "El equipo procede de la red de supercargadores de Tesla en Reino Unido, con Harry Fox, Hugh Leckie y Connor Selwood como cofundadores. Además de la carga, Hubber ha solicitado permisos para 20 MW de capacidad modular de centros de datos, porque el mismo suelo con electricidad puede servir mañana a flotas autónomas y a computación de IA cercana a la ciudad.",
+        "Para quien emprende en infraestructura o en cualquier sector regulado, la lección es de orden: primero el activo escaso, después el producto. Hubber no compite en cargadores, compite en tiempo hasta tener electricidad, y convierte ese plazo en su foso. La prueba pendiente es transformar la cartera de capacidad en centros operativos a escala."
+      ],
+      "published": "2026-12-12T08:31:34.805448+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/factorial-compra-kenjo-y-agyn-y-lanza-su-laboratorio-de-ia-en-barc-44660827.html",
       "tag": "Emprendimiento",
       "title": "Factorial compra Kenjo y Agyn y lanza su laboratorio de IA en Barcelona",
