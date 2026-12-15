@@ -11,25 +11,25 @@
 <link rel="canonical" href="https://branka.es/">
 <meta property="og:url" content="https://branka.es/">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Branka · Acompañamiento para emprendedores por 90 € al mes</title>
+<title>Branka · Tu primer cliente público: movilidad, educación y govtech</title>
 <link rel="icon" href="branka.png">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Branka">
-<meta property="og:title" content="Branka · Emprende con alguien que ya ha pasado por ahí">
-<meta property="og:description" content="Acompañamiento de un emprendedor con experiencia para reducir riesgos, evitar errores y tomar mejores decisiones. Por 90 € al mes.">
+<meta property="og:title" content="Branka · Tu primer cliente puede ser un ayuntamiento">
+<meta property="og:description" content="Diagnóstico, radar de licitaciones y preparación de piloto para vender al sector público. Para startups de movilidad, educación y govtech.">
 <meta property="og:image" content="https://branka.es/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Branka · Emprende con alguien que ya ha pasado por ahí">
+<meta property="og:image:alt" content="Branka · Tu primer cliente puede ser un ayuntamiento">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@edebenews">
-<meta name="twitter:title" content="Branka · Emprende con alguien que ya ha pasado por ahí">
-<meta name="twitter:description" content="Acompañamiento de un emprendedor con experiencia para reducir riesgos, evitar errores y tomar mejores decisiones. Por 90 € al mes.">
+<meta name="twitter:title" content="Branka · Tu primer cliente puede ser un ayuntamiento">
+<meta name="twitter:description" content="Diagnóstico, radar de licitaciones y preparación de piloto para vender al sector público. Para startups de movilidad, educación y govtech.">
 <meta name="twitter:image" content="https://branka.es/og-image.png">
 <link rel="alternate" type="text/html" href="/noticias.html" title="Actualidad para emprendedores">
-<meta name="description" content="En Branka te acompañamos a emprender. Contrasta decisiones con alguien que ya ha recorrido el camino, reduce riesgos y evita errores. 90 € al mes.">
+<meta name="description" content="Ayudamos a startups y pymes de movilidad sostenible, educación y govtech a conseguir su primer cliente público: diagnóstico de encaje, radar de licitaciones y ayudas, y preparación de tu primer piloto. Diagnóstico en 10 días por 290 €.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -879,49 +879,41 @@ const STAGES = [
   { r: "Hasta 1 M€ de facturación", n: "Crecer", d: "El negocio funciona y toca ordenarlo: primeros fichajes, números bajo control y decisiones de financiación." }
 ];
 const WHY = [
-  ["Experiencia real", "Te acompaña un emprendedor que ya ha vivido retos como los tuyos. Aprendes de su experiencia, no solo de la teoría."],
-  ["Menos errores, menos riesgos", "Contrasta tus decisiones antes de invertir tiempo y dinero. No tienes por qué aprenderlo todo a base de errores."],
-  ["Alguien a tu lado", "Emprender puede ser solitario. Tienes a una persona con experiencia con quien hablar, cuestionar ideas y decidir los siguientes pasos."],
-  ["Más claridad para decidir", "Aterriza tus prioridades, identifica alternativas y avanza con criterio en las decisiones importantes."]
+  ["Conocemos cómo compra lo público", "Contrato menor, abierto simplificado, retos de innovación, compra pública de innovación: cada vía tiene su plazo, su papel y su truco. Te decimos cuál encaja contigo y cuál no."],
+  ["Un piloto vale más que diez clientes pequeños", "Un piloto municipal pagado es ingreso, referencia y la llave del siguiente ayuntamiento. Trabajamos para ese desenlace, no para acumular reuniones."],
+  ["Preparado antes de que salga tu licitación", "ROLECE, solvencia, documentación: prepararse lleva semanas. Llegas presentado, en plazo y con opciones reales, no enterándote el último día."],
+  ["Radar de licitaciones y ayudas", "Filtramos licitaciones, retos govtech/edtech y ayudas por tu sector y zona. Solo lo que te encaja de verdad, con sus plazos."]
 ];
 const HOW = [
-  ["Nos cuentas tu proyecto", "Nos explicas en qué punto estás, cuáles son tus retos y qué decisiones necesitas tomar."],
-  ["Te acompañamos con experiencia", "Compartes tus dudas y decisiones con un emprendedor que ya ha recorrido ese camino."],
-  ["Trabajamos sobre tus retos", "Contrastas opciones, anticipas riesgos y defines los siguientes pasos para tu negocio."],
-  ["Sigues avanzando", "Pones en práctica las decisiones con más claridad y vuelves a contrastar lo que necesites."]
+  ["Diagnóstico en 10 días", "Mapa de administraciones que compran lo tuyo, revisión de aptitud para contratar y plan de 90 días. 290 €, descontables si seguimos."],
+  ["Diseñamos tu piloto vendible", "Alcance acotado, indicadores y precio que una administración puede aprobar. O la licitación que merece la pena presentar."],
+  ["Presentamos con opciones", "Memoria orientada a los criterios de adjudicación, documentación en regla y acompañamiento en las reuniones."],
+  ["Escalamos al siguiente cliente público", "Con el primer contrato o piloto, preparamos la segunda administración y la licitación grande."]
 ];
 function renderHome() {
   setNav(location.hash === "#servicios" ? "servicios" : "inicio");
   app.innerHTML = `
   <section class="hero home"><div class="hero-in">
-    <span class="eyebrow">De emprendedores a emprendedores · 90 € al mes</span>
-    <h1>Emprende con alguien que ya ha pasado por ahí</h1>
-    <p>Emprender no significa decidir solo. Cuenta con un consejero personal que conoce tu negocio, contrasta tus decisiones y te acompaña reunión a reunión. Desde 90 € al mes.</p>
-    <div class="btns"><a class="btn white" href="#servicios">Ver servicios y precios</a><a class="btn ghost" href="#como">Cómo funciona</a></div>
+    <span class="eyebrow">Movilidad sostenible · Educación · Govtech</span>
+    <h1>Tu primer cliente puede ser un ayuntamiento</h1>
+    <p>Ayudamos a startups y pymes a vender al sector público: diagnóstico de encaje, radar de licitaciones y ayudas, y preparación de tu primer piloto o licitación. Sin humo y con plazos claros.</p>
+    <div class="btns"><a class="btn white" href="#solicitar?plan=diagnostico">Quiero mi diagnóstico · 290 €</a><a class="btn ghost" href="#ayudas">Ver ayudas que me encajan</a></div>
   </div></section>
 
-  <h2 class="sec-h">Por qué emprender con acompañamiento</h2>
+  <h2 class="sec-h">Por qué vender al sector público con Branka</h2>
   <div class="incl why">${WHY.map((x, i) => `<div class="inc"><span class="n">${pad(i + 1)}</span><div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div></div>`).join("")}</div>
 
-  <h2 class="sec-h">Te acompañamos en cada etapa</h2>
-  <div class="stages">${STAGES.map((s, i) => `
-    <article class="stage">
-      <span class="srange">${esc(s.r)}</span>
-      <h3>${i + 1}. ${esc(s.n)}</h3>
-      <p>${esc(s.d)}</p>
-    </article>`).join("")}</div>
 
   <h2 class="sec-h" id="como">Cómo funciona</h2>
   <ol class="steps">${HOW.map(x => `<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`).join("")}</ol>
 
   <section class="bk-services" id="servicios" aria-labelledby="bk-services-title">
-<span class="eyebrow">Servicios y precios</span><h2 id="bk-services-title">Un compañero de viaje para tu negocio</h2><p>Elige cómo quieres acompañarte. Una primera conversación gratuita nos permitirá valorar si Branka encaja con tu proyecto.</p>
-<div class="bk-prices"><article class="bk-price "><span class="bk-kicker">Para un reto concreto</span><h3>Sesión estratégica</h3><p class="bk-amount">90 € <small>/ sesión</small></p><p>Una mirada externa para desbloquear una decisión.</p><ul><li>Reunión individual de 90 minutos</li><li>Análisis del reto y alternativas</li><li>Recomendaciones y próximos pasos</li></ul><a class="btn " href="#solicitar?plan=sesion">Solicitar sesión</a></article><article class="bk-price bk-featured"><span class="bk-kicker">Nuestro servicio principal</span><h3>Tu consejero personal</h3><p class="bk-amount">90 € <small>/ mes</small></p><p>Una persona de confianza que conoce tu negocio y te ayuda a avanzar.</p><ul><li>Una reunión mensual de 60 minutos</li><li>Consejero de referencia</li><li>Contraste de decisiones estratégicas</li><li>Seguimiento y prioridades mensuales</li></ul><a class="btn primary" href="#solicitar?plan=personal">Quiero mi consejero</a></article><article class="bk-price "><span class="bk-kicker">Para avanzar con más intensidad</span><h3>Acompañamiento estratégico</h3><p class="bk-amount">120 € <small>/ mes</small></p><p>Más frecuencia para afrontar etapas de crecimiento o cambio.</p><ul><li>Dos reuniones mensuales de 60 minutos</li><li>Todo lo incluido en consejero personal</li><li>Seguimiento de indicadores</li><li>Consultas puntuales entre reuniones</li></ul><a class="btn " href="#solicitar?plan=intensivo">Solicitar acompañamiento</a></article></div><p class="bk-note">Precios sin IVA. Los servicios mensuales se abonan por adelantado y no tienen permanencia. Los trabajos especializados se presupuestan aparte.</p>
-<div class="bk-launch"><div><span class="eyebrow">Programa fundadores</span><h3>Buscamos a nuestros primeros 10 emprendedores</h3><p>Tu consejero personal por <strong>90 €/mes</strong>. Incluye diagnóstico inicial y seguimiento mensual. Sin permanencia.</p></div><a class="btn primary" href="#solicitar?plan=fundadores">Quiero formar parte</a></div>
-<h2 class="sec-h">¿En qué podemos ayudarte?</h2><div class="bk-topics"><article><h3>Estrategia empresarial</h3><p>Modelo de negocio, posicionamiento y prioridades.</p></article><article><h3>Crecimiento y ventas</h3><p>Captación, estrategia comercial y oportunidades.</p></article><article><h3>Viabilidad económica</h3><p>Precios, costes y rentabilidad.</p></article><article><h3>Equipos y liderazgo</h3><p>Organización y decisiones sobre personas.</p></article><article><h3>Nuevos proyectos</h3><p>Validación de ideas y lanzamiento de productos.</p></article><article><h3>Alianzas estratégicas</h3><p>Colaboraciones, socios y nuevas oportunidades.</p></article></div>
-<div class="bk-launch"><div><h3>¿Necesitas algo diferente?</h3><p>Proyectos de consultoría personalizados, con presupuesto a medida.</p></div><a class="btn" href="#solicitar?plan=consultoria">Hablemos de tu reto</a></div>
-<h2 class="sec-h">Preguntas frecuentes</h2><div class="bk-faq"><details><summary>¿Tengo que tener una empresa constituida?</summary><p>No. Podemos acompañarte desde la fase de idea hasta la consolidación de tu negocio.</p></details><details><summary>¿Qué hace mi consejero?</summary><p>Te ayuda a contrastar decisiones, detectar riesgos y definir prioridades. Tú mantienes el control y ejecutas las acciones.</p></details><details><summary>¿Puedo cancelar?</summary><p>Sí. Puedes solicitar la baja antes de la siguiente renovación, sin permanencia.</p></details><details><summary>¿Cómo empezamos?</summary><p>Envíanos tu solicitud. Tendremos una primera conversación gratuita para conocer tu proyecto.</p></details></div></section>
-  <div class="bk-launch"><div><span class="eyebrow">Branka Abierta · Gratis</span><h3>Contrasta tu negocio con otros emprendedores</h3><p>Encuentros online en grupos pequeños para compartir retos y tomar mejores decisiones.</p></div><a class="btn primary" href="#encuentros">Ver encuentros gratuitos</a></div>
+<span class="eyebrow">Servicios y precios</span><h2 id="bk-services-title">Del interés de la administración al piloto pagado</h2><p>Producto cerrado, plazo cerrado y precio cerrado. Si no te encaja, te lo decimos en la primera llamada y te derivamos al radar gratuito de ayudas.</p>
+<div class="bk-prices"><article class="bk-price bk-featured"><span class="bk-kicker">Empieza aquí</span><h3>Diagnóstico Primer cliente público</h3><p class="bk-amount">290 € <small>/ 10 días</small></p><p>A qué administraciones puedes vender y cuál es tu plan de 90 días.</p><ul><li>Mapa de ayuntamientos, diputaciones, universidades y sociedades públicas que compran lo tuyo</li><li>Revisión de aptitud para contratar: ROLECE, solvencia y documentación</li><li>Radar inicial de licitaciones, retos y ayudas que te encajan, con plazos</li><li>Sesión de 60 minutos y plan de 90 días por escrito</li></ul><a class="btn primary" href="#solicitar?plan=diagnostico">Quiero mi diagnóstico</a></article><article class="bk-price"><span class="bk-kicker">Para presentar y optar</span><h3>Sprint Piloto público</h3><p class="bk-amount">890 € <small>+ 5 % a éxito</small></p><p>Propuesta de piloto o licitación lista y presentada en 4-6 semanas.</p><ul><li>Diseño del piloto: alcance, indicadores y precio aprobable</li><li>Memoria y documentación de la oferta en regla</li><li>Acompañamiento en reuniones con la administración</li><li>El 5 % solo se paga si hay adjudicación</li></ul><a class="btn" href="#solicitar?plan=sprint">Quiero mi piloto</a></article><article class="bk-price"><span class="bk-kicker">Para no perder ninguna oportunidad</span><h3>Radar Branka Público</h3><p class="bk-amount">79 € <small>/ mes</small></p><p>Licitaciones, retos y ayudas filtrados para tu sector y tu zona.</p><ul><li>Alertas solo de lo que te encaja, con plazos</li><li>Sesión mensual: qué presentamos y qué descartamos</li><li>Sin permanencia</li></ul><a class="btn" href="#solicitar?plan=radar">Activar mi radar</a></article></div><p class="bk-note">Precios sin IVA. El diagnóstico se descuenta íntegramente si contratas el Sprint. No garantizamos adjudicaciones: garantizamos llegar presentado, en plazo y con opciones reales.</p>
+<div class="bk-launch"><div><span class="eyebrow">Primeras empresas</span><h3>Buscamos a las primeras 5 empresas del foco público</h3><p>Diagnóstico <strong>Primer cliente público</strong> por 290 € para startups de movilidad, educación y govtech. Ya acompañamos a una startup de movilidad sostenible en su camino al primer cliente público.</p></div><a class="btn primary" href="#solicitar?plan=diagnostico">Quiero entrar</a></div>
+<h2 class="sec-h">¿En qué podemos ayudarte?</h2><div class="bk-topics"><article><h3>Primer piloto municipal</h3><p>Alcance, indicadores y precio que una administración puede aprobar.</p></article><article><h3>Licitaciones que te encajan</h3><p>Qué presentamos, qué descartamos y con qué plazos.</p></article><article><h3>Aptitud para contratar</h3><p>ROLECE, solvencia y documentación en regla antes del plazo.</p></article><article><h3>Retos de innovación</h3><p>Programas govtech y edtech que financian pilotos con entidades públicas.</p></article><article><h3>Ayudas y subvenciones</h3><p>Convocatorias para tu sector, sin perder ninguna fecha.</p></article><article><h3>Estrategia comercial pública</h3><p>Qué administración, qué vía de contratación y qué calendario.</p></article></div>
+<div class="bk-launch"><div><span class="eyebrow">Caso en curso</span><h3>Una startup de movilidad sostenible, camino a su primer cliente público</h3><p>La acompañamos en estrategia, aceleración, proceso de venta y gestión de caja. Caso anonimizado, sin nombres.</p></div><a class="btn" href="#solicitar?plan=diagnostico">Quiero algo así</a></div>
+<h2 class="sec-h">Preguntas frecuentes</h2><div class="bk-faq"><details><summary>¿Tengo que tener ya clientes?</summary><p>No. Necesitas un producto vendible o casi: algo que una administración pueda pilotar. Si aún es solo una idea, te lo diremos y te derivaremos a los recursos gratuitos.</p></details><details><summary>¿Garantizáis que me adjudiquen?</summary><p>No, y desconfía de quien lo prometa. Garantizamos llegar presentado, en plazo, con la documentación en regla y una propuesta pensada para los criterios de adjudicación. El 5 % del Sprint solo se paga si hay adjudicación.</p></details><details><summary>¿Qué es eso del ROLECE?</summary><p>El registro oficial de licitadores. Para presentarte a un procedimiento abierto simplificado tienes que estar inscrito, o haberlo solicitado, antes de que cierre el plazo. En el diagnóstico revisamos si estás listo para licitar y qué te falta.</p></details><details><summary>¿Cómo empezamos?</summary><p>Pide el diagnóstico en el formulario. Respondemos en 48 h laborables, hacemos una llamada breve para confirmar encaje y, si encaja, en 10 días tienes tu mapa y tu plan de 90 días.</p></details></div></section>
   <section class="res">
     <div><span class="eyebrow">Recursos gratuitos</span><h2>Herramientas para avanzar con más claridad</h2></div>
     <div class="res-grid">
@@ -936,22 +928,22 @@ function renderHome() {
 
   <section class="apply" id="solicitar">
     <div>
-      <span class="eyebrow">Solicitud</span>
-      <h2>Cuéntanos tu proyecto</h2>
-      <p>Cuéntanos qué estás construyendo y qué decisiones te preocupan. Hablamos en una primera conversación gratuita para valorar qué modalidad encaja contigo.</p>
-      <p class="for">Acompañamiento para quienes están poniendo en marcha o haciendo crecer su negocio. Sin grandes estructuras ni necesidad de ceder participaciones: experiencia emprendedora a tu lado.</p>
+      <span class="eyebrow">Diagnóstico · 290 € · 10 días</span>
+      <h2>Pide tu diagnóstico Primer cliente público</h2>
+      <p>Cuéntanos qué vendes y a qué administración te gustaría llegar. Respondemos en 48 h laborables: si no te encaja, te lo decimos y te derivamos al radar gratuito.</p>
+      <p class="for">Para startups y pymes de movilidad sostenible, educación y govtech con producto vendible. Sin permanencia y sin ceder participaciones.</p>
     </div>
     <form id="apply-form" class="aform" novalidate>
       <label for="f-name">Nombre</label><input id="f-name" name="name" required autocomplete="name">
       <label for="f-mail">Email</label><input id="f-mail" name="email" type="email" required autocomplete="email">
       <label for="f-phone">Móvil</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+34 600 000 000" required minlength="7">
-      <label for="f-proj">Proyecto o empresa</label><input id="f-proj" name="project" required placeholder="Nombre y a qué se dedica">
-      <label for="f-stage">Etapa del proyecto</label>
-      <select id="f-stage" name="stage"><option>Idea, todavía sin clientes</option><option>Primeros clientes</option><option>Facturamos menos de 100.000 €</option><option>Entre 100.000 € y 1 M€</option></select>
-      <label for="f-plan">Servicio de interés</label><select id="f-plan" name="plan"><option value="">Aún no lo sé</option><option value="personal">Consejero personal · 90 €/mes</option><option value="fundadores">Programa fundadores · 90 €/mes</option><option value="intensivo">Acompañamiento estratégico · 120 €/mes</option><option value="sesion">Sesión estratégica · 90 €</option><option value="consultoria">Consultoría a medida</option></select>
-      <label for="f-msg">¿En qué te gustaría recibir acompañamiento?</label><textarea id="f-msg" name="msg" rows="4"></textarea>
+      <label for="f-proj">Empresa y qué vendes</label><input id="f-proj" name="project" required placeholder="Nombre de la empresa y qué vendéis, en una frase">
+      <label for="f-stage">Sector</label>
+      <select id="f-stage" name="stage"><option>Movilidad sostenible</option><option>Educación</option><option>Govtech y servicios públicos</option><option>Otro sector con cliente público</option></select>
+      <label for="f-plan">Qué quieres conseguir</label><select id="f-plan" name="plan"><option value="">Aún no lo sé</option><option value="diagnostico">Diagnóstico Primer cliente público · 290 €</option><option value="sprint">Sprint Piloto público · 890 € + éxito</option><option value="radar">Radar Branka Público · 79 €/mes</option><option value="ayudas">Ayudas a éxito</option></select>
+      <label for="f-msg">¿A qué administración quieres llegar? ¿Hay algún plazo encima de la mesa?</label><textarea id="f-msg" name="msg" rows="4" placeholder="Ayuntamiento, diputación, universidad… y fecha de licitación, reto o ayuda si la hay"></textarea>
       <div class="sr" aria-hidden="true"><label for="f-web">No rellenar</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
-      <button class="btn primary" type="submit">Enviar solicitud</button>
+      <button class="btn primary" type="submit">Pedir diagnóstico</button>
       <small class="dlmsg" id="f-out" aria-live="polite"></small>
     </form>
   </section>`;
@@ -967,7 +959,7 @@ function renderHome() {
     const out = document.getElementById("f-out");
     const btn = form.querySelector("button[type=submit]");
     const v = Object.fromEntries(new FormData(form));
-    if (!v.name.trim() || !v.email.trim() || !v.project.trim() || !v.phone.trim()) { out.textContent = "Rellena nombre, email, móvil y proyecto para enviar la solicitud."; return; }
+    if (!v.name.trim() || !v.email.trim() || !v.project.trim() || !v.phone.trim()) { out.textContent = "Rellena nombre, email, móvil y empresa para enviar la solicitud."; return; }
     if (v.phone.replace(/\D/g, "").length < 7) { out.textContent = "Revisa el número de móvil e incluye el prefijo del país si corresponde."; return; }
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v.email.trim())) { out.textContent = "Revisa el email: parece que no es válido."; return; }
     if (v.plan) v.msg = "Servicio de interés: " + planField.options[planField.selectedIndex].text + "\n\n" + v.msg;
@@ -976,7 +968,7 @@ function renderHome() {
       const r = await fetch("/api/solicitud", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(v) });
       if (!r.ok) throw new Error(String(r.status));
       form.reset();
-      out.textContent = "¡Gracias! Hemos recibido tu solicitud y te escribiremos pronto.";
+      out.textContent = "¡Gracias! Hemos recibido tu solicitud. Te respondemos en 48 h laborables.";
     } catch (err) {
       out.textContent = "No hemos podido enviar tu solicitud ahora mismo. Inténtalo de nuevo en unos minutos.";
     } finally { btn.disabled = false; }
@@ -1658,7 +1650,7 @@ function wireAdmin() {
     const h1 = document.querySelector(".hero.home h1");
     if (h1 && !h1.querySelector(".rot")) {
       wi = 0;
-      h1.innerHTML = 'Emprende con alguien que ya ha <span class="rot"><span>pasado por ahí</span></span>';
+      h1.innerHTML = 'Tu primer cliente puede ser un <span class="rot"><span>ayuntamiento</span></span>';
       if (!reduce) {
         timer = setInterval(() => {
           const r = h1.querySelector(".rot");
