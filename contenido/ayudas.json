@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-18",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -654,6 +654,138 @@
       ],
       "tool": "18_mapa_de_financiacion",
       "checked": "2026-12-09"
+    },
+    {
+      "name": "Ayudas FEDER a proyectos empresariales innovadores, 8ª convocatoria (2027)",
+      "org": "Ciudad Autónoma de Ceuta · PROCESA",
+      "scope": "Ceuta",
+      "type": "Subvención",
+      "amount": "350.000 € en total; cubre hasta el 50% de la inversión en micro y pequeñas empresas y hasta el 40% en medianas.",
+      "for": "Pymes que crean un nuevo establecimiento, o lo amplían o modernizan, en industria, comercio o servicios en Ceuta, con un componente tecnológico o innovador y creación de empleo. Solo cuenta el gasto posterior a la solicitud.",
+      "deadline": "2027-04-30",
+      "opens": "2027-01-04",
+      "status": "proxima",
+      "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947156",
+      "sources": [
+        [
+          "BDNS 947156",
+          "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/947156"
+        ],
+        [
+          "BOCCE nº 6678 (15-12-2026)",
+          "https://elfarodeceuta.es/wp-content/uploads/2026/12/BOCCE_6678_15-12-2026.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-18"
+    },
+    {
+      "name": "Fomento del empleo y autoempleo, convocatoria extraordinaria 2026",
+      "org": "Ciudad Autónoma de Melilla · Proyecto Melilla",
+      "scope": "Melilla",
+      "type": "Subvención",
+      "amount": "Unos 15.900 € por persona que se establece como autónoma (16.397,92 € si pertenece a un colectivo prioritario); 185.500 € para autoempleo.",
+      "for": "Personas desempleadas que ponen en marcha un negocio en Melilla, dadas de alta en el IAE en los 3 meses anteriores a la solicitud y en el RETA, con un proyecto viable. Excluye construcción y empresas de trabajo temporal.",
+      "deadline": "2026-11-24",
+      "status": "cerrada",
+      "url": "https://bomemelilla.es/bome/descargar/BOME-A-2026-1138.pdf",
+      "sources": [
+        [
+          "BOME nº 6422, extracto",
+          "https://bomemelilla.es/bome/descargar/BOME-A-2026-1137.pdf"
+        ],
+        [
+          "BOME nº 6422, Orden",
+          "https://bomemelilla.es/bome/descargar/BOME-A-2026-1138.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-18"
+    },
+    {
+      "name": "Ayudas a la creación, ampliación y diversificación de pymes, especialmente jóvenes 2026",
+      "org": "Ciudad Autónoma de Melilla · Proyecto Melilla",
+      "scope": "Melilla",
+      "type": "Subvención",
+      "amount": "Hasta 40.000 € por proyecto (55.000 € para jóvenes emprendedores), con hasta el 60% de la inversión y hasta 10.000 € para alquiler.",
+      "for": "Pymes con domicilio fiscal en Melilla que se crean, amplían o diversifican. Excluye la construcción y las empresas creadas sobre todo para trabajar con la Administración. Sujeta a minimis.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://bomemelilla.es/bome/descargar/BOME-A-2026-1142.pdf",
+      "sources": [
+        [
+          "BOME nº 6422 (13-10-2026)",
+          "https://bomemelilla.es/bome/descargar/BOME-A-2026-1142.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-18"
+    },
+    {
+      "name": "ENISA Emprendedoras Digitales",
+      "org": "ENISA · Secretaría de Estado de Digitalización e IA",
+      "scope": "España",
+      "type": "Préstamo",
+      "amount": "Préstamos participativos de 25.000 a 1.500.000 €, hasta 9 años con hasta 7 de carencia y normalmente sin garantías.",
+      "for": "Pymes con sede en España en las que una o más mujeres tienen un papel relevante como socias, en el consejo o en la dirección, con un modelo de negocio innovador. Excluye los sectores financiero e inmobiliario.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://boe.es/boe/dias/2026/01/01/pdfs/BOE-A-2026-67.pdf",
+      "sources": [
+        [
+          "BOE-A-2026-67",
+          "https://boe.es/boe/dias/2026/01/01/pdfs/BOE-A-2026-67.pdf"
+        ],
+        [
+          "Ministerio para la Transformación Digital",
+          "https://digital.gob.es/comunicacion/notas-prensa/secretaria-digitalizacion-e-inteligencia-artificial/2026/11/el-programa-emprendedoras-digitales-de-enisa-aporta-8-millones-d"
+        ]
+      ],
+      "tool": "18_mapa_de_financiacion",
+      "checked": "2026-12-18"
+    },
+    {
+      "name": "Ayudas para la creación, crecimiento y consolidación de proyectos emprendedores 2026",
+      "org": "Ayuntamiento de Zaragoza · Zaragoza Activa",
+      "scope": "Aragón",
+      "area": "Zaragoza",
+      "type": "Subvención",
+      "amount": "Hasta el 80% del presupuesto del proyecto, con un máximo de 6.000 € por beneficiario (75.000 € en total).",
+      "for": "Personas o empresas con domicilio fiscal en Zaragoza y 3 años o menos de actividad, vinculadas a un programa municipal (incubadoras o aceleradoras municipales, red Made in Zaragoza, ZAC Growth o similares).",
+      "deadline": "2026-09-17",
+      "status": "cerrada",
+      "url": "https://zaragoza.es/sede/servicio/tramite/30162",
+      "sources": [
+        [
+          "Sede del Ayuntamiento de Zaragoza",
+          "https://zaragoza.es/sede/servicio/tramite/30162"
+        ],
+        [
+          "Bases 2026",
+          "https://www.zaragoza.es/contenidos/ayudasysubvenciones/emprendedores-bases26.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-18"
+    },
+    {
+      "name": "Impulso Emprendedor, XIV edición (2026)",
+      "org": "CEIN · Gobierno de Navarra (préstamos SODENA)",
+      "scope": "Navarra",
+      "type": "Programa",
+      "amount": "Aceleración con mentoría, hasta 64.000 € en premios, 6 meses gratis en el vivero de CEIN y opción a un préstamo participativo de SODENA de hasta 100.000 € para los 3 ganadores.",
+      "for": "Proyectos innovadores y con potencial de crecimiento con domicilio fiscal en Navarra (o compromiso de tenerlo) y un producto mínimo viable. Solo las empresas constituidas pueden optar a premios.",
+      "deadline": "2026-04-12",
+      "status": "cerrada",
+      "url": "https://www.cein.es/programas/impulso-emprendedor",
+      "sources": [
+        [
+          "CEIN, bases 2026",
+          "https://www.cein.es/sites/default/files/2026-03/BASES%202026%20XIV%20EDICI%C3%93N%20IMPULSO%20EMPRENDEDOR.pdf"
+        ]
+      ],
+      "tool": "39_experimentos_y_validacion_de_mvp",
+      "checked": "2026-12-18"
     }
   ]
 }

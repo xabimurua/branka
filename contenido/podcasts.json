@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T09:06:07.542560+00:00",
+  "updated": "2026-12-18T05:50:21.781971+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "How Calendly built a $3 billion business on its own terms",
+      "show": "Masters of Scale",
+      "lang": "EN",
+      "why": "Tope Awotona cuenta cómo creó Calendly con sus ahorros mientras seguía en su trabajo, por qué pasó a un modelo gratuito cuando los usuarios difundían su producto y cómo una sola ronda de 350.000 dólares le obligó a cobrar pronto.",
+      "tool": "40_estrategia_de_precios",
+      "url": "https://mastersofscale.com/how-calendly-built-a-3-billion-business-on-its-own-terms/",
+      "published": "2026-12-10T00:00:00+00:00",
+      "added": "2026-12-18"
+    },
     {
       "title": "Factorial compra Kenjo: así se cerró su mayor adquisición",
       "show": "Itnig Podcast",
