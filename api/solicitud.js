@@ -62,6 +62,15 @@ module.exports = async function handler(req, res) {
     return res.status(400).json({ ok: false, error: "invalid" });
   }
 
+  // Filtro de contenido: pitch de directorio/catálogo con llamada tipo
+  // «send yes» / «no commission», o ese pitch con teléfono ficticio 555-01xx.
+  // Se descarta en silencio, como el honeypot, sin avisar al remitente.
+  const haystack = `${project} ${msg} ${email}`.toLowerCase();
+  const directoryPitch = /(add your (business|company|listing)|directory|catalogue|catalog|list your business|get listed)/.test(haystack);
+  const pitchCall = /(send (us )?(a )?["'“”]?yes|reply (with )?["'“”]?yes|no commission|free for you|completely free|at no cost)/.test(haystack);
+  const fakePhone = /555[\s.-]?01\d\d/.test(phone);
+  if (directoryPitch && (pitchCall || fakePhone)) return res.status(200).json({ ok: true });
+
   const text = [
     `Nombre: ${name}`,
     `Email: ${email}`,
