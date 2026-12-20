@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:50:21.781971+00:00",
+  "updated": "2026-12-20T06:05:16.587514+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "Nadie compraba nuestras ideas hasta que entendimos esto",
+      "show": "El podcast de StartupMat",
+      "lang": "ES",
+      "why": "Jordi Bolet y Roger Salomó comparan proyectos que no vendieron nada con otros que funcionaron, y explican por qué conviene validar la idea y vender antes de construir el producto, apoyándose en un MVP hecho con IA.",
+      "tool": "39_experimentos_y_validacion_de_mvp",
+      "url": "https://podimo.com/es/shows/el-podcast-de-startupmat/episode/205afbdb-1e12-5537-b509-bbd57ec878de",
+      "published": "2026-12-15T00:00:00+00:00",
+      "added": "2026-12-20"
+    },
     {
       "title": "How Calendly built a $3 billion business on its own terms",
       "show": "Masters of Scale",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -786,6 +786,113 @@
       ],
       "tool": "39_experimentos_y_validacion_de_mvp",
       "checked": "2026-12-18"
+    },
+    {
+      "name": "Cheque Inversión 2026-2027 (preparación de rondas de inversión)",
+      "org": "Instituto de Fomento de la Región de Murcia (INFO)",
+      "scope": "Murcia",
+      "type": "Subvención",
+      "amount": "70% del coste de preparar una ronda de inversión (+15 puntos en actividades RIS4): hasta 5.000 € en la primera ronda y 10.000 € en las siguientes.",
+      "for": "Pymes, autónomos y comunidades de bienes de la Región de Murcia de cualquier sector (salvo producción primaria agrícola, pesquera y acuícola) que contraten ayuda externa para preparar la documentación de una ronda con inversores privados: presemilla, semilla o Serie A.",
+      "deadline": "2027-04-30",
+      "status": "abierta",
+      "url": "https://www.borm.es/services/anuncio/842980/pdf",
+      "sources": [
+        [
+          "BORM nº 115, 21/05/2026, extracto de la convocatoria",
+          "https://www.borm.es/services/anuncio/842980/pdf"
+        ],
+        [
+          "INFO, ayudas y subvenciones",
+          "https://www.institutofomentomurcia.es/es/web/portal/ayudas-y-subvenciones"
+        ]
+      ],
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "Ayudas para la entrada de inversores privados en empresas innovadoras (convocatoria 2025-2027)",
+      "org": "Instituto de Fomento de la Región de Murcia (INFO)",
+      "scope": "Murcia",
+      "type": "Subvención",
+      "amount": "Subvención de hasta 180.800 € por empresa, según el portal del INFO, dentro de una convocatoria de 1.000.000 € cofinanciada por FEDER.",
+      "for": "Pymes constituidas como sociedad mercantil, innovadoras y con alto potencial de crecimiento, que desarrollen su proyecto en la Región de Murcia y den entrada a inversores privados en su capital. Excluye la producción primaria agrícola, pesquera y acuícola.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://www.institutofomentomurcia.es/es/web/portal/ayudas-y-subvenciones",
+      "sources": [
+        [
+          "BORM nº 262, 12/11/2025, extracto de la convocatoria",
+          "https://sede.institutofomentomurcia.es/infodirecto/servlet/DownloadFile?id=2187260"
+        ],
+        [
+          "INFO, ayudas y subvenciones (ampliación de plazo anunciada)",
+          "https://www.institutofomentomurcia.es/es/web/portal/ayudas-y-subvenciones"
+        ]
+      ],
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "Adelante Inversión 2026: fomento de la inversión y la productividad empresarial",
+      "org": "Consejería de Economía, Empresas y Empleo · Junta de Comunidades de Castilla-La Mancha",
+      "scope": "Castilla-La Mancha",
+      "type": "Subvención",
+      "amount": "Subvención a fondo perdido para inversiones productivas desde 5.000 € de gasto, hasta 400.000 € por beneficiario; el porcentaje depende del tamaño.",
+      "for": "Pymes, comunidades de bienes y otras entidades sin personalidad jurídica que inviertan en un centro de trabajo en Castilla-La Mancha. Las bases admiten a personas que inician su primera actividad económica y puntúan a las nuevas iniciativas empresariales. Solicitud solo telemática.",
+      "deadline": "2027-03-15",
+      "status": "abierta",
+      "url": "https://www.jccm.es/tramites/1015341",
+      "sources": [
+        [
+          "JCCM, ficha del trámite 1015341",
+          "https://www.jccm.es/tramites/1015341"
+        ],
+        [
+          "Castilla-La Mancha, ficha Adelante Inversión",
+          "https://energia.castillalamancha.es/subvenciones-adelante-inversion-para-el-fomento-de-la-inversion-y-la-mejora-de-la-productividad"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "Préstamos para innovación empresarial de pymes (Fondo Canarias Financia 1)",
+      "org": "SODECAN · Gobierno de Canarias",
+      "scope": "Canarias",
+      "type": "Préstamo",
+      "amount": "Préstamo de 25.000 € a 1.000.000 €, hasta el 85% del coste del proyecto, al Euribor a 1 año + 2,75% (máximo 4% y mínimo 0%).",
+      "for": "Pymes con establecimiento permanente en Canarias que ejecuten allí un proyecto de modernización tecnológica, organizativa o de gestión. No es exclusiva para empresas nuevas, pero sirve a startups y pymes jóvenes con un proyecto de innovación. Abierta hasta agotar presupuesto.",
+      "deadline": null,
+      "status": "permanente",
+      "url": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/6294",
+      "sources": [
+        [
+          "Sede electrónica del Gobierno de Canarias, trámite 6294",
+          "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/6294"
+        ]
+      ],
+      "tool": "18_mapa_de_financiacion",
+      "checked": "2026-12-20"
+    },
+    {
+      "name": "Programa GoToMarket 2026: desarrollo y lanzamiento de productos al mercado",
+      "org": "Consejería de Economía, Empleo y Transformación Digital · Junta de Extremadura",
+      "scope": "Extremadura",
+      "type": "Subvención",
+      "amount": "Para pymes, el 80% de una inversión subvencionable de hasta 120.000 € (sin IVA); para grandes empresas, el 50% hasta 200.000 €. Presupuesto de 2,5 M€ para pymes y 1 M€ para grandes empresas.",
+      "for": "Empresas con centro productivo en Extremadura y al menos 5 trabajadores de media. Las creadas después del 1/1/2020 quedan exentas de ese mínimo si están certificadas como startup por ENISA, son pyme innovadora o su proyecto viene de un I+D+i con fondos públicos. Plazo de un mes desde la publicación en el DOE del 23/11/2026.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://doe.juntaex.es/pdfs/doe/2026/2250o/26062895.pdf",
+      "sources": [
+        [
+          "DOE nº 225, 23/11/2026, convocatoria GoToMarket",
+          "https://doe.juntaex.es/pdfs/doe/2026/2250o/26062895.pdf"
+        ]
+      ],
+      "tool": "39_experimentos_y_validacion_de_mvp",
+      "checked": "2026-12-20"
     }
   ]
 }

@@ -1,6 +1,102 @@
 {
   "items": [
     {
+      "url": "/noticias/busup-consigue-3-5-millones-de-bbva-spark-para-crecer-en-estados-u-f98c5574.html",
+      "tag": "Financiación",
+      "title": "BusUp consigue 3,5 millones de BBVA Spark para crecer en Estados Unidos sin ceder capital",
+      "body": "La empresa de movilidad corporativa BusUp ha recibido 3,5 millones de euros de financiación de BBVA Spark para su expansión internacional, sobre todo en Estados Unidos, y para reforzar su plataforma con inteligencia artificial.",
+      "lesson": "La deuda para empresas tecnológicas en crecimiento permite financiar una etapa concreta sin repartir más capital, pero solo encaja cuando ya hay ingresos recurrentes y un plan claro para devolverla.",
+      "action": "Calcula cuántos meses de caja tienes y qué parte de tu próximo crecimiento podrías financiar con deuda en lugar de con una ronda de capital.",
+      "tool": "18_mapa_de_financiacion",
+      "sources": [
+        [
+          "BBVA",
+          "https://www.bbva.com/es/innovacion/bbva-spark-financia-con-35-millones-de-euros-el-crecimiento-de-busup-en-estados-unidos-y-su-apuesta-por-la-ia/"
+        ],
+        [
+          "El Referente",
+          "https://elreferente.es/inversiones/bbva-spark-financia-con-35-millones-de-euros-a-busup"
+        ],
+        [
+          "Emprendedores",
+          "https://emprendedores.es/startups/rondas-busup-ngl-biomixing-loud-intelligence/"
+        ]
+      ],
+      "paragraphs": [
+        "BusUp, una empresa tecnológica dedicada a organizar el trayecto diario de los empleados hasta su lugar de trabajo, ha cerrado una operación de 3,5 millones de euros con BBVA Spark, la unidad del banco que financia a compañías tecnológicas en crecimiento. La operación se anunció el 15 de diciembre.",
+        "Su producto diseña rutas de autobús compartidas y flexibles para plantillas de empresas, y las optimiza con inteligencia artificial. Según la compañía, además de facilitar el desplazamiento, esto ayuda a las organizaciones a reducir la huella de carbono asociada a los viajes de sus empleados.",
+        "El dinero irá a tres frentes: entrar en nuevos mercados, con Estados Unidos como prioridad, seguir desarrollando su plataforma con IA y diversificar sus fuentes de financiación para la nueva etapa de crecimiento. La operación cuenta con el respaldo de fondos europeos NextGenerationEU, del Fondo Europeo de Inversiones y del compartimento español del programa InvestEU.",
+        "El detalle más interesante para quien emprende está en lo que explicó su director financiero, Víctor de Parga: esta financiación les permite pagar la expansión y la inversión en IA sin diluir a sus accionistas. Es decir, no es una ronda en la que entran nuevos socios, sino dinero que se devuelve.",
+        "Este tipo de financiación, conocida como venture debt o deuda para empresas en crecimiento, se ha vuelto más habitual en España. Suele complementar a las rondas de capital y lo ofrecen bancos y fondos especializados a empresas que ya tienen ingresos y cierta previsibilidad, no a proyectos que todavía buscan su primer cliente."
+      ],
+      "published": "2026-12-20T06:05:16.587514+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/loud-intelligence-levanta-1-5-millones-para-colocar-anuncios-en-el-7322cce3.html",
+      "tag": "Inteligencia artificial",
+      "title": "Loud Intelligence levanta 1,5 millones para colocar anuncios en el momento justo de podcasts y vídeos",
+      "body": "La startup madrileña Loud Intelligence, que usa IA para analizar contenidos de audio y vídeo y elegir dónde encajan mejor los anuncios, ha cerrado una ronda de 1,5 millones de euros liderada por Encomenda y Faraday.",
+      "lesson": "Loud Intelligence no compite por tener más datos de los usuarios, sino por entender mejor el contenido. Buscar un ángulo que la regulación y el mercado favorecen puede ser una ventaja frente a gigantes con más recursos.",
+      "action": "Escribe en una frase qué haces de forma distinta a tu competidor más grande y comprueba si tus tres últimos clientes te eligieron por eso.",
+      "tool": "06_value_proposition_canvas",
+      "sources": [
+        [
+          "El Referente",
+          "https://elreferente.es/inversiones/loud-intelligence-levanta-15-millones-de-euros-en-una-ronda-liderada-por-encomenda-y-faraday"
+        ],
+        [
+          "Ecosistema Startup",
+          "https://ecosistemastartup.com/loud-intelligence-adtech-de-audio-levanta-e15m/"
+        ],
+        [
+          "Emprendedores",
+          "https://emprendedores.es/startups/rondas-busup-ngl-biomixing-loud-intelligence/"
+        ]
+      ],
+      "paragraphs": [
+        "Loud Intelligence, una empresa de tecnología publicitaria fundada en 2023, ha levantado 1,5 millones de euros en una ronda liderada por Encomenda y Faraday Venture Partners, con la participación de Dozen Investments y varios business angels. Encomenda ya había invertido en 2024 con su fondo Encomenda Seed II y ahora amplía su apuesta.",
+        "Su plataforma analiza con inteligencia artificial podcasts, programas y emisiones de vídeo: de qué hablan, qué emociones transmiten y con qué tono. Con eso propone a las marcas en qué contenidos y en qué minutos concretos conviene insertar su publicidad, en lugar de perseguir al usuario con datos personales.",
+        "La compañía trabaja ya con más de 90 anunciantes, entre ellos L'Oréal, Leroy Merlin y Visa, y con las principales agencias de medios de España. También ha empezado a crecer fuera, con presencia en Portugal y México.",
+        "Con el dinero quiere desarrollar su propuesta llamada Attention, pensada para captar mejor la atención del público y mejorar el rendimiento de las campañas, acelerar la expansión internacional y consolidar el equipo en España. Según la tesis publicada por Dozen y recogida por Ecosistema Startup, la ronda se hizo con una valoración previa de 7 millones de euros.",
+        "El caso ilustra una idea útil: en un mercado dominado por grandes plataformas, una startup puede abrirse hueco eligiendo un problema concreto que esas plataformas atienden peor. Aquí, el audio y el vídeo, donde la gente pasa mucho tiempo pero la publicidad todavía está poco optimizada."
+      ],
+      "published": "2026-12-20T06:05:16.587514+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/replit-compra-cline-el-agente-de-programacion-de-codigo-abierto-en-367d599d.html",
+      "tag": "Mercado",
+      "title": "Replit compra Cline, el agente de programación de código abierto, en su mayor adquisición",
+      "body": "Replit, la plataforma para crear software con agentes de IA, ha comprado Cline, un agente de programación de código abierto con más de 15 millones de descargas. Según The Information, el precio ronda los 110 millones de dólares, pagados en acciones.",
+      "lesson": "Un producto de código abierto con muchos usuarios puede valer mucho aunque facture poco: la comunidad y el equipo son el activo. Pero también implica que el producto puede cambiar de manos y de condiciones de un día para otro.",
+      "action": "Revisa qué herramientas de IA críticas usa tu equipo y anota qué harías si una de ellas dejara de aceptar nuevos usuarios o cambiara de precio mañana.",
+      "tool": "36_datos_privacidad_y_riesgos_de_ia",
+      "sources": [
+        [
+          "TechStartups",
+          "https://techstartups.com/2026/12/16/replit-acquires-ai-coding-rival-cline-for-around-110-million-paying-6-5-million-per-employee"
+        ],
+        [
+          "Dealroom",
+          "https://dealroom.co/news/182535-replit-buys-cline-in-its-largest-deal-near-a-110m-valuation"
+        ],
+        [
+          "Unite.AI",
+          "https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/"
+        ]
+      ],
+      "paragraphs": [
+        "Replit anunció el 16 de diciembre la compra de Cline, un agente de programación con inteligencia artificial de código abierto. Es su cuarta adquisición en los últimos meses, después de Chroma, Resonate y Atta, y la más grande hasta ahora. Las condiciones no se han hecho públicas, pero The Information publicó que la operación se pagó en acciones y que el precio está cerca de la última valoración de Cline, 110 millones de dólares.",
+        "Cline nació como un proyecto de hackathon en junio de 2024, creado por Saoud Rizwan. En julio de 2025 levantó 32 millones de dólares entre su ronda semilla y su Serie A. Según Replit, acumula más de 15 millones de descargas y más de 100.000 usuarios activos diarios, y empresas como Samsung, SAP y Oracle lo usan.",
+        "Con la compra, todo el equipo de Cline se incorpora a Replit, unas 17 personas según TechStartups. Replit gana la tecnología que permite ejecutar agentes dentro de la propia infraestructura del cliente, algo que piden muchas grandes empresas por seguridad, y que complementa su plataforma en la nube.",
+        "Cline seguirá siendo de código abierto, con licencia Apache 2.0, pero ya no admite nuevos registros y sus suscripciones de pago no se renovarán. Los créditos existentes podrán usarse hasta el 15 de enero de 2027, y los usuarios de ClinePass recibirán un mes gratis de Replit Pro.",
+        "Para quien emprende hay dos lecturas. La primera: en el mercado de la IA, equipos pequeños con un producto muy usado se están vendiendo bien, aunque sus ingresos sean modestos; TechStartups recuerda que Cline iba camino de facturar solo unos pocos millones al año. La segunda: si tu negocio depende de una herramienta de terceros, su compra puede cambiarte las condiciones casi sin aviso."
+      ],
+      "published": "2026-12-20T06:05:16.587514+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/solar-materials-cierra-25-millones-para-reciclar-paneles-solares-a-ed3274cd.html",
       "tag": "Impacto social",
       "title": "Solar Materials cierra 25 millones para reciclar paneles solares a escala europea",
