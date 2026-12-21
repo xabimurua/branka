@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:05:16.587514+00:00",
+  "updated": "2026-12-21T06:03:43.116214+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "Episode 863 | Zero Click Marketing: Building a Brand When Traffic Dries Up (with Rand Fishkin)",
+      "show": "Startups For the Rest of Us",
+      "lang": "EN",
+      "why": "Rand Fishkin explica cómo hacer marketing cuando casi ninguna búsqueda acaba en clic: por qué fiarse poco de la atribución, medir con pruebas de incrementalidad, priorizar la confianza sobre el alcance y repetir pocos canales que funcionen.",
+      "tool": "41_plan_comercial_y_embudo_de_ventas",
+      "url": "https://www.startupsfortherestofus.com/episodes/episode-863-zero-click-marketing-building-a-brand-when-traffic-dries-up-with-rand-fishkin",
+      "published": "2026-12-15T00:00:00+00:00",
+      "added": "2026-12-21"
+    },
     {
       "title": "Nadie compraba nuestras ideas hasta que entendimos esto",
       "show": "El podcast de StartupMat",

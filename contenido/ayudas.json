@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -416,7 +416,7 @@
         ]
       ],
       "tool": "14_plan_negocio",
-      "checked": "2026-11-24"
+      "checked": "2026-12-21"
     },
     {
       "name": "Subvenciones para la promoción del empleo autónomo 2026",
@@ -893,6 +893,138 @@
       ],
       "tool": "39_experimentos_y_validacion_de_mvp",
       "checked": "2026-12-20"
+    },
+    {
+      "name": "Fondo Crecimiento Emprendedores Innovadores (SRP)",
+      "org": "Sociedad Regional de Promoción del Principado de Asturias (SRP)",
+      "scope": "Asturias",
+      "type": "Préstamo",
+      "amount": "Préstamos subordinados o participativos de 50.000 a 200.000 €, de 5 a 7 años con hasta 2 de carencia, a Euribor + 2-3 puntos y sin comisiones",
+      "for": "Sociedades mercantiles de emprendedores y pequeñas empresas innovadoras, tecnológicas o con producto diferencial y alto potencial de crecimiento, asturianas o que se instalen en Asturias. No financia a autónomos persona física. Se puede solicitar en cualquier momento del año.",
+      "deadline": null,
+      "status": "permanente",
+      "url": "https://www.srp.es/en/companies/entrepreneurs/",
+      "sources": [
+        [
+          "SRP · Emprendedores",
+          "https://www.srp.es/en/companies/entrepreneurs/"
+        ],
+        [
+          "SRP · Preguntas frecuentes",
+          "https://srp.es/preguntas-frecuentes/"
+        ],
+        [
+          "IDEPA",
+          "https://www.idepa.es/detalle-ayuda/-/asset_publisher/EorU9gEBOv3g/content/ayuda-no-idepa-sociedad-regional-de-promocion-del-principado-de-asturias-sr-1"
+        ]
+      ],
+      "tool": "18_mapa_de_financiacion",
+      "checked": "2026-12-21"
+    },
+    {
+      "name": "Innovación y sostenibilidad del comercio local y artesanal 2027 (CO300C)",
+      "org": "Xunta de Galicia · Consellería de Emprego, Comercio e Emigración",
+      "scope": "Galicia",
+      "type": "Subvención",
+      "amount": "Hasta el 60 % en digitalización (máx. 18.750 €), 80 % en modernización (máx. 20.000 €) y 80 % en sostenibilidad (máx. 2.500 €)",
+      "for": "Pequeño comercio minorista (hasta 10 personas empleadas en el local y 300 m² de venta) y talleres artesanos inscritos en el Registro General de Artesanía de Galicia. Plazo de un mes desde el 4 de enero de 2027. Incompatible con la ayuda al emprendimiento TR880A.",
+      "deadline": null,
+      "opens": "2027-01-04",
+      "status": "proxima",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261218/AnuncioG0767-011226-0002_es.html",
+      "sources": [
+        [
+          "DOG núm. 242, 18/12/2026",
+          "https://www.xunta.gal/dog/Publicados/2026/20261218/AnuncioG0767-011226-0002_es.html"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-21"
+    },
+    {
+      "name": "Apoyo a los emprendedores en Tierra de Campos 2026",
+      "org": "Junta de Castilla y León · FAFECYL",
+      "scope": "Castilla y León",
+      "area": "Tierra de Campos",
+      "type": "Subvención",
+      "amount": "15.000 € fijos por persona que se establezca como autónoma en la comarca",
+      "for": "Personas desempleadas e inscritas que se den de alta como autónomas entre el 17/03/2026 y el 31/12/2026 con centro de trabajo en un municipio de Tierra de Campos. Deben mantener alta y centro 2 años e invertir al menos 5.000 € en el inicio. No vale haber sido autónomo en los 6 meses previos.",
+      "deadline": "2027-01-15",
+      "status": "abierta",
+      "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285649584366/Propuesta",
+      "sources": [
+        [
+          "Junta de Castilla y León",
+          "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285649584366/Propuesta"
+        ]
+      ],
+      "tool": "14_plan_negocio",
+      "checked": "2026-12-21"
+    },
+    {
+      "name": "Mercat-PoC: garantías para spin-offs de investigación 2024-2027",
+      "org": "Generalitat de Catalunya · Departament de Recerca i Universitats (ACCIÓ, IFEM)",
+      "scope": "Cataluña",
+      "type": "Mixta",
+      "amount": "Financiación de IFEM de 50.000 a 200.000 € por proyecto (préstamo participativo, convertible o capital) con garantía pública del 80 % del riesgo",
+      "for": "Pequeñas empresas no cotizadas registradas en Cataluña hace 5 años o menos, surgidas de universidades, centros CERCA, centros tecnológicos u hospitalarios, que quieran llevar al mercado resultados de investigación con un coinversor privado. Sujeto a fondos disponibles.",
+      "deadline": "2027-07-05",
+      "status": "abierta",
+      "url": "https://www.accio.gencat.cat/en/serveis/convocatories-dajuts/llistat-ajuts/tramits/11-Ajuts-en-forma-de-garantia-doperacions-de-financament-per-a-empreses-fruit-de-la-recerca-per-al-desenvolupament-de-proves-de-concepte-MERCAT-PoC",
+      "sources": [
+        [
+          "ACCIÓ",
+          "https://www.accio.gencat.cat/en/serveis/convocatories-dajuts/llistat-ajuts/tramits/11-Ajuts-en-forma-de-garantia-doperacions-de-financament-per-a-empreses-fruit-de-la-recerca-per-al-desenvolupament-de-proves-de-concepte-MERCAT-PoC"
+        ],
+        [
+          "Tràmits gencat",
+          "https://tramits.gencat.cat/en/tramits/tramits-temes/11-Ajuts-en-forma-de-garantia-doperacions-de-financament-per-a-empreses-fruit-de-la-recerca-per-al-desenvolupament-de-proves-de-concepte-MERCAT-PoC"
+        ]
+      ],
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "checked": "2026-12-21"
+    },
+    {
+      "name": "Fondo Start Up de Andalucía TRADE 2026-2030",
+      "org": "Andalucía TRADE · gestora Mar Océana Venture Capital",
+      "scope": "Andalucía",
+      "type": "Capital",
+      "amount": "Capital o préstamo participativo, habitualmente de 300.000 a 400.000 € por empresa y hasta 600.000 € con seguimiento; fondo de 12,12 M€",
+      "for": "Startups innovadoras tecnológicas o digitales en fase pre-semilla o semilla, pymes con centro operativo en Andalucía, menos de 7 años y facturación inferior a 1 M€, al corriente con Hacienda y Seguridad Social. Se solicita a la gestora; la ficha oficial aún figura como «próximamente».",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://www.andaluciatrade.es/instrumentos-financieros/",
+      "sources": [
+        [
+          "Andalucía TRADE",
+          "https://www.andaluciatrade.es/instrumentos-financieros/"
+        ]
+      ],
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "checked": "2026-12-21"
+    },
+    {
+      "name": "EIC Pathfinder Open 2027",
+      "org": "Consejo Europeo de Innovación (EIC) · Horizonte Europa",
+      "scope": "Europa",
+      "type": "Subvención",
+      "amount": "Subvenciones de hasta 4 M€ por proyecto, más ayudas booster de 50.000 € y mentoría; presupuesto de 166 M€",
+      "for": "Proyectos de investigación visionaria en cualquier ámbito científico o tecnológico, presentados por un consorcio de al menos 3 entidades de 3 países (startups, pymes, universidades, centros). Fase 1 hasta el 25/02/2027; la fase 2, por invitación, cierra el 16/09/2027.",
+      "deadline": "2027-02-25",
+      "status": "abierta",
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en",
+      "sources": [
+        [
+          "European Innovation Council",
+          "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en"
+        ],
+        [
+          "FFG",
+          "https://www.ffg.at/europa/heu/eic/calls/pathfinder_open_2027"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-21"
     }
   ]
 }

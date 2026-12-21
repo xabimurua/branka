@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "url": "/noticias/y-combinator-elige-a-melso-una-gestoria-con-agentes-de-ia-nacida-e-9d32a6f6.html",
+      "tag": "Inteligencia artificial",
+      "title": "Y Combinator elige a Melso, una gestoría con agentes de IA nacida en Barcelona, como única startup española de su lote",
+      "body": "La aceleradora invierte 500.000 dólares en Melso, que lleva la contabilidad, las nóminas y los impuestos de pequeñas empresas con agentes de IA conectados a la Agencia Tributaria. Su equipo se muda a San Francisco en enero.",
+      "lesson": "Melso no ha puesto una capa de IA sobre el software de siempre: ha reconstruido el motor contable, fiscal y de nóminas para que los agentes trabajen de principio a fin. Cuando un servicio aburrido y regulado se rehace desde cero con IA, aparece una ventaja difícil de copiar.",
+      "action": "Elige una tarea repetitiva de tu negocio (facturas, nóminas, informes) y anota hoy cada paso que da una persona para hacerla. Marca cuáles podría hacer un agente y cuáles necesitan revisión humana.",
+      "tool": "32_mapa_de_procesos_para_automatizar_con_ia",
+      "sources": [
+        [
+          "Ara",
+          "https://es.ara.cat/economia/tecnologia/gestoria-catalana-ia-melso-viajara-silicon-valley_1_5931682.html"
+        ],
+        [
+          "Dealroom",
+          "https://dealroom.co/news/179255-y-combinator-backs-spain-s-only-pick-accounting-startup-melso-with-500k/"
+        ],
+        [
+          "Emprendedores",
+          "https://emprendedores.es/startups/financiacion-startups-cierre-2026/"
+        ]
+      ],
+      "paragraphs": [
+        "Melso, una gestoría digital creada en Barcelona hace apenas unos meses, ha sido seleccionada por Y Combinator para su lote de invierno de 2027. Es la única empresa española entre las cerca de 200 elegidas, y recibe la inversión estándar de la aceleradora: 500.000 dólares, unos 459.000 euros al cambio.",
+        "Detrás está Albert Salgueda, neurocientífico que antes cofundó Altan y desarrolló agentes de IA en Krea. El equipo, de cuatro personas, se trasladará a San Francisco en enero para seguir el programa, con Gustaf Alströmer, socio de Y Combinator, como mentor.",
+        "La propuesta es una gestoría en la que agentes de IA se encargan de la contabilidad, las nóminas y la presentación de impuestos de pymes y autónomos. Las personas pasan a un papel de revisión y de asesoría estratégica, en lugar de teclear asientos y modelos.",
+        "La diferencia que reivindica la empresa es técnica: en vez de colocar agentes sobre programas contables existentes, ha construido su propio libro contable, su motor fiscal y su motor de nóminas, conectados directamente con la Agencia Tributaria. Una empresa puede contratarla desde un asistente de IA como Claude, y una asesoría puede integrar sus funciones mediante una API.",
+        "Según Dealroom, Melso prevé cerrar en los próximos meses una ronda semilla de varios millones de euros. No es la única que ataca este mercado: en Barcelona y Madrid han surgido otras gestorías con IA que han levantado capital este otoño, señal de que la administración de pymes es uno de los terrenos donde la IA aplicada está entrando con más fuerza."
+      ],
+      "published": "2026-12-21T06:03:43.116214+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/kime-levanta-5-8-millones-para-que-las-marcas-sepan-como-las-recom-34de4fa2.html",
+      "tag": "Inteligencia artificial",
+      "title": "KIME levanta 5,8 millones para que las marcas sepan cómo las recomiendan ChatGPT y otros asistentes de IA",
+      "body": "La startup nórdica KIME, con oficinas en Copenhague y Estocolmo, cierra una ronda semilla de 5,8 millones de euros liderada por Seed Capital y con Riccardo Zacconi, fundador de King, entre sus nuevos inversores.",
+      "lesson": "Cada vez más clientes preguntan a un asistente de IA antes de buscar en Google. Si tu marca no aparece en esas respuestas, existes menos aunque tu web esté bien posicionada. Entender qué fuentes usan esos asistentes ya forma parte del marketing básico.",
+      "action": "Pregunta hoy a dos asistentes de IA distintos por la mejor solución para el problema que resuelves en tu ciudad o sector. Apunta qué marcas citan, qué fuentes mencionan y si apareces tú.",
+      "tool": "41_plan_comercial_y_embudo_de_ventas",
+      "sources": [
+        [
+          "Tech.eu",
+          "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/"
+        ],
+        [
+          "Unite.AI",
+          "https://www.unite.ai/kime-raises-5-8m-seed-round-to-scale-ai-search-platform/"
+        ]
+      ],
+      "paragraphs": [
+        "KIME, una startup con oficinas en Copenhague y Estocolmo, ha cerrado una ronda semilla de 5,8 millones de euros. La lidera el fondo danés Seed Capital, repiten PSV Tech y Nordic Makers, y entran como inversores varios business angels europeos, entre ellos Riccardo Zacconi, fundador de King, la empresa de Candy Crush.",
+        "Su producto se presenta como un sistema operativo para la búsqueda con IA. Muestra a una marca cómo la recomiendan los asistentes de IA, qué fuentes alimentan esas respuestas y por qué un competidor sale mejor parado. Es el equivalente, para ChatGPT y compañía, de lo que fueron las herramientas de posicionamiento en buscadores.",
+        "La empresa habla de un mercado «Business-to-Agent»: cada vez más, son agentes de IA los que buscan, comparan e incluso compran en nombre de personas y empresas. Para atenderlo, KIME ha añadido agentes propios que redactan correos de contacto, contenidos para la web y el blog, y resuelven ajustes técnicos, midiendo después el efecto en la visibilidad.",
+        "Según Tech.eu, la plataforma se lanzó comercialmente en otoño de 2025 y ya tiene clientes en más de 25 países. Unite.AI cifra en más de 400 los equipos de marketing que la usan. El dinero se destinará a ampliar el equipo, desarrollar más capacidades autónomas para empresas y agencias, y acelerar la expansión internacional.",
+        "Para quien empieza, la noticia confirma una tendencia: el tráfico que llega desde buscadores se reduce y parte de la decisión de compra ocurre dentro de una conversación con una IA. Ser citado por fuentes fiables, tener contenidos claros y reseñas reales gana peso frente a pelear solo por la primera posición en Google."
+      ],
+      "published": "2026-12-21T06:03:43.116214+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/busup-consigue-3-5-millones-de-bbva-spark-para-crecer-en-estados-u-f98c5574.html",
       "tag": "Financiación",
       "title": "BusUp consigue 3,5 millones de BBVA Spark para crecer en Estados Unidos sin ceder capital",
