@@ -11,7 +11,8 @@ module.exports = async function handler(req, res) {
     return res.status(405).json({ ok: false });
   }
   const { GMAIL_USER, GMAIL_APP_PASSWORD } = process.env;
-  const CONTACT_EMAIL = process.env.CONTACT_EMAIL || GMAIL_USER;
+  // Los avisos llegan al buzón de Branka, con copia a CONTACT_EMAIL.
+  const NOTIFY = [...new Set(["branka@branka.es", process.env.CONTACT_EMAIL || GMAIL_USER])];
   if (!GMAIL_USER || !GMAIL_APP_PASSWORD) return res.status(503).json({ ok: false, error: "not_configured" });
 
   let body = req.body || {};
@@ -29,7 +30,7 @@ module.exports = async function handler(req, res) {
     });
     await transporter.sendMail({
       from: `"Branka" <${GMAIL_USER}>`,
-      to: CONTACT_EMAIL,
+      to: NOTIFY,
       replyTo: email,
       subject: "Branka · Newsletter · alta",
       text: `Nueva suscripción a la newsletter\n\nEmail: ${email}\nDesde: ${from || "web"}\nFecha: ${new Date().toISOString()}`,
