@@ -434,7 +434,7 @@ h1 { letter-spacing: -.035em; }
 a { color: var(--brand); text-underline-offset: .18em; }
 .eyebrow { color: var(--brand); font-weight: 600; font-size: 15px; }
 
-header.top { background: rgba(255,255,255,.94); box-shadow: none; border-bottom: 1px solid transparent; transition: border-color .2s; }
+header.top { background: #fff; box-shadow: none; border-bottom: 1px solid transparent; transition: border-color .2s; }
 header.top.scrolled { border-bottom-color: var(--line); }
 header.top .wrap { min-height: 76px; }
 .brand { color: var(--text); font-family: var(--font-display); font-weight: 500; font-size: 27px; letter-spacing: -.03em; gap: 10px; }
@@ -592,6 +592,39 @@ footer .wrap { display: block; }
   .foot { grid-template-columns: 1fr; }
   .bk-launch, .bk-launch.plain { flex-direction: column; align-items: flex-start; }
 }
+
+/* ---------- Efectos ---------- */
+.say { font-family: var(--font-display); font-size: clamp(34px, 5.4vw, 70px); line-height: 1.06; letter-spacing: -.035em; max-width: 19ch; margin: clamp(80px, 11vw, 150px) 0 0; text-wrap: balance; }
+.say span { color: #d9cdc8; transition: color .35s; }
+.say span.lit { color: var(--text); }
+.sea .sun { transform: translateY(calc(var(--p, 0) * -64px)); }
+.sea .fleet { transform: translateX(calc(var(--p, 0) * 110px)); }
+.sea .arrive { animation: arrive 2.2s cubic-bezier(.16, .8, .24, 1) both; }
+@keyframes arrive { from { transform: translateX(-190px); } }
+.hero.home h1 { animation: unveil 1s cubic-bezier(.16, .8, .24, 1) both; }
+@keyframes unveil { from { clip-path: inset(0 0 100% 0); transform: translateY(.22em); } to { clip-path: inset(-10% -5% -20% -5%); } }
+#app .draw { --rule: var(--line); border-top-color: transparent !important; background: linear-gradient(var(--rule), var(--rule)) no-repeat 0 0 / 0 1px border-box; transition: background-size .9s cubic-bezier(.16, .8, .24, 1) calc(var(--i) * 110ms); }
+#app .draw.in { background-size: 100% 1px; }
+#app .stage.draw, #app .ruled > .draw:first-child { --rule: var(--text); }
+#app .res-card.draw { border-bottom-color: transparent; background-position: 0 100%; }
+.btn:active, nav.main a.navcta:active { transform: scale(.97); }
+.btn { transition: background-color .2s, transform .15s; }
+.res-card b { transition: transform .3s cubic-bezier(.16, .8, .24, 1), color .2s; }
+.res-card span { transition: color .2s; }
+.res-card:hover b { text-decoration: none; }
+@media (hover: hover) {
+  .res-card:hover b { transform: translateX(14px); }
+  .res-grid:has(.res-card:hover) .res-card:not(:hover) b { color: #a3948e; }
+  .bk-price:not(.bk-featured) { transition: background-color .25s; }
+  .bk-price:not(.bk-featured):hover { background: var(--sky); }
+  .bk-price:not(.bk-featured):hover .btn { background: #fff; }
+}
+.bk-faq details { interpolate-size: allow-keywords; }
+.bk-faq details::details-content { block-size: 0; overflow: clip; transition: block-size .35s cubic-bezier(.16, .8, .24, 1), content-visibility .35s allow-discrete; }
+.bk-faq details[open]::details-content { block-size: auto; }
+header.top { view-transition-name: cabecera; }
+::view-transition-old(root) { animation-duration: .16s; }
+::view-transition-new(root) { animation-duration: .32s; }
 </style>
 </head>
 <body>
@@ -984,14 +1017,17 @@ function renderHome() {
     <div class="btns"><a class="btn primary" href="#servicios">Ver servicios y precios</a><a class="btn ghost" href="#como">Cómo funciona</a></div>
   </div>
     <svg class="sea" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-      <circle cx="905" cy="212" r="118" fill="#ec8f35"/>
+      <circle class="sun" cx="905" cy="212" r="118" fill="#ec8f35"/>
       <path d="M0 214H1440V400H0Z" fill="#a52b17"/>
       <path d="M0 268C240 250 420 292 700 274S1180 254 1440 276V400H0Z" fill="#8f2311"/>
       <path d="M0 330C280 310 520 352 800 332S1240 318 1440 336V400H0Z" fill="#7a1c0d"/>
-      <g fill="none" stroke="#f8c79d" stroke-width="3" stroke-linecap="round"><path d="M800 232h210M826 246h150M858 260h84" stroke="#ec8f35"/><path d="M566 318C640 300 720 284 806 274M590 332C680 318 760 300 832 282" opacity=".7"/></g>
+      <path d="M800 232h210M826 246h150M858 260h84" fill="none" stroke="#ec8f35" stroke-width="3" stroke-linecap="round"/>
+      <g class="fleet"><g class="arrive"><g fill="none" stroke="#f8c79d" stroke-width="3" stroke-linecap="round"><path d="M566 318C640 300 720 284 806 274M590 332C680 318 760 300 832 282" opacity=".7"/></g>
       <g class="boat b"><path d="M868 92 868 244 962 244C950 186 916 130 868 92Z" fill="#fff"/><path d="M856 122 856 244 794 244C802 198 822 154 856 122Z" fill="#fdeadb"/><path d="M770 254H990C976 284 950 296 918 296H830C802 296 782 280 770 254Z" fill="#1f100c"/></g>
-      <g class="boat"><path d="M498 172 498 304 580 304C570 254 540 206 498 172Z" fill="#fdeadb"/><path d="M416 314H600C588 340 566 350 540 350H468C444 350 426 338 416 314Z" fill="#1f100c"/></g>
+      <g class="boat"><path d="M498 172 498 304 580 304C570 254 540 206 498 172Z" fill="#fdeadb"/><path d="M416 314H600C588 340 566 350 540 350H468C444 350 426 338 416 314Z" fill="#1f100c"/></g></g></g>
     </svg></section>
+
+  <p class="say">Sin grandes estructuras ni necesidad de ceder participaciones: experiencia emprendedora a tu lado.</p>
 
   <section class="split">
     <div><h2 class="sec-h">Por qué emprender con acompañamiento</h2><p>Con experiencia en sector público y contratación pública, educación y movilidad sostenible.</p></div>
@@ -1623,7 +1659,23 @@ function route() {
   if (h === "herramientas") return renderLibrary();
   renderHome();
 }
-window.addEventListener("hashchange", route);
+/* Cambio de sección: dentro de la portada se desliza; entre páginas hay un fundido. */
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+function go() {
+  const [h, query] = location.hash.replace("#", "").split("?");
+  const spot = { "": "top", inicio: "top", como: "como", servicios: "servicios", solicitar: "solicitar" }[h];
+  if (spot && app.querySelector(".hero.home")) {
+    setNav(h === "servicios" ? "servicios" : "inicio");
+    const plan = new URLSearchParams(query || "").get("plan"), field = document.getElementById("f-plan");
+    if (plan && [...field.options].some(o => o.value === plan)) field.value = plan;
+    if (spot === "top") window.scrollTo(0, 0); else document.getElementById(spot).scrollIntoView();
+    return;
+  }
+  const root = document.documentElement;
+  const swap = () => { root.style.scrollBehavior = "auto"; route(); root.style.scrollBehavior = ""; };
+  if (document.startViewTransition && !calm.matches) document.startViewTransition(swap); else swap();
+}
+window.addEventListener("hashchange", go);
 const resourceNav = document.getElementById("nav-resources");
 const resourceSummary = resourceNav.querySelector("summary");
 const resourceMenu = resourceNav.querySelector(".nav-resources-menu");
@@ -1716,12 +1768,50 @@ function wireAdmin() {
 })();
 </script>
 <script>
-/* Filete bajo la cabecera al bajar por la página. */
+/* Efectos: velero que navega con el scroll, frase que se entinta y filetes que se trazan. */
 (() => {
-  const header = document.querySelector("header.top");
-  const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 12);
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+  const header = document.querySelector("header.top"), app = document.getElementById("app");
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let sea = null, words = [], queued = false;
+
+  const paint = () => {
+    queued = false;
+    header.classList.toggle("scrolled", window.scrollY > 12);
+    if (calm) return;
+    if (sea) sea.style.setProperty("--p", Math.min(1, window.scrollY / 700).toFixed(3));
+    if (words.length) {
+      const top = words[0].parentElement.getBoundingClientRect().top, vh = window.innerHeight;
+      const lit = (vh * .88 - top) / (vh * .5) * words.length;
+      words.forEach((w, i) => w.classList.toggle("lit", i < lit));
+    }
+  };
+  const ask = () => { if (!queued) { queued = true; requestAnimationFrame(paint); } };
+
+  const seen = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting || e.boundingClientRect.top < 0) { e.target.classList.add("in"); seen.unobserve(e.target); }
+  }), { rootMargin: "0px 0px -8% 0px" });
+
+  const setup = () => {
+    sea = app.querySelector(".sea");
+    words = [];
+    const say = app.querySelector(".say");
+    if (!calm) {
+      if (say) {
+        say.innerHTML = say.textContent.split(" ").map(w => `<span>${w}</span>`).join(" ");
+        words = [...say.children];
+      }
+      app.querySelectorAll(".ruled > div, .stage, .res-card, .bk-topics article, .bk-faq details").forEach(el => {
+        el.classList.add("draw");
+        el.style.setProperty("--i", [...el.parentElement.children].indexOf(el) % 3);
+        seen.observe(el);
+      });
+    }
+    paint();
+  };
+  new MutationObserver(setup).observe(app, { childList: true });
+  setup();
+  window.addEventListener("scroll", ask, { passive: true });
+  window.addEventListener("resize", ask);
 })();
 </script>
 </body>
