@@ -252,9 +252,6 @@ nav.main a.navcta[aria-current="page"] { background: #fff; color: var(--red); }
 .aform input, .aform select, .aform textarea { border: 1px solid var(--line); border-radius: 10px; padding: 11px 12px; background: var(--bg); width: 100%; }
 .aform input:focus, .aform select:focus, .aform textarea:focus { outline: none; border-color: var(--orange); box-shadow: 0 0 0 3px rgba(236,143,53,.2); }
 .aform .btn { margin-top: 10px; }
-.hero.home { padding-top: 64px; padding-bottom: 56px; }
-.hero.home h1 { max-width: 16ch; font-size: clamp(36px, 6vw, 64px); }
-.hero.home .btns { margin-top: 10px; }
 .btn.ghost { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.8); }
 .mentor-band { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; background: var(--brand); color: #fff; border-radius: 20px; padding: 28px; margin-top: 34px; }
 .mentor-band .eyebrow { color: #ffcd96; }
@@ -464,17 +461,47 @@ nav.main a.navcta:hover { background: var(--deep); color: #fff; }
 .route .dot { background: #fff; border: 1px solid var(--brand); color: var(--brand); }
 .route button[aria-pressed="true"] .dot { background: var(--brand); color: #fff; border-color: var(--brand); }
 
-/* Portada */
-.hero.home { padding: clamp(48px, 7vw, 92px) 20px 0; overflow: hidden; background: linear-gradient(#fdeadb, #f8c79d 78%); text-align: center; }
-.hero.home .hero-in { max-width: 900px; margin: 0 auto; justify-items: center; gap: 22px; position: relative; z-index: 1; }
-.hero.home h1 { font-size: clamp(44px, 7.6vw, 96px); max-width: 13ch; line-height: .97; letter-spacing: -.045em; }
-.hero.home p { max-width: 54ch; font-size: clamp(17px, 1.6vw, 20px); text-wrap: pretty; }
-.hero.home .btns { justify-content: center; margin: 4px 0 0; }
-.hero.home .btns .btn { padding: 15px 26px; font-size: 17px; }
-.sea { display: block; width: calc(100% + 40px); max-width: none; height: clamp(230px, 27vw, 400px); margin: 8px -20px 0; }
-.sea .boat { animation: bob 7s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
-.sea .boat.b { animation-duration: 5.5s; animation-delay: -2s; }
-@keyframes bob { from { transform: translateY(-2px) rotate(-1.4deg); } to { transform: translateY(4px) rotate(1.6deg); } }
+/* Portada: travesía en trainera */
+.voyage { height: 470vh; height: 470svh; margin: 0 calc(50% - 50vw + 16px); }
+.stage-view { position: sticky; top: 76px; height: calc(100vh - 92px); height: calc(100svh - 92px); min-height: 480px; border-radius: 32px; overflow: hidden; background: var(--sky); isolation: isolate; }
+.stage-view canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.leg { position: absolute; left: clamp(24px, 6vw, 96px); top: clamp(28px, 8vh, 84px); max-width: 560px; will-change: transform, opacity; }
+.leg h2 { font-size: clamp(42px, min(7.4vw, 12.4vh), 112px); font-weight: 400; line-height: .95; letter-spacing: -.045em; }
+.leg:nth-of-type(2) h2 { font-size: clamp(36px, min(5vw, 9vh), 76px); }
+.leg b { display: block; font-weight: 600; font-size: 18px; margin-top: 18px; }
+.leg p { font-size: clamp(17px, min(1.5vw, 2.5vh), 20px); margin: 10px 0 0; max-width: 40ch; color: #3d1d14; text-wrap: pretty; }
+.leg h2 + p { margin-top: 20px; }
+.leg.first { left: 20px; right: 20px; max-width: none; top: clamp(24px, 6.5vh, 72px); display: grid; justify-items: center; text-align: center; gap: clamp(14px, 2.4vh, 22px); }
+.leg.first h1 { font-size: clamp(42px, min(6.7vw, 11.4vh), 100px); font-weight: 400; line-height: .97; letter-spacing: -.045em; max-width: 24ch; animation: unveil 1s cubic-bezier(.16, .8, .24, 1) both; }
+.leg.first p { max-width: 58ch; margin: 0; }
+.leg.first .btns { justify-content: center; }
+.leg.first .btn { padding: 14px 25px; font-size: 17px; }
+.hint { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; color: #fff1e8; font-weight: 500; font-size: 16px; pointer-events: none; }
+.voyage.calm { height: auto; }
+.voyage.calm .stage-view { position: static; height: auto; overflow: visible; background: none; display: grid; gap: 40px; }
+.voyage.calm canvas { position: absolute; height: calc(100svh - 92px); min-height: 480px; border-radius: 32px; }
+.voyage.calm .stage-view { position: relative; top: 0; }
+.voyage.calm .leg { position: relative; left: auto; right: auto; top: auto; margin: 0 clamp(8px, 6vw, 96px); }
+.voyage.calm .leg.first { min-height: calc(100svh - 92px); align-content: start; padding-top: 48px; }
+.voyage.calm .hint { display: none; }
+@media (max-height: 700px) and (min-width: 761px) { .leg.first p { font-size: 16px; } .leg.first .btn { padding: 11px 20px; font-size: 16px; } }
+@media (max-width: 760px) {
+  .voyage { margin: 0 calc(50% - 50vw + 8px); }
+  .stage-view { top: 60px; height: calc(100svh - 68px); border-radius: 24px; }
+  .leg { left: 20px; right: 20px; }
+  .leg.first { left: 14px; right: 14px; gap: 14px; }
+  .leg.first p { font-size: 16px; }
+  .leg.first .btn { padding: 12px 14px; font-size: 15px; }
+  .leg.first .btns { flex-wrap: nowrap; }
+}
+@media (max-width: 760px) and (max-height: 680px) {
+  .leg { top: 20px; }
+  .leg.first { top: 18px; gap: 10px; }
+  .leg.first h1 { font-size: 36px; }
+  .leg h2 { font-size: 36px !important; }
+  .leg b { margin-top: 10px; font-size: 16px; }
+  .leg p, .leg.first p { font-size: 15px; line-height: 1.42; }
+}
 
 /* Secciones: título a la izquierda, contenido a la derecha */
 .sec-h { font-size: clamp(32px, 3.8vw, 48px); font-weight: 400; margin: clamp(56px, 7vw, 88px) 0 24px; line-height: 1.04; }
@@ -597,11 +624,6 @@ footer .wrap { display: block; }
 .say { font-family: var(--font-display); font-size: clamp(34px, 5.4vw, 70px); line-height: 1.06; letter-spacing: -.035em; max-width: 19ch; margin: clamp(80px, 11vw, 150px) 0 0; text-wrap: balance; }
 .say span { color: #d9cdc8; transition: color .35s; }
 .say span.lit { color: var(--text); }
-.sea .sun { transform: translateY(calc(var(--p, 0) * -64px)); }
-.sea .fleet { transform: translateX(calc(var(--p, 0) * 110px)); }
-.sea .arrive { animation: arrive 2.2s cubic-bezier(.16, .8, .24, 1) both; }
-@keyframes arrive { from { transform: translateX(-190px); } }
-.hero.home h1 { animation: unveil 1s cubic-bezier(.16, .8, .24, 1) both; }
 @keyframes unveil { from { clip-path: inset(0 0 100% 0); transform: translateY(.22em); } to { clip-path: inset(-10% -5% -20% -5%); } }
 #app .draw { --rule: var(--line); border-top-color: transparent !important; background: linear-gradient(var(--rule), var(--rule)) no-repeat 0 0 / 0 1px border-box; transition: background-size .9s cubic-bezier(.16, .8, .24, 1) calc(var(--i) * 110ms); }
 #app .draw.in { background-size: 100% 1px; }
@@ -1011,21 +1033,17 @@ const HOW = [
 function renderHome() {
   setNav(location.hash === "#servicios" ? "servicios" : "inicio");
   app.innerHTML = `
-  <section class="hero home"><div class="hero-in">
-    <h1>Emprende con alguien que ya ha pasado por ahí</h1>
-    <p>Emprender no significa decidir solo. Cuenta con un consejero personal que conoce tu negocio, contrasta tus decisiones y te acompaña reunión a reunión. Desde 90 € al mes.</p>
-    <div class="btns"><a class="btn primary" href="#servicios">Ver servicios y precios</a><a class="btn ghost" href="#como">Cómo funciona</a></div>
-  </div>
-    <svg class="sea" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-      <circle class="sun" cx="905" cy="212" r="118" fill="#ec8f35"/>
-      <path d="M0 214H1440V400H0Z" fill="#a52b17"/>
-      <path d="M0 268C240 250 420 292 700 274S1180 254 1440 276V400H0Z" fill="#8f2311"/>
-      <path d="M0 330C280 310 520 352 800 332S1240 318 1440 336V400H0Z" fill="#7a1c0d"/>
-      <path d="M800 232h210M826 246h150M858 260h84" fill="none" stroke="#ec8f35" stroke-width="3" stroke-linecap="round"/>
-      <g class="fleet"><g class="arrive"><g fill="none" stroke="#f8c79d" stroke-width="3" stroke-linecap="round"><path d="M566 318C640 300 720 284 806 274M590 332C680 318 760 300 832 282" opacity=".7"/></g>
-      <g class="boat b"><path d="M868 92 868 244 962 244C950 186 916 130 868 92Z" fill="#fff"/><path d="M856 122 856 244 794 244C802 198 822 154 856 122Z" fill="#fdeadb"/><path d="M770 254H990C976 284 950 296 918 296H830C802 296 782 280 770 254Z" fill="#1f100c"/></g>
-      <g class="boat"><path d="M498 172 498 304 580 304C570 254 540 206 498 172Z" fill="#fdeadb"/><path d="M416 314H600C588 340 566 350 540 350H468C444 350 426 338 416 314Z" fill="#1f100c"/></g></g></g>
-    </svg></section>
+  <section class="voyage" id="travesia"><div class="stage-view">
+    <canvas aria-hidden="true"></canvas>
+    <div class="leg first">
+      <h1>Emprende con alguien que ya ha pasado por ahí</h1>
+      <p>Emprender no significa decidir solo. Cuenta con un consejero personal que conoce tu negocio, contrasta tus decisiones y te acompaña reunión a reunión. Desde 90&nbsp;€ al&nbsp;mes.</p>
+      <div class="btns"><a class="btn primary" href="#servicios">Ver servicios y precios</a><a class="btn ghost" href="#como">Cómo funciona</a></div>
+    </div>
+    <div class="leg"><h2>Trece reman de espaldas. Uno ve lo que viene.</h2><p>En una trainera, quien rema no ve hacia dónde va: el patrón mira por todos. Tú mueves el negocio; tu consejero te avisa de lo que hay delante.</p></div>
+    ${STAGES.map(s => `<div class="leg"><h2>${esc(s.n)}</h2><b>${esc(s.r)}</b><p>${esc(s.d)}</p></div>`).join("")}
+    <span class="hint" aria-hidden="true">Baja para remar</span>
+  </div></section>
 
   <p class="say">Sin grandes estructuras ni necesidad de ceder participaciones: experiencia emprendedora a tu lado.</p>
 
@@ -1033,14 +1051,6 @@ function renderHome() {
     <div><h2 class="sec-h">Por qué emprender con acompañamiento</h2><p>Con experiencia en sector público y contratación pública, educación y movilidad sostenible.</p></div>
     <div class="ruled">${WHY.map(x => `<div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div>`).join("")}</div>
   </section>
-
-  <h2 class="sec-h">Te acompañamos en cada etapa</h2>
-  <div class="stages">${STAGES.map((s, i) => `
-    <article class="stage">
-      <span class="srange">${esc(s.r)}</span>
-      <h3>${esc(s.n)}</h3>
-      <p>${esc(s.d)}</p>
-    </article>`).join("")}</div>
 
   <h2 class="sec-h" id="como">Cómo funciona</h2>
   <ol class="steps">${HOW.map(x => `<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`).join("")}</ol>
@@ -1664,7 +1674,7 @@ const calm = matchMedia("(prefers-reduced-motion: reduce)");
 function go() {
   const [h, query] = location.hash.replace("#", "").split("?");
   const spot = { "": "top", inicio: "top", como: "como", servicios: "servicios", solicitar: "solicitar" }[h];
-  if (spot && app.querySelector(".hero.home")) {
+  if (spot && app.querySelector(".voyage")) {
     setNav(h === "servicios" ? "servicios" : "inicio");
     const plan = new URLSearchParams(query || "").get("plan"), field = document.getElementById("f-plan");
     if (plan && [...field.options].some(o => o.value === plan)) field.value = plan;
@@ -1767,18 +1777,18 @@ function wireAdmin() {
   } catch (e) { /* la página funciona sin vídeos guardados */ }
 })();
 </script>
+<script src="trainera.js"></script>
 <script>
-/* Efectos: velero que navega con el scroll, frase que se entinta y filetes que se trazan. */
+/* Efectos: trainera (trainera.js), frase que se entinta y filetes que se trazan. */
 (() => {
   const header = document.querySelector("header.top"), app = document.getElementById("app");
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let sea = null, words = [], queued = false;
+  let words = [], queued = false;
 
   const paint = () => {
     queued = false;
     header.classList.toggle("scrolled", window.scrollY > 12);
     if (calm) return;
-    if (sea) sea.style.setProperty("--p", Math.min(1, window.scrollY / 700).toFixed(3));
     if (words.length) {
       const top = words[0].parentElement.getBoundingClientRect().top, vh = window.innerHeight;
       const lit = (vh * .88 - top) / (vh * .5) * words.length;
@@ -1792,7 +1802,8 @@ function wireAdmin() {
   }), { rootMargin: "0px 0px -8% 0px" });
 
   const setup = () => {
-    sea = app.querySelector(".sea");
+    const voyage = app.querySelector(".voyage");
+    if (voyage) Trainera(voyage);
     words = [];
     const say = app.querySelector(".say");
     if (!calm) {
