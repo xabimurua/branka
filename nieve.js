@@ -1,36 +1,23 @@
 /* Nieve de Navidad: copos suaves sobre toda la página, del 1 de diciembre al 6 de enero.
-   No bloquea clics, se puede quitar con el botón y no arranca si se pide menos movimiento.
+   No bloquea clics y no arranca si se pide menos movimiento.
    Para probarla fuera de temporada: branka.es/?nieve  ·  Sin librerías. */
 (() => {
   const now = new Date(), month = now.getMonth(), day = now.getDate();
   const season = month === 11 || (month === 0 && day <= 6);
   if (!season && !new URLSearchParams(location.search).has("nieve")) return;
 
-  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches, KEY = "branka-nieve";
-  let saved = null;
-  try { saved = localStorage.getItem(KEY); } catch (e) { /* sin almacenamiento: vale el valor por defecto */ }
-  let on = saved ? saved === "si" : !calm;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
   const style = document.createElement("style");
   style.textContent = `
-    .nieve { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 40; pointer-events: none; opacity: 0; transition: opacity .7s; }
-    .nieve.on { opacity: 1; }
-    .nieve-btn { position: fixed; left: 16px; bottom: 16px; z-index: 41; width: 44px; height: 44px; padding: 0; display: grid; place-items: center; border-radius: 50%; border: 1px solid #e3dbd7; background: #fff; color: #6a5852; cursor: pointer; }
-    .nieve-btn[aria-pressed="true"] { color: #a52b17; }
-    .nieve-btn:hover { border-color: #a52b17; }
-    .nieve-btn svg { width: 22px; height: 22px; }
-    @media print { .nieve, .nieve-btn { display: none; } }`;
+    .nieve { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 40; pointer-events: none; }
+    @media print { .nieve { display: none; } }`;
   document.head.append(style);
 
   const canvas = document.createElement("canvas");
   canvas.className = "nieve";
   canvas.setAttribute("aria-hidden", "true");
-  const btn = document.createElement("button");
-  btn.className = "nieve-btn";
-  btn.type = "button";
-  btn.setAttribute("aria-label", "Nieve");
-  btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M20.2 7.2 3.8 16.8M9.5 4 12 6.4 14.5 4M9.5 20l2.5-2.4 2.5 2.4M3.7 10.7l3.3-1-.8-3.4M20.3 13.3l-3.3 1 .8 3.4M20.3 10.7l-3.3-1 .8-3.4M3.7 13.3l3.3 1-.8 3.4"/></svg>';
-  document.body.append(canvas, btn);
+  document.body.append(canvas);
 
   /* Copo difuminado, dibujado una sola vez por color: blanco sobre el mar, azul muy claro sobre las zonas blancas. */
   const dot = rgb => {
@@ -82,21 +69,10 @@
   };
   const play = () => {
     cancelAnimationFrame(raf);
-    if (on && !document.hidden) { last = performance.now(); scrolled = scrollY; raf = requestAnimationFrame(frame); }
+    if (!document.hidden) { last = performance.now(); scrolled = scrollY; raf = requestAnimationFrame(frame); }
   };
-  const show = () => {
-    canvas.classList.toggle("on", on);
-    btn.setAttribute("aria-pressed", String(on));
-    btn.title = on ? "Quitar la nieve" : "Poner la nieve";
-    play();
-  };
-  btn.addEventListener("click", () => {
-    on = !on;
-    try { localStorage.setItem(KEY, on ? "si" : "no"); } catch (e) { /* solo dura esta visita */ }
-    show();
-  });
   document.addEventListener("visibilitychange", play);
   addEventListener("resize", size);
   size();
-  show();
+  play();
 })();
