@@ -423,7 +423,7 @@ nav.main a { white-space: nowrap; padding: 8px 12px; font-size: 15px; }
 
 /* ---------- Capa editorial ----------
    Fondo blanco, titulares en Newsreader, filetes finos y un solo color de marca.
-   La portada lleva una ilustración: dos barcos, uno abre camino al otro («branka» es proa en euskera). */
+   La portada es el mar («branka» es proa en euskera), dibujado en mar.js. */
 html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 body { -webkit-font-smoothing: antialiased; overflow-x: clip; }
 h1, h2, h3, .res-card b, .free-card b, .band b, .bk-price .bk-amount, .big-res b { font-family: var(--font-display); font-weight: 400; letter-spacing: -.022em; }
@@ -461,7 +461,7 @@ nav.main a.navcta:hover { background: var(--deep); color: #fff; }
 .route .dot { background: #fff; border: 1px solid var(--brand); color: var(--brand); }
 .route button[aria-pressed="true"] .dot { background: var(--brand); color: #fff; border-color: var(--brand); }
 
-/* Portada: travesía en trainera */
+/* Portada: el mar */
 .voyage { height: 470vh; height: 470svh; margin: 0 calc(50% - 50vw + 16px); }
 .stage-view { position: sticky; top: 76px; height: calc(100vh - 92px); height: calc(100svh - 92px); min-height: 480px; border-radius: 32px; overflow: hidden; background: var(--sky); isolation: isolate; }
 .stage-view canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
@@ -1777,9 +1777,9 @@ function wireAdmin() {
   } catch (e) { /* la página funciona sin vídeos guardados */ }
 })();
 </script>
-<script src="trainera.js"></script>
+<script src="mar.js"></script>
 <script>
-/* Efectos: trainera (trainera.js) y filetes que se trazan. */
+/* Efectos: el mar de la portada (mar.js) y filetes que se trazan. */
 (() => {
   const header = document.querySelector("header.top"), app = document.getElementById("app");
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1797,7 +1797,7 @@ function wireAdmin() {
 
   const setup = () => {
     const voyage = app.querySelector(".voyage");
-    if (voyage) Trainera(voyage);
+    if (voyage) Mar(voyage);
     if (!calm) {
       app.querySelectorAll(".ruled > div, .stage, .res-card, .bk-topics article, .bk-faq details").forEach(el => {
         el.classList.add("draw");
