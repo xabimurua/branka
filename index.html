@@ -539,6 +539,15 @@ nav.main a.navcta:hover { background: var(--deep); color: #fff; }
 .bk-services > h2.sec-h { font-size: clamp(32px, 3.8vw, 48px); margin: clamp(56px, 7vw, 88px) 0 24px; }
 .bk-services > p { max-width: 58ch; font-size: 18px; }
 .bk-services > .bk-note { font-size: 15px; max-width: 80ch; }
+.team { margin: clamp(72px, 9vw, 120px) 0 0; scroll-margin-top: 100px; }
+.team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3vw, 40px); }
+.team .face { background: var(--sky); border-radius: 28px; overflow: hidden; }
+.team .face img { display: block; width: 100%; height: auto; }
+.team h3 { font-size: 28px; margin: 20px 0 2px; }
+.team p { margin: 0 0 12px; color: var(--muted); }
+.team .role { color: var(--text); font-weight: 600; }
+.team article > a { display: inline-block; padding: 6px 0; color: var(--brand); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 760px) { .team-grid { grid-template-columns: 1fr; gap: 44px; } }
 .bk-prices { margin: 40px 0 18px; gap: 0; border: 1px solid var(--line); border-radius: 28px; padding: 8px; }
 .bk-price, .bk-price.bk-featured { border: 0; border-radius: 22px; padding: 28px 26px; background: none; box-shadow: none; }
 .bk-price h3 { font-size: 28px; }
@@ -1086,6 +1095,8 @@ function renderHome() {
 
   <h2 class="sec-h" id="como">Cómo funciona</h2>
   <ol class="steps">${HOW.map(x => `<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`).join("")}</ol>
+
+  <section class="team" id="consejeros" aria-labelledby="team-t"><h2 class="sec-h" id="team-t">Tus consejeros</h2><div class="team-grid"><article><div class="face"><img src="/consejeros/martin-beitia.webp" width="720" height="720" loading="lazy" alt="Retrato ilustrado de Martin Beitia"></div><h3>Martin Beitia</h3><p class="role">Consejero</p><p>Lidera innovación, diseño e investigación en Iberia. Ha participado en el nacimiento de varios proyectos en el País Vasco.</p><a href="https://www.linkedin.com/in/martinbeitia/" target="_blank" rel="noopener" aria-label="LinkedIn de Martin Beitia">LinkedIn</a></article><article><div class="face"><img src="/consejeros/gloria-gubianas.webp" width="720" height="720" loading="lazy" alt="Retrato ilustrado de Gloria Gubianas"></div><h3>Gloria Gubianas</h3><p class="role">Consejera</p><p>Cofundadora y CEO de Hemper, marca de moda regenerativa hecha a mano en Nepal. Antes cofundó Sheedo. Mujer Emprendedora del Año en España en 2019.</p><a href="https://www.linkedin.com/in/gloria-gubianas-blanes/" target="_blank" rel="noopener" aria-label="LinkedIn de Gloria Gubianas">LinkedIn</a></article><article><div class="face"><img src="/consejeros/xabi-murua.webp" width="720" height="720" loading="lazy" alt="Retrato ilustrado de Xabi Murua"></div><h3>Xabi Murua</h3><p class="role">Consejero</p><p>Cofundador de Osoigo Next y Osoigo Data. Ha sido profesor en Mondragon Unibertsitatea.</p><a href="https://www.linkedin.com/in/xabimurua/" target="_blank" rel="noopener" aria-label="LinkedIn de Xabi Murua">LinkedIn</a></article></div></section>
 
   <section class="bk-services" id="servicios" aria-labelledby="bk-services-title">
 <h2 id="bk-services-title">Un compañero de viaje para tu negocio</h2><p>Elige cómo quieres acompañarte. Una primera conversación gratuita nos permitirá valorar si Branka encaja con tu proyecto.</p>
