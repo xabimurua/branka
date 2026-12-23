@@ -39,13 +39,13 @@ def layout(title, description, content, relpath, schema=None):
     jsonld = f'<script type="application/ld+json">{safe_json}</script>' if schema else ""
     # Imagen para X/Twitter, LinkedIn, WhatsApp… Las redes exigen URL absoluta: usa SITE_URL o el dominio público.
     base = SITE_URL or "https://branka.es"
-    image = esc(base + "/og-image.png")
+    image = esc(base + "/og-branka.png")
     social = (
         f'<meta property="og:url" content="{esc(base + "/" + relpath)}"><meta property="og:site_name" content="Branka">'
         f'<meta property="og:locale" content="es_ES">\n'
         f'<meta property="og:image" content="{image}"><meta property="og:image:width" content="1200">'
-        f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="Branka">\n'
-        f'<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@edebenews">'
+        f'<meta property="og:image:height" content="630"><meta property="og:image:alt" content="Branka. Emprende con alguien que ya ha pasado por ahí, sobre un mar al atardecer">\n'
+        f'<meta name="twitter:card" content="summary_large_image">'
         f'<meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description[:155])}">'
         f'<meta name="twitter:image" content="{image}">'
     )
@@ -55,6 +55,7 @@ def layout(title, description, content, relpath, schema=None):
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)} | Branka</title><meta name="description" content="{esc(description[:155])}">
 <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="icon" type="image/png" href="/branka.png"><link rel="apple-touch-icon" href="/branka.png"><meta name="theme-color" content="#ffffff">
 {canonical}<meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description[:155])}">
 {social}
@@ -128,7 +129,7 @@ def main():
         schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":intro,
                   "datePublished":published.isoformat(),"inLanguage":"es",
                   "author":{"@type":"Organization","name":"Branka"},
-                  "publisher":{"@type":"Organization","name":"Branka"},
+                  "publisher":{"@type":"Organization","name":"Branka","url":"https://branka.es/","logo":{"@type":"ImageObject","url":"https://branka.es/branka.png"}},
                   "citation":[source[1] for source in sources]}
         if SITE_URL:
             schema["mainEntityOfPage"] = SITE_URL + "/" + relpath
@@ -178,7 +179,7 @@ def main():
 <h2>Cuándo utilizarla</h2><p>{esc(t.get("cuando", ""))}</p>
 {example}<p><a href="{esc(app_url)}">Abrir la herramienta y su plantilla en Branka</a></p>
 <p><a href="/noticias.html">Noticias relacionadas con emprendimiento</a></p></article>'''
-        tool_schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":short,"inLanguage":"es","publisher":{"@type":"Organization","name":"Branka"}}
+        tool_schema = {"@context":"https://schema.org","@type":"Article","headline":title,"description":short,"inLanguage":"es","publisher":{"@type":"Organization","name":"Branka","url":"https://branka.es/","logo":{"@type":"ImageObject","url":"https://branka.es/branka.png"}}}
         if SITE_URL:
             tool_schema["mainEntityOfPage"] = SITE_URL + "/" + reltool
         (tools_dir / slug_path).write_text(layout(title, short, content, reltool, tool_schema),encoding="utf-8")
