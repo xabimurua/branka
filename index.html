@@ -32,22 +32,22 @@
 <meta name="description" content="En Branka te acompañamos a emprender. Contrasta decisiones con alguien que ya ha recorrido el camino, reduce riesgos y evita errores. 90 € al mes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
-  /* Branka: el degradado del icono (naranja → rojo) para cabecera, acciones y acentos; fondo claro cálido para leer cómodo.
-     Layout: cabecera roja con el icono, ruta de 5 fases como filtro, biblioteca en rejilla y ficha de detalle por herramienta. */
   --brand: #a52b17;
+  --deep: #7a1c0d;
   --orange: #ec8f35;
-  --red: #da3a22;
-  --grad: linear-gradient(135deg, #ec8f35 0%, #e0602b 45%, #da3a22 100%);
-  --bg: #fdf7f3;
+  --red: #a52b17;
+  --grad: #a52b17;
+  --sky: #fdeadb;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-2: #fbeee6;
-  --line: #f0d9cc;
-  --text: #2b110b;
-  --muted: #7a5548;
-  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --surface-2: #f6f2f0;
+  --line: #e3dbd7;
+  --text: #1f100c;
+  --muted: #6a5852;
+  --font-display: "Newsreader", Georgia, "Times New Roman", serif;
   --font-body: "Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
   color-scheme: light;
 }
@@ -63,7 +63,7 @@ button, input { font: inherit; color: inherit; }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
 header.top { background: var(--brand); position: sticky; top: 0; z-index: 5; box-shadow: 0 1px 0 rgba(0,0,0,.08); }
 header.top .wrap { display: flex; align-items: center; gap: 24px; min-height: 66px; flex-wrap: wrap; }
-.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; font-family: var(--font-display); font-weight: 800; font-size: 24px; letter-spacing: .04em; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; font-family: var(--font-display); font-weight: 500; font-size: 24px;  }
 .brand img { width: 40px; height: 40px; border-radius: 10px; display: block; }
 .brand small { font-family: var(--font-body); font-weight: 500; font-size: 14px; letter-spacing: 0; opacity: .85; }
 nav.main { display: flex; gap: 6px; margin-left: auto; flex-wrap: wrap; }
@@ -74,15 +74,15 @@ nav.main a[aria-current="page"] { background: rgba(255,255,255,.16); color: #fff
 .hero > * { position: relative; max-width: 1132px; }
 .hero::after { content: ""; position: absolute; right: -120px; bottom: -160px; width: 520px; height: 300px; border-radius: 50%; background: rgba(165,43,23,.35); transform: rotate(-38deg); }
 .hero-in { display: grid; gap: 14px; }
-.eyebrow { color: var(--red); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+.eyebrow { color: var(--red); font-weight: 700;  font-size: 13px; }
 .hero .eyebrow { color: #fff3e8; }
-.hero h1 { font-size: clamp(32px, 5vw, 54px); font-weight: 800; max-width: 19ch; }
+.hero h1 { font-size: clamp(32px, 5vw, 54px); font-weight: 500; max-width: 19ch; }
 .hero p { color: #fff3ea; max-width: 62ch; margin: 0; font-size: 19px; }
 
 .route { display: grid; grid-template-columns: repeat(5, 1fr); margin: 26px 0 0; position: relative; }
 .route::before { content: ""; position: absolute; left: 10%; right: 10%; top: 23px; height: 4px; background: rgba(255,255,255,.35); border-radius: 2px; }
 .route button { background: none; border: 0; cursor: pointer; display: grid; justify-items: center; gap: 6px; padding: 6px 4px; position: relative; color: #ffe6d6; }
-.route .dot { width: 38px; height: 38px; border-radius: 50%; background: rgba(165,43,23,.55); border: 3px solid rgba(255,255,255,.55); display: grid; place-items: center; font-weight: 800; font-size: 15px; color: #fff; }
+.route .dot { width: 38px; height: 38px; border-radius: 50%; background: rgba(165,43,23,.55); border: 3px solid rgba(255,255,255,.55); display: grid; place-items: center; font-weight: 500; font-size: 15px; color: #fff; }
 .route .nm { font-weight: 700; font-size: 15px; text-align: center; color: #fff; }
 .route .ct { font-size: 13px; }
 .route button[aria-pressed="true"] .dot { background: #fff; color: var(--red); border-color: #fff; }
@@ -99,8 +99,8 @@ nav.main a[aria-current="page"] { background: rgba(255,255,255,.16); color: #fff
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px 18px 16px; display: grid; grid-template-rows: auto auto 1fr auto; gap: 10px; text-decoration: none; color: var(--text); position: relative; overflow: hidden; transition: box-shadow .15s, transform .15s; }
 .card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: var(--grad); }
 .card:hover { box-shadow: 0 10px 28px rgba(165,43,23,.14); transform: translateY(-2px); }
-.card .num { font-family: var(--font-display); font-weight: 800; font-size: 15px; letter-spacing: .04em; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; width: max-content; }
-.card h3 { font-size: 22px; font-weight: 800; }
+.card .num { font-family: var(--font-display); font-weight: 500; font-size: 15px;  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; width: max-content; }
+.card h3 { font-size: 22px; font-weight: 500; }
 .card p { margin: 0; color: var(--muted); font-size: 15.5px; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { font-size: 12.5px; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
@@ -111,7 +111,7 @@ nav.main a[aria-current="page"] { background: rgba(255,255,255,.16); color: #fff
 .crumbs { display: flex; gap: 10px; align-items: center; color: var(--muted); font-size: 15px; flex-wrap: wrap; }
 .crumbs a { color: var(--muted); }
 .dhead { display: grid; gap: 10px; }
-.dhead h1 { font-size: clamp(30px, 4.5vw, 48px); font-weight: 800; }
+.dhead h1 { font-size: clamp(30px, 4.5vw, 48px); font-weight: 500; }
 .layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 28px; align-items: start; }
 @media (max-width: 880px) { .layout { grid-template-columns: 1fr; } .route .nm { font-size: 12.5px; } .route .ct { display: none; } }
 .player { aspect-ratio: 16 / 9; width: 100%; background: #6f1c0e; border-radius: 16px; overflow: hidden; position: relative; box-shadow: 0 12px 30px rgba(165,43,23,.18); }
@@ -119,11 +119,11 @@ nav.main a[aria-current="page"] { background: rgba(255,255,255,.16); color: #fff
 .poster { position: absolute; inset: 0; display: grid; align-content: center; gap: 10px; padding: 7%; background: linear-gradient(135deg, #962513, #761b0d); color: #fff; overflow: hidden; }
 .poster::after { content: ""; position: absolute; right: -8%; bottom: -30%; width: 55%; height: 70%; border-radius: 50%; background: var(--grad); opacity: .55; transform: rotate(-38deg); }
 .poster > * { position: relative; z-index: 1; }
-.poster .k { color: #ffcd96; font-weight: 800; letter-spacing: .08em; font-size: clamp(11px, 1.4vw, 15px); }
-.poster .t { font-family: var(--font-display); font-weight: 800; font-size: clamp(22px, 4vw, 44px); line-height: 1.08; max-width: 16ch; }
+.poster .k { color: #ffcd96; font-weight: 500;  font-size: clamp(11px, 1.4vw, 15px); }
+.poster .t { font-family: var(--font-display); font-weight: 500; font-size: clamp(22px, 4vw, 44px); line-height: 1.08; max-width: 16ch; }
 .poster .s { color: #ffdcc8; font-size: clamp(12px, 1.5vw, 16px); max-width: 44ch; }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: grid; gap: 10px; }
-.panel h2 { font-size: 13px; font-family: var(--font-body); color: var(--red); letter-spacing: .08em; text-transform: uppercase; font-weight: 800; }
+.panel h2 { font-size: 13px; font-family: var(--font-body); color: var(--red);  font-weight: 500; }
 .panel p { margin: 0; }
 .panel .big { font-size: 20px; font-weight: 600; }
 .blocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
@@ -147,16 +147,16 @@ nav.main a[aria-current="page"] { background: rgba(255,255,255,.16); color: #fff
 .news-head { margin: 0 calc(50% - 50vw); padding: 40px calc(50vw - 50%) 30px; background: var(--grad); color: #fff; display: grid; gap: 10px; }
 .news-head > * { max-width: 1132px; }
 .news-head .eyebrow { color: #fff3e8; }
-.news-head h1 { font-size: clamp(30px, 4.5vw, 48px); font-weight: 800; }
+.news-head h1 { font-size: clamp(30px, 4.5vw, 48px); font-weight: 500; }
 .news-head p { color: #fff3ea; max-width: 64ch; margin: 0; }
 .news-top { display: grid; grid-template-columns: 1fr; gap: 24px; margin: 26px 0; align-items: center; }
 @media (max-width: 880px) { .news-top { grid-template-columns: 1fr; } }
 .news { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; padding-bottom: 64px; }
 .story { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: grid; gap: 12px; align-content: start; }
-.story h3 { font-size: 22px; font-weight: 800; }
+.story h3 { font-size: 22px; font-weight: 500; }
 .story p { margin: 0; color: #4a2a20; font-size: 16px; }
 .lesson { background: var(--surface-2); border-radius: 12px; padding: 12px 14px; display: grid; gap: 6px; border-left: 4px solid var(--orange); }
-.lesson b { color: var(--red); font-size: 12.5px; letter-spacing: .08em; text-transform: uppercase; }
+.lesson b { color: var(--red); font-size: 12.5px;  }
 .lesson a { font-weight: 700; font-size: 15px; }
 .srcs { font-size: 13.5px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; }
 .srcs a { color: var(--muted); }
@@ -176,16 +176,16 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px
 @media (max-width: 760px) { .feat { grid-template-columns: 1fr; } }
 .feat-art { aspect-ratio: 1; border-radius: 16px; background: var(--grad); display: grid; place-content: center; text-align: center; color: #fff; position: relative; overflow: hidden; }
 .feat-art::after { content: ""; position: absolute; width: 70%; height: 40%; right: -15%; bottom: -10%; border-radius: 50%; background: rgba(165,43,23,.45); transform: rotate(-38deg); }
-.feat-art span { font-family: var(--font-display); font-weight: 800; font-size: 64px; letter-spacing: -.02em; position: relative; z-index: 1; }
-.feat-art small { font-weight: 800; letter-spacing: .3em; position: relative; z-index: 1; }
+.feat-art span { font-family: var(--font-display); font-weight: 500; font-size: 64px; letter-spacing: -.02em; position: relative; z-index: 1; }
+.feat-art small { font-weight: 500;  position: relative; z-index: 1; }
 .feat-body { display: grid; gap: 10px; }
-.feat-body h2 { font-size: clamp(26px, 3.4vw, 36px); font-weight: 800; }
+.feat-body h2 { font-size: clamp(26px, 3.4vw, 36px); font-weight: 500; }
 .feat-body .by { color: var(--red); font-weight: 600; margin: 0; }
 .feat-body p { margin: 0; max-width: 62ch; }
 .btns { display: flex; gap: 8px; flex-wrap: wrap; }
 .btns .btn { padding: 9px 14px; font-size: 15px; }
 .note { color: var(--muted); font-size: 13.5px; }
-.sec-h { font-size: 26px; font-weight: 800; margin: 34px 0 14px; }
+.sec-h { font-size: 26px; font-weight: 500; margin: 34px 0 14px; }
 .pods { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
 .pod { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: grid; gap: 8px; align-content: start; }
 .pod h3 { font-size: 21px; margin: 2px 0 0; }
@@ -197,24 +197,24 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px
 .yt, .ytf, .pod-art { width: 100%; aspect-ratio: 16 / 9; border-radius: 12px; border: 0; display: block; }
 .yt { position: relative; padding: 0; cursor: pointer; overflow: hidden; background: #6f1c0e; }
 .yt img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.yt b, .pod-art b { position: absolute; left: 10px; top: 8px; font-family: var(--font-display); font-weight: 800; font-size: 26px; color: #fff; background: var(--grad); border-radius: 10px; padding: 2px 12px; }
+.yt b, .pod-art b { position: absolute; left: 10px; top: 8px; font-family: var(--font-display); font-weight: 500; font-size: 26px; color: #fff; background: var(--grad); border-radius: 10px; padding: 2px 12px; }
 .yt span, .pod-art span { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 64px; height: 64px; border-radius: 50%; background: var(--grad); color: #fff; display: grid; place-items: center; font-size: 22px; box-shadow: 0 6px 20px rgba(0,0,0,.3); }
 .yt:hover span, .pod-art:hover span { transform: translate(-50%, -50%) scale(1.06); }
 .pod-art { position: relative; overflow: hidden; text-decoration: none; background: linear-gradient(135deg, #2a1410, #761b0d 60%, #c8361b); }
 .pod-art::after { content: ""; position: absolute; width: 70%; height: 60%; right: -18%; bottom: -25%; border-radius: 50%; background: rgba(255,140,60,.25); transform: rotate(-30deg); }
-.pod-art i { position: absolute; left: 14px; bottom: 12px; font-style: normal; font-family: var(--font-display); font-weight: 800; font-size: 22px; color: #fff; z-index: 1; }
+.pod-art i { position: absolute; left: 14px; bottom: 12px; font-style: normal; font-family: var(--font-display); font-weight: 500; font-size: 22px; color: #fff; z-index: 1; }
 @media (max-width: 760px) { .eps .ep { grid-template-columns: 1fr; } }
 .eps { display: grid; gap: 12px; }
 .ep { display: grid; grid-template-columns: 120px 1fr; gap: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px; align-items: start; }
 @media (max-width: 600px) { .ep { grid-template-columns: 1fr; } .ep-art { display: none !important; } }
 .ep-art { aspect-ratio: 16/10; border-radius: 10px; background: linear-gradient(135deg, #962513, #761b0d); display: grid; place-items: center; }
 .ep-art { position: relative; }
-.ep-art b { position: absolute; left: 10px; top: 6px; font-family: var(--font-display); font-weight: 800; font-size: 28px; color: #ffcd96; }
+.ep-art b { position: absolute; left: 10px; top: 6px; font-family: var(--font-display); font-weight: 500; font-size: 28px; color: #ffcd96; }
 .sec-row { display: flex; justify-content: space-between; align-items: end; gap: 12px; flex-wrap: wrap; margin-top: 34px; }
 .sec-row .sec-h { margin: 0; }
 .ep-art span { width: 42px; height: 42px; border-radius: 50%; background: var(--grad); color: #fff; display: grid; place-items: center; font-size: 16px; }
 .ep-body { display: grid; gap: 8px; }
-.ep-body h3 { font-size: 21px; font-weight: 800; }
+.ep-body h3 { font-size: 21px; font-weight: 500; }
 .ep-body p { margin: 0; color: #4a2a20; }
 .tl { font-weight: 700; font-size: 15px; }
 .news.last { padding-bottom: 64px; }
@@ -229,22 +229,22 @@ nav.main a.navcta[aria-current="page"] { background: #fff; color: var(--red); }
 @media (max-width: 880px) { .stages { grid-template-columns: 1fr; } .apply { grid-template-columns: 1fr !important; } }
 .stage { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px; display: grid; gap: 10px; align-content: start; position: relative; overflow: hidden; }
 .stage::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: var(--grad); }
-.srange { font-family: var(--font-display); font-weight: 800; font-size: 22px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; width: max-content; font-variant-numeric: tabular-nums; }
-.stage h3 { font-size: 22px; font-weight: 800; }
+.srange { font-family: var(--font-display); font-weight: 500; font-size: 22px; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; width: max-content; font-variant-numeric: tabular-nums; }
+.stage h3 { font-size: 22px; font-weight: 500; }
 .stage p { margin: 0; color: #4a2a20; }
 .stage .chip { text-decoration: none; }
 .incl { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px; }
 .inc { display: grid; grid-template-columns: auto 1fr; gap: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
-.inc .n { font-family: var(--font-display); font-weight: 800; color: var(--red); font-size: 18px; }
-.inc h3 { font-size: 18px; font-weight: 800; margin-bottom: 4px; }
+.inc .n { font-family: var(--font-display); font-weight: 500; color: var(--red); font-size: 18px; }
+.inc h3 { font-size: 18px; font-weight: 500; margin-bottom: 4px; }
 .inc p { margin: 0; color: var(--muted); font-size: 15.5px; }
 .steps { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; counter-reset: st; }
 .steps li { counter-increment: st; background: var(--surface-2); border-radius: 14px; padding: 16px 18px; display: grid; gap: 4px; }
-.steps li::before { content: counter(st); width: 32px; height: 32px; border-radius: 50%; background: var(--grad); color: #fff; display: grid; place-items: center; font-weight: 800; margin-bottom: 6px; }
+.steps li::before { content: counter(st); width: 32px; height: 32px; border-radius: 50%; background: var(--grad); color: #fff; display: grid; place-items: center; font-weight: 500; margin-bottom: 6px; }
 .steps b { font-size: 17px; }
 .steps span { color: var(--muted); font-size: 15px; }
 .apply { display: grid; grid-template-columns: 1fr 1.1fr; gap: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 28px; margin: 34px 0 64px; scroll-margin-top: 80px; }
-.apply h2 { font-size: 30px; font-weight: 800; margin: 6px 0 10px; }
+.apply h2 { font-size: 30px; font-weight: 500; margin: 6px 0 10px; }
 .apply p { margin: 0 0 10px; color: #4a2a20; }
 .apply .for { color: var(--muted); font-size: 15px; }
 .aform { display: grid; gap: 6px; }
@@ -258,11 +258,11 @@ nav.main a.navcta[aria-current="page"] { background: #fff; color: var(--red); }
 .btn.ghost { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,.8); }
 .mentor-band { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; background: var(--brand); color: #fff; border-radius: 20px; padding: 28px; margin-top: 34px; }
 .mentor-band .eyebrow { color: #ffcd96; }
-.mentor-band h2 { font-size: 28px; font-weight: 800; margin: 6px 0 8px; }
+.mentor-band h2 { font-size: 28px; font-weight: 500; margin: 6px 0 8px; }
 .mentor-band p { margin: 0; color: #ffe2d2; max-width: 60ch; }
 @media (max-width: 700px) { .mentor-band { grid-template-columns: 1fr; } }
 .res { margin-top: 34px; display: grid; gap: 14px; }
-.res h2 { font-size: 26px; font-weight: 800; margin-top: 4px; }
+.res h2 { font-size: 26px; font-weight: 500; margin-top: 4px; }
 .res-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
 .res-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; text-decoration: none; color: var(--text); display: grid; gap: 4px; }
 .res-card b { font-family: var(--font-display); font-size: 19px; }
@@ -291,97 +291,10 @@ nav.main a { white-space: nowrap; padding: 8px 12px; font-size: 15px; }
 .player .poster { z-index: 0; }
 .player.novid video { display: none; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-/* ---------- Capa dinámica ---------- */
-html { scroll-behavior: smooth; }
-.progress { position: fixed; left: 0; top: 0; height: 3px; width: 100%; background: linear-gradient(90deg, #ffd29e, #fff); transform-origin: 0 50%; transform: scaleX(0); z-index: 20; pointer-events: none; }
 
-header.top { transition: box-shadow .3s, background-color .3s; }
-header.top .wrap { transition: min-height .3s; }
-header.top.scrolled { box-shadow: 0 8px 30px rgba(120, 25, 10, .25); }
-header.top.scrolled .wrap { min-height: 56px; }
-nav.main a { transition: background-color .2s, color .2s, transform .2s; }
-nav.main a:hover { transform: translateY(-1px); }
 
-/* Degradado vivo en las cabeceras */
-.hero, .news-head {
-  background: linear-gradient(120deg, #ee9a3c 0%, #e8702e 25%, #dd4a25 50%, #b9311a 75%, #ee9a3c 100%);
-  background-size: 300% 300%;
-  animation: gradShift 16s ease-in-out infinite alternate;
-  position: relative; overflow: hidden; isolation: isolate;
-}
-@keyframes gradShift { from { background-position: 0% 40%; } to { background-position: 100% 60%; } }
 
-/* Formas del icono flotando */
-.hero > .blobs, .news-head > .blobs { position: absolute; inset: 0; z-index: -1; pointer-events: none; max-width: none; }
-.blobs span { position: absolute; display: block; will-change: transform; }
-.blobs .b1 { width: 520px; height: 250px; right: -120px; bottom: -90px; border-radius: 50%; background: linear-gradient(135deg, rgba(255,214,160,.35), rgba(165,43,23,.35)); transform: rotate(-38deg); animation: floatA 14s ease-in-out infinite alternate; }
-.blobs .b2 { width: 300px; height: 300px; right: 18%; top: -120px; background: linear-gradient(160deg, rgba(255,226,190,.32), rgba(255,255,255,0)); clip-path: polygon(0 0, 44% 0, 73% 17%, 15% 62%, 0 9%); animation: floatB 18s ease-in-out infinite alternate; }
-.blobs .b3 { width: 90px; height: 90px; left: 58%; bottom: 14%; border-radius: 50%; background: rgba(255,240,225,.18); animation: floatC 10s ease-in-out infinite alternate; }
-@keyframes floatA { from { transform: rotate(-38deg) translate(0, 0); } to { transform: rotate(-30deg) translate(-40px, -30px); } }
-@keyframes floatB { from { transform: translate(0, 0) rotate(0deg); } to { transform: translate(-60px, 40px) rotate(12deg); } }
-@keyframes floatC { from { transform: translate(0, 0) scale(1); } to { transform: translate(30px, -40px) scale(1.25); } }
-
-/* Titular con frase que cambia */
-.hero.home h1 { max-width: 18ch; }
-.rot { display: grid; margin-top: .08em; }
-.rot > span { grid-area: 1 / 1; width: max-content; max-width: 100%; color: #fff; background: rgba(120, 24, 10, .28); border-radius: .18em; padding: 0 .22em; box-decoration-break: clone; -webkit-box-decoration-break: clone; animation: wordIn .6s cubic-bezier(.2,.8,.2,1) both; }
-.rot > span.out { animation: wordOut .5s ease both; }
-@keyframes wordIn { from { opacity: 0; transform: translateY(.6em) rotateX(40deg); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
-@keyframes wordOut { to { opacity: 0; transform: translateY(-.5em); filter: blur(4px); } }
-
-/* Cinta de temas */
-.marquee { margin: 0 calc(50% - 50vw); background: var(--brand); color: #fff; overflow: hidden; padding: 14px 0; border-top: 1px solid rgba(255,255,255,.12); }
-.mq-track { display: flex; gap: 0; width: max-content; animation: marquee 38s linear infinite; }
-.marquee:hover .mq-track { animation-play-state: paused; }
-.mq-track span { font-family: var(--font-display); font-weight: 800; font-size: 20px; white-space: nowrap; padding: 0 22px; display: inline-flex; align-items: center; gap: 22px; }
-.mq-track span::after { content: "✦"; color: #ffb36b; font-size: 14px; }
-@keyframes marquee { to { transform: translateX(-50%); } }
-
-/* Entrada al cambiar de sección */
-#app.enter { animation: pageIn .55s cubic-bezier(.2,.8,.2,1) both; }
-@keyframes pageIn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
-
-/* Tarjetas: elevación y luz que sigue al cursor */
-.card, .res-card, .stage, .inc, .story, .ep, .steps li, .panel { position: relative; transition: transform .25s cubic-bezier(.2,.8,.2,1), box-shadow .25s, border-color .25s; }
-.card::after, .res-card::after, .stage::after, .inc::after, .story::after, .ep::after {
-  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .3s;
-  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(236, 143, 53, .16), transparent 60%);
-}
-.card:hover::after, .res-card:hover::after, .stage:hover::after, .inc:hover::after, .story:hover::after, .ep:hover::after { opacity: 1; }
-.res-card:hover, .stage:hover, .inc:hover, .story:hover, .ep:hover, .steps li:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(165, 43, 23, .14); }
-
-/* Etapas: línea de recorrido animada */
-.stages { position: relative; }
-.stage::before { background: linear-gradient(90deg, #ec8f35, #da3a22, #ec8f35); background-size: 200% 100%; animation: flow 3.5s linear infinite; }
-@keyframes flow { to { background-position: 200% 0; } }
-
-/* Pasos: número que late */
-.steps li::before { transition: transform .3s; }
-.steps li:hover::before { transform: scale(1.15) rotate(-8deg); }
-
-/* Botones con brillo */
-.btn { position: relative; overflow: hidden; transition: transform .2s, box-shadow .2s; }
-.btn:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(165, 43, 23, .22); }
-.btn.primary::after, .btn.white::after { content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.45), transparent); transform: skewX(-20deg); transition: left .6s; }
-.btn.primary:hover::after, .btn.white:hover::after { left: 120%; }
-nav.main a.navcta { animation: pulse 3.2s ease-in-out infinite; }
-@keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(255,255,255,.55); } 50% { box-shadow: 0 0 0 7px rgba(255,255,255,0); } }
-
-/* Aparición al hacer scroll (solo donde el navegador lo soporta; si no, todo se ve igual, sin animar) */
-@supports (animation-timeline: view()) {
-  .card, .res-card, .stage, .inc, .story, .ep, .steps li, .mentor-band, .apply, .feat, .sec-h, .panel, .tpl {
-    animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 40%;
-  }
-  @keyframes rise { from { opacity: 0; transform: translateY(46px) scale(.97); } to { opacity: 1; transform: none; } }
-}
-
-.mentor-band { background: linear-gradient(120deg, #a52b17, #7c1d0e, #a52b17); background-size: 200% 200%; animation: gradShift 12s ease-in-out infinite alternate; position: relative; overflow: hidden; }
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .hero, .news-head, .mentor-band, .mq-track, .blobs span, .stage::before, nav.main a.navcta, #app.enter { animation: none !important; }
-  .card, .res-card, .stage, .inc, .story, .ep, .steps li, .mentor-band, .apply, .feat, .sec-h, .panel, .tpl { animation: none !important; }
-}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } }
 
 .load-more{display:flex;justify-content:center;padding:26px 0 42px}.load-more .btn{cursor:pointer;min-width:200px}.load-more .btn[hidden]{display:none}
 /* Test de riesgo */
@@ -390,7 +303,7 @@ nav.main a.navcta { animation: pulse 3.2s ease-in-out infinite; }
 .risk-bar span { display: block; height: 100%; width: 0; background: var(--grad); transition: width .3s; }
 .rq { border: 1px solid var(--line); border-radius: 16px; padding: 18px; margin: 0; background: var(--surface); }
 .rq legend { float: left; width: 100%; padding: 0; margin-bottom: 12px; font-weight: 700; font-size: 18px; }
-.rq legend small { display: block; color: var(--red); font-size: 13px; font-weight: 700; margin-bottom: 4px; text-transform: uppercase; letter-spacing: .04em; }
+.rq legend small { display: block; color: var(--red); font-size: 13px; font-weight: 700; margin-bottom: 4px;  }
 .ro { clear: both; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 8px; }
 .ro label { display: flex; gap: 10px; align-items: flex-start; padding: 12px; border: 1px solid var(--line); border-radius: 12px; cursor: pointer; line-height: 1.35; }
 .ro label:hover { border-color: #e0602b; }
@@ -400,10 +313,10 @@ nav.main a.navcta { animation: pulse 3.2s ease-in-out infinite; }
 #risk-msg { color: var(--red); font-weight: 600; }
 .risk-res { scroll-margin-top: 90px; margin: 20px 0 40px; padding: 26px; border-radius: 20px; background: var(--surface); border: 2px solid var(--pc); display: grid; gap: 18px; }
 .risk-top { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; }
-.risk-top h2 { font-size: 38px; font-weight: 800; color: var(--pc); margin: 2px 0 6px; }
+.risk-top h2 { font-size: 38px; font-weight: 500; color: var(--pc); margin: 2px 0 6px; }
 .risk-top p { margin: 0; max-width: 70ch; }
 .risk-gauge { width: 150px; height: 150px; border-radius: 50%; display: grid; place-content: center; text-align: center; background: radial-gradient(closest-side, var(--surface) 76%, transparent 77%), conic-gradient(var(--pc) calc(var(--p) * 1%), var(--surface-2) 0); }
-.risk-gauge b { font-size: 40px; font-weight: 800; line-height: 1; }
+.risk-gauge b { font-size: 40px; font-weight: 500; line-height: 1; }
 .risk-gauge small { font-size: 12px; max-width: 90px; color: var(--muted, #666); }
 .risk-dims { display: grid; gap: 8px; }
 .risk-dims div { display: grid; grid-template-columns: 120px 1fr 36px; gap: 10px; align-items: center; }
@@ -427,7 +340,7 @@ nav.main a.navcta { animation: pulse 3.2s ease-in-out infinite; }
 .free-card i { font-style: normal; font-weight: 700; color: var(--red); margin-top: 4px; }
 .ro3 { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 520px) { .ro3 { grid-template-columns: 1fr; } }
-.ft-badge { width: 120px; height: 120px; border-radius: 50%; display: grid; place-items: center; font-size: 56px; font-weight: 800; color: #fff; background: var(--pc); }
+.ft-badge { width: 120px; height: 120px; border-radius: 50%; display: grid; place-items: center; font-size: 56px; font-weight: 500; color: #fff; background: var(--pc); }
 .gaps { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
 .gaps li { padding: 12px; border: 1px solid var(--line); border-radius: 12px; }
 .gaps .tl { display: block; margin-top: 4px; }
@@ -446,9 +359,9 @@ nav.main a.navcta { animation: pulse 3.2s ease-in-out infinite; }
 .inp input { flex: 1; min-width: 0; border: 0; padding: 12px 14px; font: inherit; font-size: 17px; background: transparent; outline: none; }
 .inp em { font-style: normal; padding: 0 14px; color: var(--muted); font-weight: 700; }
 .calc-out { position: sticky; top: 90px; display: grid; gap: 14px; }
-.big-res { padding: 24px; border-radius: 18px; color: #fff; background: var(--pc); background-image: linear-gradient(135deg, rgba(255,255,255,.12), transparent); }
-.big-res small { font-weight: 700; text-transform: uppercase; letter-spacing: .04em; opacity: .9; }
-.big-res b { display: block; font-size: clamp(32px, 5vw, 50px); font-weight: 800; line-height: 1.1; margin: 6px 0; }
+.big-res { padding: 24px; border-radius: 18px; color: #fff; background: var(--pc);  }
+.big-res small { font-weight: 700;  opacity: .9; }
+.big-res b { display: block; font-size: clamp(32px, 5vw, 50px); font-weight: 500; line-height: 1.1; margin: 6px 0; }
 .big-res p { margin: 0; opacity: .95; }
 .calc-rows { margin: 0; display: grid; gap: 0; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; }
 .calc-rows div { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; border-top: 1px solid var(--line); }
@@ -457,7 +370,7 @@ nav.main a.navcta { animation: pulse 3.2s ease-in-out infinite; }
 .calc-rows dd { margin: 0; font-weight: 700; text-align: right; }
 @media (max-width: 820px) { .calc { grid-template-columns: 1fr; } .calc-out { position: static; } }
 .nl { margin: 34px 0; padding: 26px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; align-items: center; }
-.nl h2 { margin: 4px 0 6px; font-size: 26px; font-weight: 800; }
+.nl h2 { margin: 4px 0 6px; font-size: 26px; font-weight: 500; }
 .nl p { margin: 0; color: var(--muted); }
 .nl-form { display: flex; flex-wrap: wrap; gap: 8px; }
 .nl-form input[type=email] { flex: 1 1 200px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); font: inherit; }
@@ -485,11 +398,11 @@ nav.main a.navcta { animation: pulse 3.2s ease-in-out infinite; }
 .ay .by { color: var(--red); font-weight: 600; font-size: 14px; }
 .ay-amount { font-weight: 700; }
 .ay-top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.ay-st { margin-left: auto; font-size: 13px; font-weight: 800; color: #2f7d6d; }
+.ay-st { margin-left: auto; font-size: 13px; font-weight: 500; color: #2f7d6d; }
 .ay-permanente .ay-st, .ay-consultar .ay-st { color: #c2410c; }
 .ay-cerrada .ay-st { color: #777; }
 .ay-src { color: var(--muted); font-size: 12.5px; }
-.bk-services{margin:42px 0;scroll-margin-top:100px}.bk-services>h2{font-size:clamp(28px,4vw,42px);margin:8px 0}.bk-services>p{color:var(--muted)}.bk-prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0 12px}.bk-price{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;min-width:0}.bk-price.bk-featured{border:2px solid var(--red);box-shadow:0 8px 28px #a52b1712}.bk-kicker{font-size:13px;font-weight:700;color:var(--brand)}.bk-price h3{font-size:24px}.bk-price p{margin:0}.bk-price .bk-amount{font-family:var(--font-display);font-size:40px;font-weight:800;line-height:1.1}.bk-amount small{font:500 15px var(--font-body);color:var(--muted)}.bk-price ul{padding-left:20px;margin:0 0 8px;flex:1}.bk-price li{margin:6px 0}.bk-price .btn{text-align:center;justify-content:center}.bk-note{font-size:14px}.bk-launch{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--surface-2);margin:24px 0}.bk-launch p{margin:8px 0 0}.bk-launch .btn{flex-shrink:0}.bk-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.bk-topics article,.bk-faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}.bk-topics p,.bk-faq p{margin:8px 0 0;color:var(--muted)}.bk-faq{display:grid;gap:10px}.bk-faq summary{cursor:pointer;font-weight:700}@media(max-width:800px){.bk-prices,.bk-topics{grid-template-columns:1fr}.bk-launch{align-items:flex-start;flex-direction:column}}
+.bk-services{margin:42px 0;scroll-margin-top:100px}.bk-services>h2{font-size:clamp(28px,4vw,42px);margin:8px 0}.bk-services>p{color:var(--muted)}.bk-prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0 12px}.bk-price{display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;min-width:0}.bk-price.bk-featured{border:2px solid var(--red);box-shadow:0 8px 28px #a52b1712}.bk-kicker{font-size:13px;font-weight:700;color:var(--brand)}.bk-price h3{font-size:24px}.bk-price p{margin:0}.bk-price .bk-amount{font-family:var(--font-display);font-size:40px;font-weight: 500;line-height:1.1}.bk-amount small{font:500 15px var(--font-body);color:var(--muted)}.bk-price ul{padding-left:20px;margin:0 0 8px;flex:1}.bk-price li{margin:6px 0}.bk-price .btn{text-align:center;justify-content:center}.bk-note{font-size:14px}.bk-launch{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px;border:1px solid var(--line);border-radius:18px;background:var(--surface-2);margin:24px 0}.bk-launch p{margin:8px 0 0}.bk-launch .btn{flex-shrink:0}.bk-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.bk-topics article,.bk-faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}.bk-topics p,.bk-faq p{margin:8px 0 0;color:var(--muted)}.bk-faq{display:grid;gap:10px}.bk-faq summary{cursor:pointer;font-weight:700}@media(max-width:800px){.bk-prices,.bk-topics{grid-template-columns:1fr}.bk-launch{align-items:flex-start;flex-direction:column}}
 .nav-resources{flex:0 0 auto}.nav-resources summary{list-style:none;cursor:pointer;white-space:nowrap;padding:8px 12px;border-radius:999px;font-size:15px;font-weight:600;color:#ffd9c4}.nav-resources summary::-webkit-details-marker{display:none}.nav-resources summary span{display:inline-block;margin-left:3px}.nav-resources[open] summary,.nav-resources:has(a[aria-current="page"]) summary{background:rgba(255,255,255,.16);color:#fff}.nav-resources[open] summary span{transform:rotate(180deg)}.nav-resources-menu{position:fixed;z-index:20;display:grid;gap:4px;min-width:180px;padding:8px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px #2b110b26}.nav-resources:not([open]) .nav-resources-menu{display:none}.nav-resources-menu a{color:var(--brand)!important;border-radius:8px!important;display:block}.nav-resources-menu a:hover,.nav-resources-menu a[aria-current="page"]{background:var(--surface-2)!important;color:var(--brand)!important}@media(max-width:760px){.nav-resources summary{padding:6px 10px}}
 
 /* Menú hamburguesa: solo móvil (max-width:760px, mismo breakpoint de la cabecera). En escritorio el botón está oculto. */
@@ -510,12 +423,181 @@ nav.main a.navcta { animation: pulse 3.2s ease-in-out infinite; }
   nav.main .nav-resources summary{display:block;padding:10px 12px;font-size:16px}
   nav.main a.navcta{text-align:center;margin-top:6px}
 }
+
+/* ---------- Capa editorial ----------
+   Fondo blanco, titulares en Newsreader, filetes finos y un solo color de marca.
+   La portada lleva una ilustración: dos barcos, uno abre camino al otro («branka» es proa en euskera). */
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { -webkit-font-smoothing: antialiased; overflow-x: clip; }
+h1, h2, h3, .res-card b, .free-card b, .band b, .bk-price .bk-amount, .big-res b { font-family: var(--font-display); font-weight: 400; letter-spacing: -.022em; }
+h1 { letter-spacing: -.035em; }
+a { color: var(--brand); text-underline-offset: .18em; }
+.eyebrow { color: var(--brand); font-weight: 600; font-size: 15px; }
+
+header.top { background: rgba(255,255,255,.94); box-shadow: none; border-bottom: 1px solid transparent; transition: border-color .2s; }
+header.top.scrolled { border-bottom-color: var(--line); }
+header.top .wrap { min-height: 76px; }
+.brand { color: var(--text); font-family: var(--font-display); font-weight: 500; font-size: 27px; letter-spacing: -.03em; gap: 10px; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+nav.main a, .nav-resources summary { color: var(--text); font-weight: 500; }
+nav.main a:hover, .nav-resources summary:hover { color: var(--brand); }
+nav.main a[aria-current="page"], .nav-resources[open] summary, .nav-resources:has(a[aria-current="page"]) summary { background: var(--surface-2); color: var(--text); }
+nav.main a.navcta, nav.main a.navcta[aria-current="page"] { background: var(--brand); color: #fff; padding: 10px 18px; margin-left: 8px; }
+nav.main a.navcta:hover { background: var(--deep); color: #fff; }
+.menu-toggle span { background: var(--text); }
+
+.btn { border-radius: 999px; padding: 13px 22px; font-weight: 600; background: var(--surface-2); color: var(--text); transition: background-color .2s; }
+.btn:hover { background: #eae3df; }
+.btn.primary { background: var(--brand); color: #fff; }
+.btn.primary:hover { background: var(--deep); }
+.btn.white { background: #fff; color: var(--brand); }
+.btn.ghost { background: transparent; border: 1px solid currentColor; color: var(--text); }
+
+/* Cabecera de las páginas interiores */
+.hero, .news-head { background: var(--sky); color: var(--text); margin: 0 calc(50% - 50vw + 16px); padding: clamp(40px, 6vw, 80px) max(24px, calc(50vw - 50% - 16px)) clamp(36px, 4.5vw, 60px); border-radius: 32px; }
+.hero::after { display: none; }
+.hero h1, .news-head h1 { font-size: clamp(38px, 5.6vw, 68px); font-weight: 400; max-width: 19ch; line-height: 1.02; }
+.hero p, .news-head p { color: #54281c; font-size: 19px; }
+.hero .eyebrow, .news-head .eyebrow { color: var(--brand); }
+.route::before { background: rgba(165,43,23,.25); height: 1px; top: 25px; }
+.route button, .route .nm { color: var(--text); }
+.route .dot { background: #fff; border: 1px solid var(--brand); color: var(--brand); }
+.route button[aria-pressed="true"] .dot { background: var(--brand); color: #fff; border-color: var(--brand); }
+
+/* Portada */
+.hero.home { padding: clamp(48px, 7vw, 92px) 20px 0; overflow: hidden; background: linear-gradient(#fdeadb, #f8c79d 78%); text-align: center; }
+.hero.home .hero-in { max-width: 900px; margin: 0 auto; justify-items: center; gap: 22px; position: relative; z-index: 1; }
+.hero.home h1 { font-size: clamp(44px, 7.6vw, 96px); max-width: 13ch; line-height: .97; letter-spacing: -.045em; }
+.hero.home p { max-width: 54ch; font-size: clamp(17px, 1.6vw, 20px); text-wrap: pretty; }
+.hero.home .btns { justify-content: center; margin: 4px 0 0; }
+.hero.home .btns .btn { padding: 15px 26px; font-size: 17px; }
+.sea { display: block; width: calc(100% + 40px); max-width: none; height: clamp(230px, 27vw, 400px); margin: 8px -20px 0; }
+.sea .boat { animation: bob 7s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: 50% 100%; }
+.sea .boat.b { animation-duration: 5.5s; animation-delay: -2s; }
+@keyframes bob { from { transform: translateY(-2px) rotate(-1.4deg); } to { transform: translateY(4px) rotate(1.6deg); } }
+
+/* Secciones: título a la izquierda, contenido a la derecha */
+.sec-h { font-size: clamp(32px, 3.8vw, 48px); font-weight: 400; margin: clamp(56px, 7vw, 88px) 0 24px; line-height: 1.04; }
+.split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(32px, 6vw, 88px); margin-top: clamp(80px, 11vw, 144px); align-items: start; }
+.split .sec-h { margin: 0; }
+.split > div > p { color: var(--muted); max-width: 40ch; margin: 18px 0 0; }
+.ruled { display: grid; }
+.ruled > div { border-top: 1px solid var(--line); padding: 24px 0 28px; }
+.ruled > div:first-child { border-top-color: var(--text); }
+.ruled h3 { font-size: 27px; margin-bottom: 6px; }
+.ruled p { margin: 0; color: var(--muted); max-width: 58ch; }
+@media (max-width: 800px) { .split { grid-template-columns: 1fr; } }
+
+.stages { gap: clamp(24px, 4vw, 56px); }
+.stage { background: none; border: 0; border-top: 1px solid var(--text); border-radius: 0; padding: 20px 0 0; }
+.stage::before { display: none; }
+.stage h3 { font-size: clamp(34px, 3.8vw, 48px); font-weight: 400; order: -1; }
+.stage .srange { font-family: var(--font-body); font-size: 16px; font-weight: 600; background: none; color: var(--brand); }
+.stage p { color: var(--muted); }
+
+.steps { gap: 24px clamp(20px, 3vw, 40px); }
+.steps li { background: none; border-radius: 0; padding: 0; align-content: start; }
+.steps li::before { background: none; color: var(--brand); width: auto; height: auto; display: block; font-family: var(--font-display); font-size: 60px; font-weight: 400; line-height: 1; letter-spacing: -.04em; margin-bottom: 10px; }
+.steps b { font-weight: 600; font-size: 18px; }
+.steps span { font-size: 16px; }
+
+/* Precios */
+.bk-services { margin: clamp(80px, 11vw, 144px) 0 0; }
+.bk-services > h2:first-child { font-size: clamp(38px, 5.6vw, 72px); line-height: 1; max-width: 15ch; margin: 0; }
+.bk-services > h2.sec-h { font-size: clamp(32px, 3.8vw, 48px); margin: clamp(56px, 7vw, 88px) 0 24px; }
+.bk-services > p { max-width: 58ch; font-size: 18px; }
+.bk-services > .bk-note { font-size: 15px; max-width: 80ch; }
+.bk-prices { margin: 40px 0 18px; gap: 0; border: 1px solid var(--line); border-radius: 28px; padding: 8px; }
+.bk-price, .bk-price.bk-featured { border: 0; border-radius: 22px; padding: 28px 26px; background: none; box-shadow: none; }
+.bk-price h3 { font-size: 28px; }
+.bk-kicker { font-size: 15px; font-weight: 500; color: var(--muted); }
+.bk-price .bk-amount { font-size: 60px; font-weight: 400; letter-spacing: -.04em; line-height: 1; margin: 6px 0; }
+.bk-price .bk-amount small { font-family: var(--font-body); letter-spacing: 0; }
+.bk-price.bk-featured { background: var(--brand); color: #fff; }
+.bk-featured .bk-kicker, .bk-featured p, .bk-featured li, .bk-featured .bk-amount small { color: #ffe6d9; }
+.bk-featured .bk-amount { color: #fff !important; }
+.bk-featured .btn.primary { background: #fff; color: var(--brand); }
+
+.bk-launch { background: var(--sky); border: 0; border-radius: 28px; padding: clamp(26px, 4vw, 44px); margin: 28px 0; color: var(--text); }
+.bk-launch h3, .bk-launch h2 { font-size: clamp(27px, 3vw, 38px); font-weight: 400; line-height: 1.06; }
+.bk-launch p { color: #54281c; }
+.bk-launch.plain { background: none; border-radius: 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 30px 0; margin: 48px 0 0; }
+.bk-launch.plain p { color: var(--muted); }
+.bk-topics { gap: 0 clamp(24px, 4vw, 56px); }
+.bk-topics article { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 20px 0 26px; }
+.bk-topics h3 { font-size: 24px; }
+.bk-topics p { color: var(--muted); }
+.bk-faq { display: block; }
+.bk-faq details { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 0; }
+.bk-faq details:last-child { border-bottom: 1px solid var(--line); }
+.bk-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; gap: 20px; padding: 20px 0; font-family: var(--font-display); font-size: 24px; font-weight: 400; letter-spacing: -.015em; line-height: 1.2; }
+.bk-faq summary::-webkit-details-marker { display: none; }
+.bk-faq summary::after { content: "+"; color: var(--brand); font-size: 30px; line-height: .9; }
+.bk-faq details[open] summary::after { content: "–"; }
+.bk-faq details p { margin: 0; padding: 0 40px 24px 0; color: var(--muted); }
+
+/* Recursos: índice, como el sumario de una revista */
+.res { margin-top: clamp(80px, 11vw, 144px); }
+.res h2 { font-size: clamp(38px, 5.6vw, 72px); font-weight: 400; line-height: 1; max-width: 16ch; margin: 0 0 24px; }
+.res-grid { display: block; border-top: 1px solid var(--text); }
+.res-card { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4px clamp(32px, 6vw, 88px); align-items: baseline; background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; padding: 20px 0; }
+.res-card b { font-size: clamp(27px, 3.1vw, 38px); line-height: 1.1; transition: color .2s; }
+.res-card span { font-size: 17px; }
+.res-card:hover b { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; }
+@media (max-width: 700px) { .res-card { grid-template-columns: 1fr; } }
+
+.nl { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 48px 0 0; margin: clamp(56px, 8vw, 104px) 0; gap: 28px clamp(32px, 6vw, 88px); }
+.nl h2 { font-size: clamp(28px, 3.2vw, 40px); font-weight: 400; line-height: 1.06; }
+.nl-form input[type=email] { border-radius: 999px; padding: 13px 20px; border-color: #b9aaa4; }
+.apply { background: var(--deep); color: #fff; border: 0; border-radius: 32px; padding: clamp(26px, 5vw, 64px); gap: 40px clamp(32px, 6vw, 88px); margin: 0 0 24px; }
+.apply h2 { font-size: clamp(40px, 5.4vw, 68px); font-weight: 400; line-height: .99; margin: 0 0 22px; }
+.apply p, .apply .for { color: #ffdccb; font-size: 17px; max-width: 46ch; }
+.apply .aform { background: #fff; color: var(--text); border-radius: 22px; padding: clamp(20px, 3vw, 32px); }
+.aform label { font-weight: 600; font-size: 15px; }
+.aform input, .aform select, .aform textarea { background: #fff; border-color: #b9aaa4; font: inherit; color: inherit; font-size: 16px; }
+.aform input:focus, .aform select:focus, .aform textarea:focus, .search:focus-within, .inp:focus-within { border-color: var(--brand); box-shadow: 0 0 0 3px rgba(165,43,23,.16); }
+
+/* Tarjetas de las páginas interiores */
+.card, .story, .ep, .pod, .panel, .free-card, .ay, .calc-in, .pager a { border-radius: 20px; box-shadow: none; }
+.card:hover, .free-card:hover { transform: none; box-shadow: none; border-color: var(--text); }
+.card::before { display: none; }
+.card h3, .story h3, .ep-body h3, .pod h3, .ay h3, .free-card b { font-size: 25px; font-weight: 400; line-height: 1.12; }
+.card .num { font-weight: 400; font-size: 22px; letter-spacing: 0; }
+.story h3 a { color: var(--text); text-decoration: none; }
+.story h3 a:hover { color: var(--brand); text-decoration: underline; text-decoration-thickness: 1px; }
+.story p, .guion p, .ep-body p { color: #4a3a35; }
+.panel h2 { font-family: var(--font-display); color: var(--text); font-weight: 400; font-size: 26px; letter-spacing: -.02em; }
+.lesson, .blocks span { border-left: 0; border-radius: 12px; }
+.lesson b { font-size: 14px; }
+.chip { font-weight: 600; font-size: 13px; }
+.chip.phase { background: var(--sky); }
+.ay { border-top-width: 1px; border-top-color: var(--line); }
+.band { border-radius: 28px; padding: 32px; }
+.band b { font-size: 28px; line-height: 1.12; max-width: 26ch; }
+.news-head .btns { margin-top: 8px; }
+.poster, .ep-art, .pod-art { background: var(--deep); }
+.dhead h1 { font-weight: 400; font-size: clamp(38px, 5.4vw, 66px); line-height: 1; }
+
+footer { margin-top: 72px; border-top: 0; padding: 0 0 40px; font-size: 16px; }
+footer .wrap { display: block; }
+.foot { border-top: 1px solid var(--text); padding-top: 28px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 64px; align-items: start; }
+.foot p { margin: 0; max-width: 46ch; }
+.foot nav { display: grid; grid-template-columns: repeat(2, auto); gap: 6px 40px; }
+.foot nav a { color: var(--text); text-decoration: none; padding: 4px 0; }
+.foot nav a:hover { text-decoration: underline; }
+@media (max-width: 760px) {
+  header.top .wrap { min-height: 60px; }
+  .hero, .news-head { margin: 0 calc(50% - 50vw + 8px); padding-left: 16px; padding-right: 16px; border-radius: 24px; }
+  nav.main a.navcta { margin: 8px 0 0; }
+  .foot { grid-template-columns: 1fr; }
+  .bk-launch, .bk-launch.plain { flex-direction: column; align-items: flex-start; }
+}
 </style>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#inicio"><img src="branka.png" alt="">BRANKA <small>De emprendedores a emprendedores</small></a>
+    <a class="brand" href="#inicio"><img src="branka.png" alt="">Branka <small>De emprendedores a emprendedores</small></a>
     <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span></button>
     <nav class="main" id="main-nav" aria-label="Secciones">
       <a href="#inicio" data-nav="inicio">Acompañamiento</a>
@@ -531,7 +613,10 @@ nav.main a.navcta { animation: pulse 3.2s ease-in-out infinite; }
 <main id="app" class="wrap"></main>
 
 <footer>
-  <div class="wrap">Branka · Acompañamiento de emprendedores para emprendedores. Recursos gratuitos para quien empieza. Las noticias enlazan siempre a su fuente.</div>
+  <div class="wrap"><div class="foot">
+    <p>Branka. Acompañamiento de emprendedores para emprendedores. Recursos gratuitos para quien empieza. Las noticias enlazan siempre a su fuente.</p>
+    <nav aria-label="Pie"><a href="#servicios">Servicios y precios</a><a href="#herramientas">Herramientas</a><a href="#encuentros">Encuentros gratis</a><a href="#aprende">Aprende</a><a href="#noticias">Noticias</a><a href="#ayudas">Ayudas</a><a href="#solicitar">Quiero acompañamiento</a><a href="#gratis">Tests</a></nav>
+  </div></div>
 </footer>
 
 <script id="tools-data" type="application/json">{"tools":[{"slug":"01_identificacion_necesidad","n":1,"name":"Identificación de la necesidad","ph":0,"para":"Detectar qué cambia en tu entorno y encontrar ahí una necesidad real.","blocks":["Tendencias demográficas","Regulación","Entorno económico","Competidores","Tendencias tecnológicas","Necesidades de cliente","Incertidumbre"],"cuando":"Al arrancar, antes de tener producto. Y revísala cada año.","guion":["Identificación de la necesidad. Antes de pensar en tu producto, mira el mundo que lo rodea.","Esta herramienta sirve para detectar qué está cambiando en tu entorno y encontrar ahí una necesidad real, en lugar de partir de una idea que solo te gusta a ti.","Se usa como un mapa con siete zonas alrededor de tu empresa: tendencias demográficas, regulación, entorno económico, competidores, tendencias tecnológicas, necesidades de cliente e incertidumbres. En cada zona apunta cambios concretos, con datos y fuentes. Después busca dónde se cruzan varios cambios: ahí suele esconderse la oportunidad.","¿Cuándo usarla? Al principio de todo, en la fase de exploración, antes de tener producto. Y vuelve a ella cada año para comprobar que tu negocio sigue respondiendo a una necesidad viva."]},{"slug":"02_tendencias_consumo","n":2,"name":"Consumer Trend Canvas","ph":0,"para":"Convertir una tendencia de consumo en una idea de innovación para tu negocio.","blocks":["Necesidades básicas","Drivers de cambio","Inspiración","Expectativas emergentes","Tipo de innovación","¿A quién?","Tu innovación"],"cuando":"Explorando ideas, o cuando quieres renovar una oferta que ya existe.","guion":["Sirve para coger una tendencia que ves en la calle o en las noticias y convertirla en una idea de negocio concreta. No basta con decir que algo está de moda: hay que entender por qué y qué significa para ti.","Tiene dos partes. Primero analizas: qué necesidad profunda cubre la tendencia, qué está cambiando para que surja ahora, cómo la aplican otras empresas y qué nuevas expectativas crea en los consumidores. Después aplicas: qué tipo de innovación harías, para qué nuevo grupo de clientes, y lo resumes en tu propia innovación.","Úsalo en la fase de exploración, cuando buscas ideas, o más adelante, cuando quieras renovar una oferta que ya tienes en el mercado."]},{"slug":"03_tecnologia_disruptiva","n":3,"name":"Tecnología disruptiva","ph":0,"para":"Comparar varias ideas y puntuar su potencial disruptivo del 1 al 10.","blocks":["Desirability","Feasibility","Viability","Potencial disruptivo","Idea 1 … Idea 6"],"cuando":"Cuando tienes varias ideas y debes elegir en cuál apostar.","guion":["Sirve para comparar varias ideas o innovaciones y decidir cuál tiene más potencial de cambiar las reglas del juego, en vez de quedarte con la primera que se te ocurrió.","Pones hasta seis ideas en filas y las valoras con tres criterios. Deseabilidad: ¿resuelve un problema importante y creciente del cliente? Factibilidad: ¿es mucho mejor que lo que existe? Y viabilidad: ¿es mucho más barata y permite nuevos modelos de negocio? Puntúa cada una del uno al diez y suma: el total es su potencial disruptivo.","Úsala cuando tienes varias ideas sobre la mesa y debes elegir en cuál apostar tu tiempo. Es un filtro rápido antes de invertir en validar."]},{"slug":"04_mapa_empatia","n":4,"name":"Mapa de empatía","ph":1,"para":"Ponerte en la piel de tu cliente: qué piensa, siente, ve, oye, dice y hace.","blocks":["¿Con quién empatizamos?","Objetivo","¿Qué ve?","¿Qué escucha?","¿Qué dice?","¿Qué hace?","¿Qué piensa y siente?","Pains","Gains"],"cuando":"Antes y después de entrevistar a clientes potenciales.","guion":["Sirve para ponerte de verdad en la piel de tu cliente. No para describir lo que tú crees que necesita, sino para entender cómo vive su situación.","Empieza definiendo con quién empatizas y qué necesita conseguir. Después rellena qué ve en su entorno, qué escucha de amigos y referentes, qué dice y qué hace realmente. En el centro, qué piensa y siente. Y para cerrar, sus pains, es decir, miedos y frustraciones, y sus gains, sus deseos y sueños. Separa lo que has observado de lo que imaginas.","¿Cuándo? En cuanto tengas un segmento de cliente en mente. Úsalo para preparar entrevistas y vuelve a rellenarlo después, con lo que has aprendido."]},{"slug":"05_personas","n":5,"name":"Personas · Público objetivo","ph":1,"para":"Dar cara y nombre a tu cliente ideal para tomar mejores decisiones.","blocks":["Foto y nombre","Edad · Sexo · Ocupación","Localización · Ingresos","Educación","Objetivos","Motivaciones","Frustraciones","Aficiones","Marcas que le gustan","Dispositivos"],"cuando":"Tras las primeras entrevistas, antes de diseñar producto y marketing.","guion":["Sirve para dar cara y nombre a tu cliente ideal. Cuando el equipo comparte la misma persona en la cabeza, las decisiones de producto, precio y comunicación son mucho más fáciles.","Rellena una ficha como si fuera alguien real: foto, edad, ocupación, dónde vive, ingresos y formación. Luego lo importante: sus objetivos, sus motivaciones y sus frustraciones. Y termina con aficiones, marcas que le gustan y qué dispositivos usa. Basa cada dato en entrevistas, no en suposiciones, y haz una ficha por cada tipo de cliente.","Úsala después de tus primeras entrevistas y antes de diseñar el producto o la campaña de marketing. Tenla siempre a mano en las reuniones."]},{"slug":"06_value_proposition_canvas","n":6,"name":"Value Proposition Canvas","ph":2,"para":"Formular en una frase qué valor das, a quién y en qué te diferencias.","blocks":["Nuestros productos y servicios","ayudan a… (verbo)","segmento de cliente","que quieren… (jobs to be done)","a diferencia de… (alternativa)"],"cuando":"Cuando ya conoces al cliente y necesitas explicar tu solución.","guion":["Sirve para resumir en una sola frase qué ofreces, a quién y por qué eres diferente. Si no sabes decirlo en una frase, tu cliente tampoco lo va a entender.","La plantilla es una frase con huecos. Nuestros productos y servicios, ayudan a, y aquí un verbo, a tal segmento de cliente, que quieren conseguir tal tarea o resultado, a diferencia de la alternativa que usan hoy. Prueba varias versiones, léelas en voz alta y quédate con la más clara y concreta. Después, contrástala con clientes reales.","Úsala cuando ya has entendido al cliente con el mapa de empatía y la ficha de Personas, y antes de construir tu modelo de negocio o tu pitch."]},{"slug":"07_matriz_competencia","n":7,"name":"Matriz de competencias","ph":2,"para":"Compararte con tu competencia en los puntos que te hacen diferente.","blocks":["Nuestra empresa","Competidor 2","Competidor 3","Competidor 4 …","Propuesta diferencial 1","Propuesta diferencial 2","Propuesta diferencial 3","Propuesta diferencial 4"],"cuando":"Al definir tu propuesta y antes de presentar a inversores.","guion":["Sirve para ver de un vistazo cómo te sitúas frente a tu competencia en aquello que te hace diferente. Decir que no tienes competencia nunca es una buena señal.","En las filas pones tu empresa y hasta cinco competidores, directos o alternativos. En las columnas, tus cuatro propuestas diferenciales: precio, rapidez, sostenibilidad, experiencia, lo que te distinga. Marca o puntúa a cada uno. Si en ninguna columna destacas claramente, tu propuesta aún no es lo bastante diferente.","Úsala cuando estás definiendo tu propuesta de valor y repítela antes de presentar el proyecto a inversores o socios. Es una diapositiva casi obligatoria."]},{"slug":"08_calculo_mercado","n":8,"name":"Cálculo de mercado · TAM SAM SOM","ph":2,"para":"Estimar el tamaño real de tu oportunidad en clientes y en euros.","blocks":["TAM · mercado total","SAM · mercado que encaja contigo","SOM · mercado que puedes captar"],"cuando":"Antes de hacer tu plan financiero o buscar financiación.","guion":["Sirve para estimar el tamaño de tu oportunidad, tanto en número de clientes como en facturación. Te ayuda a saber si el negocio merece la pena y a defenderlo ante inversores.","Son tres círculos, uno dentro de otro. El TAM es el mercado total. El SAM es la parte de ese mercado que encaja con tu oferta y tu modelo de negocio. Y el SOM es la parte que de verdad puedes captar y atender en los próximos años. Calcula de abajo arriba: número de clientes por precio, y deja escritas tus fuentes y supuestos.","Úsalo cuando ya tienes clara la propuesta y la competencia, y siempre antes de hacer tu plan financiero o de salir a buscar financiación."]},{"slug":"09_business_model_canvas","n":9,"name":"Business Model Canvas","ph":3,"para":"Ver todo tu modelo de negocio en una sola página.","blocks":["Partners clave","Actividades clave","Recursos clave","Propuesta de valor","Relación con clientes","Canales","Segmentos de clientes","Estructura de costes","Fuentes de ingresos"],"cuando":"Cuando pasas de idea a modelo. Actualízalo tras cada aprendizaje.","guion":["Sirve para ver todo tu modelo de negocio en una sola página: cómo creas valor, cómo lo entregas y cómo ganas dinero. Es el mapa que conecta todas las demás herramientas.","Tiene nueve bloques. A la derecha, el cliente: segmentos, propuesta de valor, canales y relación con clientes. A la izquierda, la operación: actividades, recursos y partners clave. Y abajo, los números: estructura de costes y fuentes de ingresos. Rellénalo con pósits, una idea por pósit, empezando por el cliente y la propuesta de valor.","Úsalo cuando pasas de una idea a un modelo de negocio. No es un documento que se hace una vez: actualízalo después de cada experimento o conversación con clientes."]},{"slug":"10_service_blueprint","n":10,"name":"Service Blueprint","ph":3,"para":"Diseñar lo que el cliente vive y lo que tiene que pasar por detrás.","blocks":["Atracción","Compra","Uso","Valoración y recomendación","Evidencias físicas","Acciones del cliente","Línea emocional","Touchpoints","Operativa","Procesos de apoyo"],"cuando":"Antes de lanzar un piloto, para que la operación esté lista.","guion":["Sirve para definir las acciones y procesos que tienen que pasar, a nivel operativo, para que tu producto o servicio funcione. Une lo que el cliente vive con lo que tu equipo hace por detrás.","En horizontal, las fases del cliente: atracción, compra, uso, y valoración y recomendación. En vertical, las capas. Arriba, el frontstage: evidencias físicas, acciones del cliente, su línea emocional y los puntos de contacto. Abajo, el backstage: la operativa y los procesos de apoyo que el cliente no ve. Busca los momentos con emoción negativa: ahí tienes que mejorar.","Úsalo antes de lanzar tu primer piloto, para que la operación esté preparada, y cada vez que algo falle en la experiencia del cliente."]},{"slug":"11_product_market_fit","n":11,"name":"Product-Market Fit","ph":3,"para":"Alinear lo que pide el mercado con lo que ofrece tu producto.","blocks":["Problemas y necesidades ↔ Características","Madurez del mercado ↔ Alternativas","Experiencia de usuario ↔ Valor diferencial","Canales ↔ Valor añadido del canal"],"cuando":"Al diseñar tu MVP y al revisar los resultados del piloto.","guion":["Sirve para comprobar que lo que ofrece tu producto encaja con lo que de verdad pide el mercado. Sin ese encaje, ningún presupuesto de marketing te va a salvar.","La plantilla enfrenta dos columnas en cuatro parejas. Problemas y necesidades del cliente, frente a las características de tu producto. Madurez del mercado, frente a las alternativas que ya existen. La experiencia de usuario, frente a tu valor diferencial. Y los canales de compra, frente al valor que aporta tu canal. Cada pareja debe responderse con evidencias.","Úsalo cuando diseñas tu producto mínimo viable y otra vez cuando analizas los resultados del piloto. Si las columnas no encajan, toca pivotar."]},{"slug":"12_vision_futuro","n":12,"name":"Canvas de visión de futuro","ph":4,"para":"Definir hacia dónde va tu negocio y qué pasos te llevan allí.","blocks":["Visión","Grandes hitos","Apoyos","Retos","Temáticas"],"cuando":"Al formar el equipo y al empezar cada año.","guion":["Sirve para definir hacia dónde quieres llevar tu negocio y cómo vas a ayudar a tus clientes a largo plazo. Alinea al equipo y da sentido a las decisiones del día a día.","En el centro escribe la visión: cómo será tu negocio dentro de unos años. Alrededor, los grandes hitos que te acercan a ella, agrupados por temáticas, como producto, equipo o mercado. Después identifica los apoyos que te van a ayudar a conseguirlo y los retos que te lo pueden dificultar. Que sea ambiciosa, pero creíble.","Úsalo al formar el equipo fundador y al empezar cada año. Es el punto de partida para fijar tus OKRs."]},{"slug":"13_okrs","n":13,"name":"OKRs","ph":4,"para":"Convertir la visión en objetivos medibles y acciones concretas.","blocks":["Objetivo anual","Objetivo trimestral","Resultados clave","Acciones clave"],"cuando":"Cada trimestre, en cuanto tengas equipo y visión.","guion":["Sirven para convertir tu visión en objetivos medibles y en acciones concretas. Así todo el equipo sabe qué es lo más importante ahora y cómo se mide el avance.","Parte de un objetivo anual, inspirador y cualitativo. Divídelo en objetivos trimestrales. Para cada uno define resultados clave medibles, con un número y una fecha, por ejemplo cien clientes de pago en marzo. Y debajo, las acciones clave que vas a hacer para lograrlos. Pocos objetivos, como mucho tres resultados clave por cada uno.","Úsalos en cuanto tengas equipo y visión. Revísalos cada semana y fíjalos de nuevo cada trimestre."]},{"slug":"14_plan_negocio","n":14,"name":"Plan de negocio","ph":4,"para":"Proyectar ingresos y gastos para saber si el negocio se sostiene.","blocks":["Mes 1 … Mes 5","Año 2 · Año 3","Equipo","Marketing","Tecnología","Oficina y transporte","Ingresos por cliente o línea"],"cuando":"Antes de pedir financiación y para controlar tu caja.","guion":["Sirve para proyectar tus ingresos y tus gastos y saber si tu negocio se sostiene, cuánto dinero necesitas y cuándo llegarías al equilibrio.","En columnas, el tiempo: los primeros meses uno a uno, y después el año dos y el año tres. En filas, primero la estructura de gastos: personas, marketing, tecnología, servicios, oficina, transporte. Después la estructura de ingresos, por cliente o por línea de negocio. Usa los datos de tu cálculo de mercado y sé conservador con los ingresos.","Úsalo cuando ya tienes modelo de negocio y antes de pedir financiación. Y después, compáralo cada mes con la realidad para controlar tu caja."]},{"slug":"15_escenarios","n":15,"name":"Escenarios","ph":4,"para":"Preparar tu negocio para que las cosas vayan mejor o peor de lo previsto.","blocks":["Indicadores · KPIs","Escenario optimista","Escenario moderado","Escenario pesimista"],"cuando":"Junto al plan de negocio, y al revisar resultados.","guion":["Sirve para prepararte ante distintos futuros. Las cosas casi nunca salen como en el plan, así que conviene saber de antemano qué harás si van mejor o peor.","Primero define tus indicadores clave: clientes conseguidos, clientes fidelizados, ingresos, tamaño del equipo. Después describe tres escenarios, optimista, moderado y pesimista, con el valor de cada indicador en cada uno. Y lo más útil: decide qué decisiones tomarías en cada caso, por ejemplo contratar, recortar gastos o buscar financiación.","Úsala junto al plan de negocio y cada vez que revises resultados. Así sabrás pronto en qué escenario estás y podrás reaccionar a tiempo."]},{"slug":"16_riesgos","n":16,"name":"Riesgos del proyecto","ph":4,"para":"Anticipar lo que puede salir mal y cómo lo vas a mitigar.","blocks":["Producto o servicio","Venta y comercialización","Gestión de la operativa","Riesgos económico-financieros","Impacto generado"],"cuando":"Antes de lanzar un piloto y en cada revisión trimestral.","guion":["Sirve para identificar qué puede salir mal antes de que pase, y preparar cómo reducirlo. Los inversores valoran mucho a quien conoce sus riesgos.","Repasa cinco áreas: el producto o servicio, la venta y comercialización, la gestión de la operativa interna, los riesgos económico-financieros y el impacto generado. En cada una explica los riesgos principales, valora su probabilidad y su impacto, y elige una métrica para vigilarlos. Añade una acción concreta para mitigar los más graves.","Úsala antes de lanzar un piloto y revísala en cada cierre de trimestre, junto a tus OKRs y escenarios."]},{"slug":"17_impacto_positivo","n":17,"name":"Impacto positivo","ph":4,"para":"Medir el impacto social, medioambiental y económico de tu proyecto.","blocks":["Impacto social","Impacto medioambiental","Impacto económico","Positivo y negativo"],"cuando":"Desde el diseño del modelo, y al presentar a inversores de impacto.","guion":["Sirve para analizar qué huella deja tu proyecto en el mundo, más allá de la facturación. Cada vez más clientes, talento e inversores lo miran antes de decidir.","Tiene tres áreas. Impacto social: contribución local, diversidad, igualdad y apoyo a colectivos. Impacto medioambiental: residuos, huella hídrica, huella de carbono y reaprovechamiento. Impacto económico: empleo, sostenibilidad del negocio en el tiempo y riqueza para el entorno. En cada una anota el impacto positivo, pero también el negativo, con honestidad.","Úsala desde que diseñas tu modelo de negocio, no al final. Y llévala contigo cuando presentes el proyecto a inversores o a convocatorias de impacto."]},{"slug":"18_mapa_de_financiacion","n":18,"name":"Mapa de financiación","ph":4,"para":"Seleccionar subvenciones, deuda, crowdfunding o capital según necesidades y obligaciones.","blocks":["Necesidad y destino del dinero","Fuente de financiación","Requisitos y elegibilidad","Coste, garantías y dilución","Calendario y documentación","Alternativa si no se consigue"],"cuando":"Antes de pedir financiación.","guion":["Mapa de financiación. Seleccionar subvenciones, deuda, crowdfunding o capital según necesidades y obligaciones.","Empieza definiendo necesidad y destino del dinero y fuente de financiación. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: requisitos y elegibilidad, coste, garantías y dilución, calendario y documentación, alternativa si no se consigue. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: combinar 15.000 € de aportación propia, 20.000 € de subvención condicionada y 25.000 € de préstamo; verificar plazos y tesorería.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de pedir financiación. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: combinar 15.000 € de aportación propia, 20.000 € de subvención condicionada y 25.000 € de préstamo; verificar plazos y tesorería.","worksheets":[{"label":"Necesidad y destino del dinero","prompt":"Anota el dato o la decisión que corresponde a «necesidad y destino del dinero»."},{"label":"Fuente de financiación","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Requisitos y elegibilidad","prompt":"Anota el dato o la decisión que corresponde a «requisitos y elegibilidad»."},{"label":"Coste, garantías y dilución","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Calendario y documentación","prompt":"Anota el dato o la decisión que corresponde a «calendario y documentación»."},{"label":"Alternativa si no se consigue","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"19_tesoreria_burn_rate_y_runway","n":19,"name":"Tesorería, burn rate y runway","ph":4,"para":"Calcular el consumo de caja y anticipar cuándo habrá que captar fondos o recortar costes.","blocks":["Saldo de caja hoy","Cobros mensuales previstos","Pagos fijos y variables","Flujo neto mensual","Meses de runway","Acción preventiva y fecha"],"cuando":"Revisar cada mes y antes de incorporar gastos fijos.","guion":["Tesorería, burn rate y runway. Calcular el consumo de caja y anticipar cuándo habrá que captar fondos o recortar costes.","Empieza definiendo saldo de caja hoy y cobros mensuales previstos. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: pagos fijos y variables, flujo neto mensual, meses de runway, acción preventiva y fecha. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: 60.000 € de caja y 10.000 € de consumo neto mensual equivalen a seis meses de runway si el ritmo no cambia.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Revisar cada mes y antes de incorporar gastos fijos. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: 60.000 € de caja y 10.000 € de consumo neto mensual equivalen a seis meses de runway si el ritmo no cambia.","worksheets":[{"label":"Saldo de caja hoy","prompt":"Anota el dato o la decisión que corresponde a «saldo de caja hoy»."},{"label":"Cobros mensuales previstos","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Pagos fijos y variables","prompt":"Anota el dato o la decisión que corresponde a «pagos fijos y variables»."},{"label":"Flujo neto mensual","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Meses de runway","prompt":"Anota el dato o la decisión que corresponde a «meses de runway»."},{"label":"Acción preventiva y fecha","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"20_unit_economics_cac_ltv_y_margen","n":20,"name":"Unit economics: CAC, LTV y margen","ph":3,"para":"Ver si cada cliente aporta margen suficiente para sostener el crecimiento.","blocks":["Precio e ingresos por cliente","Costes variables de servicio","Margen de contribución","Coste de adquisición (CAC)","Retención y duración","LTV y plazo de recuperación"],"cuando":"Tras las primeras ventas y antes de invertir en captación.","guion":["Unit economics: CAC, LTV y margen. Ver si cada cliente aporta margen suficiente para sostener el crecimiento.","Empieza definiendo precio e ingresos por cliente y costes variables de servicio. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: margen de contribución, coste de adquisición (cac), retención y duración, ltv y plazo de recuperación. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: ingreso de 100 €, coste variable de 40 € y CAC de 90 €; necesitas más de una compra para recuperar la captación.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Tras las primeras ventas y antes de invertir en captación. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: ingreso de 100 €, coste variable de 40 € y CAC de 90 €; necesitas más de una compra para recuperar la captación.","worksheets":[{"label":"Precio e ingresos por cliente","prompt":"Anota el dato o la decisión que corresponde a «precio e ingresos por cliente»."},{"label":"Costes variables de servicio","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Margen de contribución","prompt":"Anota el dato o la decisión que corresponde a «margen de contribución»."},{"label":"Coste de adquisición (CAC)","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Retención y duración","prompt":"Anota el dato o la decisión que corresponde a «retención y duración»."},{"label":"LTV y plazo de recuperación","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"21_estrategia_de_ronda_de_inversion","n":21,"name":"Estrategia de ronda de inversión","ph":4,"para":"Diseñar cuánto capital levantar, para alcanzar qué hitos y con qué condiciones.","blocks":["Objetivo y cuantía de la ronda","Hitos financiados","Uso de fondos por partida","Inversor objetivo","Calendario y proceso","Plan B de financiación"],"cuando":"Varios meses antes de agotar la caja.","guion":["Estrategia de ronda de inversión. Diseñar cuánto capital levantar, para alcanzar qué hitos y con qué condiciones.","Empieza definiendo objetivo y cuantía de la ronda y hitos financiados. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: uso de fondos por partida, inversor objetivo, calendario y proceso, plan b de financiación. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: solicitar 300.000 € para 18 meses, detallando equipo, producto, ventas y métricas que permitirán la siguiente etapa.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Varios meses antes de agotar la caja. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: solicitar 300.000 € para 18 meses, detallando equipo, producto, ventas y métricas que permitirán la siguiente etapa.","worksheets":[{"label":"Objetivo y cuantía de la ronda","prompt":"Anota el dato o la decisión que corresponde a «objetivo y cuantía de la ronda»."},{"label":"Hitos financiados","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Uso de fondos por partida","prompt":"Anota el dato o la decisión que corresponde a «uso de fondos por partida»."},{"label":"Inversor objetivo","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Calendario y proceso","prompt":"Anota el dato o la decisión que corresponde a «calendario y proceso»."},{"label":"Plan B de financiación","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"22_pitch_deck_para_inversores","n":22,"name":"Pitch deck para inversores","ph":4,"para":"Preparar una presentación convincente, verificable y breve para inversores.","blocks":["Problema y cliente","Solución y evidencia","Mercado y competidores","Tracción y métricas","Modelo de ingresos","Equipo","Necesidad de capital y uso"],"cuando":"Antes de contactar con fondos o inversores ángel.","guion":["Pitch deck para inversores. Preparar una presentación convincente, verificable y breve para inversores.","Empieza definiendo problema y cliente y solución y evidencia. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: mercado y competidores, tracción y métricas, modelo de ingresos, equipo, necesidad de capital y uso. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: 12 diapositivas con una afirmación y una evidencia por diapositiva, y cifras consistentes con el modelo financiero.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de contactar con fondos o inversores ángel. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: 12 diapositivas con una afirmación y una evidencia por diapositiva, y cifras consistentes con el modelo financiero.","worksheets":[{"label":"Problema y cliente","prompt":"Anota el dato o la decisión que corresponde a «problema y cliente»."},{"label":"Solución y evidencia","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Mercado y competidores","prompt":"Anota el dato o la decisión que corresponde a «mercado y competidores»."},{"label":"Tracción y métricas","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Modelo de ingresos","prompt":"Anota el dato o la decisión que corresponde a «modelo de ingresos»."},{"label":"Equipo","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Necesidad de capital y uso","prompt":"Anota el dato o la decisión que corresponde a «necesidad de capital y uso»."}]},{"slug":"23_cap_table_y_dilucion","n":23,"name":"Cap table y dilución","ph":4,"para":"Entender cómo cambia el porcentaje de propiedad en diferentes ampliaciones de capital.","blocks":["Socios y participaciones actuales","Valoración pre-money","Nueva inversión","Valoración post-money","Nuevas participaciones","Porcentajes tras la ronda"],"cuando":"Antes de negociar una inversión o un pool de opciones.","guion":["Cap table y dilución. Entender cómo cambia el porcentaje de propiedad en diferentes ampliaciones de capital.","Empieza definiendo socios y participaciones actuales y valoración pre-money. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: nueva inversión, valoración post-money, nuevas participaciones, porcentajes tras la ronda. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo simplificado: pre-money 800.000 €, inversión 200.000 €; la nueva inversión representa el 20 % post-money, sin otros ajustes.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de negociar una inversión o un pool de opciones. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo simplificado: pre-money 800.000 €, inversión 200.000 €; la nueva inversión representa el 20 % post-money, sin otros ajustes.","worksheets":[{"label":"Socios y participaciones actuales","prompt":"Anota el dato o la decisión que corresponde a «socios y participaciones actuales»."},{"label":"Valoración pre-money","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Nueva inversión","prompt":"Anota el dato o la decisión que corresponde a «nueva inversión»."},{"label":"Valoración post-money","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Nuevas participaciones","prompt":"Anota el dato o la decisión que corresponde a «nuevas participaciones»."},{"label":"Porcentajes tras la ronda","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"24_valoracion_y_terminos_de_inversion","n":24,"name":"Valoración y términos de inversión","ph":4,"para":"Comparar ofertas más allá de la valoración y detectar condiciones relevantes.","blocks":["Valoración y tipo de instrumento","Liquidation preference","Derechos de control y voto","Antidilución","Vesting y permanencia","Hitos y condiciones de cierre"],"cuando":"Al recibir un term sheet; validar con asesoramiento profesional.","guion":["Valoración y términos de inversión. Comparar ofertas más allá de la valoración y detectar condiciones relevantes.","Empieza definiendo valoración y tipo de instrumento y liquidation preference. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: derechos de control y voto, antidilución, vesting y permanencia, hitos y condiciones de cierre. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: dos ofertas con igual dinero pueden implicar resultados distintos si cambian las preferencias de liquidación y derechos.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Al recibir un term sheet; validar con asesoramiento profesional. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: dos ofertas con igual dinero pueden implicar resultados distintos si cambian las preferencias de liquidación y derechos.","worksheets":[{"label":"Valoración y tipo de instrumento","prompt":"Anota el dato o la decisión que corresponde a «valoración y tipo de instrumento»."},{"label":"Liquidation preference","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Derechos de control y voto","prompt":"Anota el dato o la decisión que corresponde a «derechos de control y voto»."},{"label":"Antidilución","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Vesting y permanencia","prompt":"Anota el dato o la decisión que corresponde a «vesting y permanencia»."},{"label":"Hitos y condiciones de cierre","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"25_due_diligence_y_data_room","n":25,"name":"Due diligence y data room","ph":4,"para":"Organizar la información que solicitarán inversores, financiadores y aliados.","blocks":["Sociedad y accionariado","Finanzas e impuestos","Contratos y clientes","Propiedad intelectual y datos","Equipo y obligaciones","Riesgos y faltantes"],"cuando":"Antes de iniciar una ronda o un proceso de financiación.","guion":["Due diligence y data room. Organizar la información que solicitarán inversores, financiadores y aliados.","Empieza definiendo sociedad y accionariado y finanzas e impuestos. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: contratos y clientes, propiedad intelectual y datos, equipo y obligaciones, riesgos y faltantes. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: crear carpetas versionadas, asignar responsable por documento y marcar cada pendiente como completo, parcial o ausente.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de iniciar una ronda o un proceso de financiación. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: crear carpetas versionadas, asignar responsable por documento y marcar cada pendiente como completo, parcial o ausente.","worksheets":[{"label":"Sociedad y accionariado","prompt":"Anota el dato o la decisión que corresponde a «sociedad y accionariado»."},{"label":"Finanzas e impuestos","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Contratos y clientes","prompt":"Anota el dato o la decisión que corresponde a «contratos y clientes»."},{"label":"Propiedad intelectual y datos","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Equipo y obligaciones","prompt":"Anota el dato o la decisión que corresponde a «equipo y obligaciones»."},{"label":"Riesgos y faltantes","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"26_subvenciones_y_financiacion_publica","n":26,"name":"Subvenciones y financiación pública","ph":4,"para":"Analizar convocatorias y preparar solicitudes realistas sin depender solo de la ayuda.","blocks":["Organismo y convocatoria","Elegibilidad y requisitos","Costes subvencionables","Cofinanciación necesaria","Calendario y justificantes","Riesgo de denegación"],"cuando":"Antes de comprometer gastos para un proyecto subvencionado.","guion":["Subvenciones y financiación pública. Analizar convocatorias y preparar solicitudes realistas sin depender solo de la ayuda.","Empieza definiendo organismo y convocatoria y elegibilidad y requisitos. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: costes subvencionables, cofinanciación necesaria, calendario y justificantes, riesgo de denegación. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: una ayuda del 50 % exige financiar el resto y quizá adelantar el 100 % hasta su cobro; revisar bases.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de comprometer gastos para un proyecto subvencionado. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: una ayuda del 50 % exige financiar el resto y quizá adelantar el 100 % hasta su cobro; revisar bases.","worksheets":[{"label":"Organismo y convocatoria","prompt":"Anota el dato o la decisión que corresponde a «organismo y convocatoria»."},{"label":"Elegibilidad y requisitos","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Costes subvencionables","prompt":"Anota el dato o la decisión que corresponde a «costes subvencionables»."},{"label":"Cofinanciación necesaria","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Calendario y justificantes","prompt":"Anota el dato o la decisión que corresponde a «calendario y justificantes»."},{"label":"Riesgo de denegación","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"27_crowdfunding_y_comunidad","n":27,"name":"Crowdfunding y comunidad","ph":4,"para":"Diseñar una campaña de preventa, donaciones o inversión colectiva con objetivos claros.","blocks":["Tipo de crowdfunding","Público y comunidad","Propuesta y recompensas","Objetivo y costes de campaña","Canales y calendario","Entrega, riesgos y transparencia"],"cuando":"Cuando ya existe una comunidad o un producto validado.","guion":["Crowdfunding y comunidad. Diseñar una campaña de preventa, donaciones o inversión colectiva con objetivos claros.","Empieza definiendo tipo de crowdfunding y público y comunidad. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: propuesta y recompensas, objetivo y costes de campaña, canales y calendario, entrega, riesgos y transparencia. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: 400 aportaciones de 50 € suman 20.000 € brutos; restar comisiones, producción, impuestos y envíos.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Cuando ya existe una comunidad o un producto validado. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: 400 aportaciones de 50 € suman 20.000 € brutos; restar comisiones, producción, impuestos y envíos.","worksheets":[{"label":"Tipo de crowdfunding","prompt":"Anota el dato o la decisión que corresponde a «tipo de crowdfunding»."},{"label":"Público y comunidad","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Propuesta y recompensas","prompt":"Anota el dato o la decisión que corresponde a «propuesta y recompensas»."},{"label":"Objetivo y costes de campaña","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Canales y calendario","prompt":"Anota el dato o la decisión que corresponde a «canales y calendario»."},{"label":"Entrega, riesgos y transparencia","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"28_mapa_de_inversores_y_crm_de_ronda","n":28,"name":"Mapa de inversores y CRM de ronda","ph":4,"para":"Priorizar contactos relevantes y gestionar seguimientos de inversión de forma ordenada.","blocks":["Inversor y tesis","Fase y ticket habitual","Encaje sectorial o impacto","Presentación cálida","Estado de conversación","Próxima acción y fecha"],"cuando":"Desde el inicio de la preparación de la ronda.","guion":["Mapa de inversores y CRM de ronda. Priorizar contactos relevantes y gestionar seguimientos de inversión de forma ordenada.","Empieza definiendo inversor y tesis y fase y ticket habitual. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: encaje sectorial o impacto, presentación cálida, estado de conversación, próxima acción y fecha. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: priorizar 20 contactos por encaje y registrar cada reunión, objeción y seguimiento en vez de enviar correos masivos.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Desde el inicio de la preparación de la ronda. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: priorizar 20 contactos por encaje y registrar cada reunión, objeción y seguimiento en vez de enviar correos masivos.","worksheets":[{"label":"Inversor y tesis","prompt":"Anota el dato o la decisión que corresponde a «inversor y tesis»."},{"label":"Fase y ticket habitual","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Encaje sectorial o impacto","prompt":"Anota el dato o la decisión que corresponde a «encaje sectorial o impacto»."},{"label":"Presentación cálida","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Estado de conversación","prompt":"Anota el dato o la decisión que corresponde a «estado de conversación»."},{"label":"Próxima acción y fecha","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"29_financiacion_de_impacto_y_blended_finance","n":29,"name":"Financiación de impacto y blended finance","ph":4,"para":"Combinar capital, donaciones y financiación recuperable sin perder de vista la misión social.","blocks":["Problema social y población","Resultado de impacto esperado","Ingresos y sostenibilidad","Capital paciente o filantrópico","Métricas y reporte","Salvaguarda de la misión"],"cuando":"Cuando el proyecto genera valor social que no monetiza por completo.","guion":["Financiación de impacto y blended finance. Combinar capital, donaciones y financiación recuperable sin perder de vista la misión social.","Empieza definiendo problema social y población y resultado de impacto esperado. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: ingresos y sostenibilidad, capital paciente o filantrópico, métricas y reporte, salvaguarda de la misión. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: subvención para validar acceso, préstamo para equipamiento y facturación recurrente para sostener operaciones.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Cuando el proyecto genera valor social que no monetiza por completo. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: subvención para validar acceso, préstamo para equipamiento y facturación recurrente para sostener operaciones.","worksheets":[{"label":"Problema social y población","prompt":"Anota el dato o la decisión que corresponde a «problema social y población»."},{"label":"Resultado de impacto esperado","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Ingresos y sostenibilidad","prompt":"Anota el dato o la decisión que corresponde a «ingresos y sostenibilidad»."},{"label":"Capital paciente o filantrópico","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Métricas y reporte","prompt":"Anota el dato o la decisión que corresponde a «métricas y reporte»."},{"label":"Salvaguarda de la misión","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"30_teoria_del_cambio","n":30,"name":"Teoría del cambio","ph":2,"para":"Explicar cómo las actividades del proyecto producirán resultados sociales verificables.","blocks":["Problema y evidencia","Personas destinatarias","Recursos y actividades","Resultados inmediatos","Cambios a medio plazo","Supuestos y riesgos"],"cuando":"Antes de definir indicadores de impacto o presentar un proyecto social.","guion":["Teoría del cambio. Explicar cómo las actividades del proyecto producirán resultados sociales verificables.","Empieza definiendo problema y evidencia y personas destinatarias. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: recursos y actividades, resultados inmediatos, cambios a medio plazo, supuestos y riesgos. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: talleres de competencias digitales → aumento de habilidades → mejora de oportunidades de empleo; comprobar cada paso.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de definir indicadores de impacto o presentar un proyecto social. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: talleres de competencias digitales → aumento de habilidades → mejora de oportunidades de empleo; comprobar cada paso.","worksheets":[{"label":"Problema y evidencia","prompt":"Anota el dato o la decisión que corresponde a «problema y evidencia»."},{"label":"Personas destinatarias","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Recursos y actividades","prompt":"Anota el dato o la decisión que corresponde a «recursos y actividades»."},{"label":"Resultados inmediatos","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Cambios a medio plazo","prompt":"Anota el dato o la decisión que corresponde a «cambios a medio plazo»."},{"label":"Supuestos y riesgos","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"31_indicadores_de_impacto_social","n":31,"name":"Indicadores de impacto social","ph":4,"para":"Medir resultados relevantes evitando confundir actividades realizadas con cambios logrados.","blocks":["Grupo destinatario","Indicador de resultado","Línea base","Meta y plazo","Fuente y frecuencia","Responsable y efectos no deseados"],"cuando":"Desde el diseño del piloto y durante su evaluación.","guion":["Indicadores de impacto social. Medir resultados relevantes evitando confundir actividades realizadas con cambios logrados.","Empieza definiendo grupo destinatario y indicador de resultado. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: línea base, meta y plazo, fuente y frecuencia, responsable y efectos no deseados. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: no medir solo 200 personas formadas; medir también qué porcentaje mejora una competencia en una prueba comparable.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Desde el diseño del piloto y durante su evaluación. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: no medir solo 200 personas formadas; medir también qué porcentaje mejora una competencia en una prueba comparable.","worksheets":[{"label":"Grupo destinatario","prompt":"Anota el dato o la decisión que corresponde a «grupo destinatario»."},{"label":"Indicador de resultado","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Línea base","prompt":"Anota el dato o la decisión que corresponde a «línea base»."},{"label":"Meta y plazo","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Fuente y frecuencia","prompt":"Anota el dato o la decisión que corresponde a «fuente y frecuencia»."},{"label":"Responsable y efectos no deseados","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"32_mapa_de_procesos_para_automatizar_con_ia","n":32,"name":"Mapa de procesos para automatizar con IA","ph":3,"para":"Detectar procesos repetitivos donde la inteligencia artificial puede aportar valor medible.","blocks":["Proceso y personas usuarias","Tiempo y coste actual","Datos de entrada","Tareas automatizables","Supervisión humana","Ahorro, calidad y riesgos"],"cuando":"Antes de pagar una herramienta o integrar un agente de IA.","guion":["Mapa de procesos para automatizar con IA. Detectar procesos repetitivos donde la inteligencia artificial puede aportar valor medible.","Empieza definiendo proceso y personas usuarias y tiempo y coste actual. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: datos de entrada, tareas automatizables, supervisión humana, ahorro, calidad y riesgos. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: clasificar consultas frecuentes para que el equipo revise borradores; medir el tiempo ahorrado y los errores.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de pagar una herramienta o integrar un agente de IA. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: clasificar consultas frecuentes para que el equipo revise borradores; medir el tiempo ahorrado y los errores.","worksheets":[{"label":"Proceso y personas usuarias","prompt":"Anota el dato o la decisión que corresponde a «proceso y personas usuarias»."},{"label":"Tiempo y coste actual","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Datos de entrada","prompt":"Anota el dato o la decisión que corresponde a «datos de entrada»."},{"label":"Tareas automatizables","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Supervisión humana","prompt":"Anota el dato o la decisión que corresponde a «supervisión humana»."},{"label":"Ahorro, calidad y riesgos","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"33_canvas_de_caso_de_uso_de_ia","n":33,"name":"Canvas de caso de uso de IA","ph":2,"para":"Definir un caso de uso concreto antes de empezar a experimentar con modelos.","blocks":["Problema real","Usuarios y tareas","Datos necesarios","Modelo o proveedor","Criterios de éxito","Privacidad y límites","Piloto y responsable"],"cuando":"Al explorar IA para producto, gestión o atención.","guion":["Canvas de caso de uso de IA. Definir un caso de uso concreto antes de empezar a experimentar con modelos.","Empieza definiendo problema real y usuarios y tareas. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: datos necesarios, modelo o proveedor, criterios de éxito, privacidad y límites, piloto y responsable. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: ayudar a redactar respuestas internas con documentos aprobados y revisión humana antes del envío.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Al explorar IA para producto, gestión o atención. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: ayudar a redactar respuestas internas con documentos aprobados y revisión humana antes del envío.","worksheets":[{"label":"Problema real","prompt":"Anota el dato o la decisión que corresponde a «problema real»."},{"label":"Usuarios y tareas","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Datos necesarios","prompt":"Anota el dato o la decisión que corresponde a «datos necesarios»."},{"label":"Modelo o proveedor","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Criterios de éxito","prompt":"Anota el dato o la decisión que corresponde a «criterios de éxito»."},{"label":"Privacidad y límites","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Piloto y responsable","prompt":"Anota el dato o la decisión que corresponde a «piloto y responsable»."}]},{"slug":"34_diseno_de_prompts_reutilizables","n":34,"name":"Diseño de prompts reutilizables","ph":3,"para":"Crear instrucciones claras, ejemplos y controles para obtener respuestas consistentes.","blocks":["Objetivo y rol","Contexto autorizado","Datos y restricciones","Formato de salida","Ejemplo de buena respuesta","Criterios para revisar"],"cuando":"Cuando una tarea con IA se repite entre personas o equipos.","guion":["Diseño de prompts reutilizables. Crear instrucciones claras, ejemplos y controles para obtener respuestas consistentes.","Empieza definiendo objetivo y rol y contexto autorizado. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: datos y restricciones, formato de salida, ejemplo de buena respuesta, criterios para revisar. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: pedir un resumen de entrevista con citas verificables, acuerdos, dudas y prohibición de inventar datos.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Cuando una tarea con IA se repite entre personas o equipos. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: pedir un resumen de entrevista con citas verificables, acuerdos, dudas y prohibición de inventar datos.","worksheets":[{"label":"Objetivo y rol","prompt":"Anota el dato o la decisión que corresponde a «objetivo y rol»."},{"label":"Contexto autorizado","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Datos y restricciones","prompt":"Anota el dato o la decisión que corresponde a «datos y restricciones»."},{"label":"Formato de salida","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Ejemplo de buena respuesta","prompt":"Anota el dato o la decisión que corresponde a «ejemplo de buena respuesta»."},{"label":"Criterios para revisar","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"35_evaluacion_de_asistentes_y_agentes_ia","n":35,"name":"Evaluación de asistentes y agentes IA","ph":4,"para":"Comparar calidad, coste, latencia y seguridad de un prototipo de IA.","blocks":["Conjunto de pruebas","Exactitud y utilidad","Errores y alucinaciones","Coste por tarea","Tiempo de respuesta","Revisión humana y decisión"],"cuando":"Antes de poner un asistente o agente frente a usuarios reales.","guion":["Evaluación de asistentes y agentes IA. Comparar calidad, coste, latencia y seguridad de un prototipo de IA.","Empieza definiendo conjunto de pruebas y exactitud y utilidad. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: errores y alucinaciones, coste por tarea, tiempo de respuesta, revisión humana y decisión. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: evaluar 50 consultas reales anonimizadas y anotar errores críticos antes de desplegar.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de poner un asistente o agente frente a usuarios reales. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: evaluar 50 consultas reales anonimizadas y anotar errores críticos antes de desplegar.","worksheets":[{"label":"Conjunto de pruebas","prompt":"Anota el dato o la decisión que corresponde a «conjunto de pruebas»."},{"label":"Exactitud y utilidad","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Errores y alucinaciones","prompt":"Anota el dato o la decisión que corresponde a «errores y alucinaciones»."},{"label":"Coste por tarea","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Tiempo de respuesta","prompt":"Anota el dato o la decisión que corresponde a «tiempo de respuesta»."},{"label":"Revisión humana y decisión","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"36_datos_privacidad_y_riesgos_de_ia","n":36,"name":"Datos, privacidad y riesgos de IA","ph":4,"para":"Revisar qué información se trata, qué riesgos existen y cómo mitigarlos.","blocks":["Datos personales o sensibles","Base de uso y permisos","Proveedor y conservación","Sesgos y errores","Supervisión y trazabilidad","Medidas y responsable"],"cuando":"Antes de usar datos reales en cualquier sistema de IA.","guion":["Datos, privacidad y riesgos de IA. Revisar qué información se trata, qué riesgos existen y cómo mitigarlos.","Empieza definiendo datos personales o sensibles y base de uso y permisos. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: proveedor y conservación, sesgos y errores, supervisión y trazabilidad, medidas y responsable. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: retirar identificadores de un conjunto de entrevistas y comprobar acuerdos con proveedores antes de cargarlo.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de usar datos reales en cualquier sistema de IA. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: retirar identificadores de un conjunto de entrevistas y comprobar acuerdos con proveedores antes de cargarlo.","worksheets":[{"label":"Datos personales o sensibles","prompt":"Anota el dato o la decisión que corresponde a «datos personales o sensibles»."},{"label":"Base de uso y permisos","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Proveedor y conservación","prompt":"Anota el dato o la decisión que corresponde a «proveedor y conservación»."},{"label":"Sesgos y errores","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Supervisión y trazabilidad","prompt":"Anota el dato o la decisión que corresponde a «supervisión y trazabilidad»."},{"label":"Medidas y responsable","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"37_roi_de_un_proyecto_de_ia","n":37,"name":"ROI de un proyecto de IA","ph":4,"para":"Estimar beneficios netos de automatizar tareas con escenarios prudentes.","blocks":["Horas actuales y frecuencia","Coste por hora","Costes de licencias e integración","Tiempo de revisión","Ahorro neto anual","Riesgos y sensibilidad"],"cuando":"Antes de aprobar presupuesto o escalar el piloto.","guion":["ROI de un proyecto de IA. Estimar beneficios netos de automatizar tareas con escenarios prudentes.","Empieza definiendo horas actuales y frecuencia y coste por hora. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: costes de licencias e integración, tiempo de revisión, ahorro neto anual, riesgos y sensibilidad. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: 10 horas al mes ahorradas a 25 €/h son 3.000 €/año brutos; restar licencia, mantenimiento y supervisión.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de aprobar presupuesto o escalar el piloto. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: 10 horas al mes ahorradas a 25 €/h son 3.000 €/año brutos; restar licencia, mantenimiento y supervisión.","worksheets":[{"label":"Horas actuales y frecuencia","prompt":"Anota el dato o la decisión que corresponde a «horas actuales y frecuencia»."},{"label":"Coste por hora","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Costes de licencias e integración","prompt":"Anota el dato o la decisión que corresponde a «costes de licencias e integración»."},{"label":"Tiempo de revisión","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Ahorro neto anual","prompt":"Anota el dato o la decisión que corresponde a «ahorro neto anual»."},{"label":"Riesgos y sensibilidad","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"38_plan_de_adopcion_de_ia_en_el_equipo","n":38,"name":"Plan de adopción de IA en el equipo","ph":4,"para":"Introducir IA con capacitación, límites claros y responsables de la calidad.","blocks":["Roles y tareas prioritarias","Formación necesaria","Herramientas autorizadas","Política de datos","Pilotos y responsables","Métricas y revisión"],"cuando":"Al extender el uso de IA más allá de pruebas individuales.","guion":["Plan de adopción de IA en el equipo. Introducir IA con capacitación, límites claros y responsables de la calidad.","Empieza definiendo roles y tareas prioritarias y formación necesaria. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: herramientas autorizadas, política de datos, pilotos y responsables, métricas y revisión. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: empezar con dos procesos internos, formación de 90 minutos y revisión quincenal de incidencias.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Al extender el uso de IA más allá de pruebas individuales. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: empezar con dos procesos internos, formación de 90 minutos y revisión quincenal de incidencias.","worksheets":[{"label":"Roles y tareas prioritarias","prompt":"Anota el dato o la decisión que corresponde a «roles y tareas prioritarias»."},{"label":"Formación necesaria","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Herramientas autorizadas","prompt":"Anota el dato o la decisión que corresponde a «herramientas autorizadas»."},{"label":"Política de datos","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Pilotos y responsables","prompt":"Anota el dato o la decisión que corresponde a «pilotos y responsables»."},{"label":"Métricas y revisión","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"39_experimentos_y_validacion_de_mvp","n":39,"name":"Experimentos y validación de MVP","ph":3,"para":"Diseñar pruebas baratas para aprender antes de invertir en desarrollar de más.","blocks":["Hipótesis falsable","Segmento y reclutamiento","Prueba mínima","Indicador y umbral","Duración y coste","Resultado y decisión"],"cuando":"Antes de construir una solución completa.","guion":["Experimentos y validación de MVP. Diseñar pruebas baratas para aprender antes de invertir en desarrollar de más.","Empieza definiendo hipótesis falsable y segmento y reclutamiento. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: prueba mínima, indicador y umbral, duración y coste, resultado y decisión. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: entrevistar a 15 potenciales clientes y probar una landing con registro; fijar umbral antes de ver los datos.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de construir una solución completa. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: entrevistar a 15 potenciales clientes y probar una landing con registro; fijar umbral antes de ver los datos.","worksheets":[{"label":"Hipótesis falsable","prompt":"Anota el dato o la decisión que corresponde a «hipótesis falsable»."},{"label":"Segmento y reclutamiento","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Prueba mínima","prompt":"Anota el dato o la decisión que corresponde a «prueba mínima»."},{"label":"Indicador y umbral","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Duración y coste","prompt":"Anota el dato o la decisión que corresponde a «duración y coste»."},{"label":"Resultado y decisión","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"40_estrategia_de_precios","n":40,"name":"Estrategia de precios","ph":3,"para":"Contrastar precios con valor percibido, costes y disposición a pagar.","blocks":["Segmentos","Alternativas y referencias","Coste de servir","Precio de prueba","Reacción del cliente","Margen y decisión"],"cuando":"Tras validar la propuesta y antes de escalar ventas.","guion":["Estrategia de precios. Contrastar precios con valor percibido, costes y disposición a pagar.","Empieza definiendo segmentos y alternativas y referencias. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: coste de servir, precio de prueba, reacción del cliente, margen y decisión. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: ensayar dos propuestas de precio con el mismo segmento y medir contratación efectiva, no solo intención declarada.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Tras validar la propuesta y antes de escalar ventas. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: ensayar dos propuestas de precio con el mismo segmento y medir contratación efectiva, no solo intención declarada.","worksheets":[{"label":"Segmentos","prompt":"Anota el dato o la decisión que corresponde a «segmentos»."},{"label":"Alternativas y referencias","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Coste de servir","prompt":"Anota el dato o la decisión que corresponde a «coste de servir»."},{"label":"Precio de prueba","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Reacción del cliente","prompt":"Anota el dato o la decisión que corresponde a «reacción del cliente»."},{"label":"Margen y decisión","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"41_plan_comercial_y_embudo_de_ventas","n":41,"name":"Plan comercial y embudo de ventas","ph":4,"para":"Ordenar prospección, conversión y seguimiento comercial con objetivos medibles.","blocks":["Cliente objetivo","Canales de captación","Etapas del embudo","Conversión por etapa","Tiempo de cierre","Acciones y responsables"],"cuando":"Desde las primeras ventas y en la revisión mensual.","guion":["Plan comercial y embudo de ventas. Ordenar prospección, conversión y seguimiento comercial con objetivos medibles.","Empieza definiendo cliente objetivo y canales de captación. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: etapas del embudo, conversión por etapa, tiempo de cierre, acciones y responsables. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: 100 leads → 20 reuniones → 5 propuestas → 2 ventas; calcular en qué etapa mejorar.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Desde las primeras ventas y en la revisión mensual. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: 100 leads → 20 reuniones → 5 propuestas → 2 ventas; calcular en qué etapa mejorar.","worksheets":[{"label":"Cliente objetivo","prompt":"Anota el dato o la decisión que corresponde a «cliente objetivo»."},{"label":"Canales de captación","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Etapas del embudo","prompt":"Anota el dato o la decisión que corresponde a «etapas del embudo»."},{"label":"Conversión por etapa","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Tiempo de cierre","prompt":"Anota el dato o la decisión que corresponde a «tiempo de cierre»."},{"label":"Acciones y responsables","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"42_mapa_de_alianzas_y_gobernanza","n":42,"name":"Mapa de alianzas y gobernanza","ph":3,"para":"Definir socios, compromisos y reglas de colaboración especialmente en proyectos colectivos.","blocks":["Actor y motivación","Valor que aporta","Valor que recibe","Poder e influencia","Acuerdo y responsabilidades","Riesgos de dependencia"],"cuando":"Antes de formalizar alianzas o crear consorcios.","guion":["Mapa de alianzas y gobernanza. Definir socios, compromisos y reglas de colaboración especialmente en proyectos colectivos.","Empieza definiendo actor y motivación y valor que aporta. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: valor que recibe, poder e influencia, acuerdo y responsabilidades, riesgos de dependencia. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: administración, entidad social y startup acuerdan funciones, propiedad de datos y mecanismos de decisión.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de formalizar alianzas o crear consorcios. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: administración, entidad social y startup acuerdan funciones, propiedad de datos y mecanismos de decisión.","worksheets":[{"label":"Actor y motivación","prompt":"Anota el dato o la decisión que corresponde a «actor y motivación»."},{"label":"Valor que aporta","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Valor que recibe","prompt":"Anota el dato o la decisión que corresponde a «valor que recibe»."},{"label":"Poder e influencia","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Acuerdo y responsabilidades","prompt":"Anota el dato o la decisión que corresponde a «acuerdo y responsabilidades»."},{"label":"Riesgos de dependencia","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"43_plan_de_escalabilidad_de_impacto","n":43,"name":"Plan de escalabilidad de impacto","ph":4,"para":"Escalar el alcance social sin perder calidad, sostenibilidad ni arraigo territorial.","blocks":["Impacto que se quiere replicar","Condiciones locales","Modelo de expansión","Coste por beneficiario","Calidad y salvaguardas","Hitos de escala"],"cuando":"Cuando un piloto ya muestra resultados suficientes.","guion":["Plan de escalabilidad de impacto. Escalar el alcance social sin perder calidad, sostenibilidad ni arraigo territorial.","Empieza definiendo impacto que se quiere replicar y condiciones locales. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: modelo de expansión, coste por beneficiario, calidad y salvaguardas, hitos de escala. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: replicar un servicio en tres municipios con estándares comunes y adaptación local documentada.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Cuando un piloto ya muestra resultados suficientes. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: replicar un servicio en tres municipios con estándares comunes y adaptación local documentada.","worksheets":[{"label":"Impacto que se quiere replicar","prompt":"Anota el dato o la decisión que corresponde a «impacto que se quiere replicar»."},{"label":"Condiciones locales","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Modelo de expansión","prompt":"Anota el dato o la decisión que corresponde a «modelo de expansión»."},{"label":"Coste por beneficiario","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Calidad y salvaguardas","prompt":"Anota el dato o la decisión que corresponde a «calidad y salvaguardas»."},{"label":"Hitos de escala","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]},{"slug":"44_matriz_de_riesgos_financieros","n":44,"name":"Matriz de riesgos financieros","ph":4,"para":"Evaluar liquidez, concentración de ingresos, deuda y exposición a shocks.","blocks":["Riesgo financiero","Probabilidad","Impacto sobre caja","Señal temprana","Medida de mitigación","Responsable y revisión"],"cuando":"Antes de contraer deuda y al cerrar cada trimestre.","guion":["Matriz de riesgos financieros. Evaluar liquidez, concentración de ingresos, deuda y exposición a shocks.","Empieza definiendo riesgo financiero y probabilidad. Escribe datos y supuestos concretos; cuando no haya evidencia, marca la hipótesis como pendiente.","Completa el resto de la ficha: impacto sobre caja, señal temprana, medida de mitigación, responsable y revisión. Prioriza decisiones, cifras y responsables en lugar de texto genérico.","Ejemplo orientativo: Ejemplo: si un cliente supone el 55 % de ingresos, fijar un plan de diversificación y colchón de caja.","Cierra la herramienta con una decisión, un responsable y una fecha de revisión. Antes de contraer deuda y al cerrar cada trimestre. Esta ficha es un apoyo de planificación; las decisiones legales, fiscales o financieras requieren contraste profesional."],"example":"Ejemplo: si un cliente supone el 55 % de ingresos, fijar un plan de diversificación y colchón de caja.","worksheets":[{"label":"Riesgo financiero","prompt":"Anota el dato o la decisión que corresponde a «riesgo financiero»."},{"label":"Probabilidad","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Impacto sobre caja","prompt":"Anota el dato o la decisión que corresponde a «impacto sobre caja»."},{"label":"Señal temprana","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."},{"label":"Medida de mitigación","prompt":"Anota el dato o la decisión que corresponde a «medida de mitigación»."},{"label":"Responsable y revisión","prompt":"Indica qué información verificable respalda este apartado y qué falta por confirmar."}]}],"phases":["Explorar","Entender al cliente","Definir la propuesta","Diseñar el modelo","Planificar y crecer"]}</script>
@@ -894,21 +979,30 @@ function renderHome() {
   setNav(location.hash === "#servicios" ? "servicios" : "inicio");
   app.innerHTML = `
   <section class="hero home"><div class="hero-in">
-    <span class="eyebrow">De emprendedores a emprendedores · 90 € al mes</span>
     <h1>Emprende con alguien que ya ha pasado por ahí</h1>
     <p>Emprender no significa decidir solo. Cuenta con un consejero personal que conoce tu negocio, contrasta tus decisiones y te acompaña reunión a reunión. Desde 90 € al mes.</p>
-    <p>Con experiencia en sector público y contratación pública, educación y movilidad sostenible.</p>
-    <div class="btns"><a class="btn white" href="#servicios">Ver servicios y precios</a><a class="btn ghost" href="#como">Cómo funciona</a></div>
-  </div></section>
+    <div class="btns"><a class="btn primary" href="#servicios">Ver servicios y precios</a><a class="btn ghost" href="#como">Cómo funciona</a></div>
+  </div>
+    <svg class="sea" viewBox="0 0 1440 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <circle cx="905" cy="212" r="118" fill="#ec8f35"/>
+      <path d="M0 214H1440V400H0Z" fill="#a52b17"/>
+      <path d="M0 268C240 250 420 292 700 274S1180 254 1440 276V400H0Z" fill="#8f2311"/>
+      <path d="M0 330C280 310 520 352 800 332S1240 318 1440 336V400H0Z" fill="#7a1c0d"/>
+      <g fill="none" stroke="#f8c79d" stroke-width="3" stroke-linecap="round"><path d="M800 232h210M826 246h150M858 260h84" stroke="#ec8f35"/><path d="M566 318C640 300 720 284 806 274M590 332C680 318 760 300 832 282" opacity=".7"/></g>
+      <g class="boat b"><path d="M868 92 868 244 962 244C950 186 916 130 868 92Z" fill="#fff"/><path d="M856 122 856 244 794 244C802 198 822 154 856 122Z" fill="#fdeadb"/><path d="M770 254H990C976 284 950 296 918 296H830C802 296 782 280 770 254Z" fill="#1f100c"/></g>
+      <g class="boat"><path d="M498 172 498 304 580 304C570 254 540 206 498 172Z" fill="#fdeadb"/><path d="M416 314H600C588 340 566 350 540 350H468C444 350 426 338 416 314Z" fill="#1f100c"/></g>
+    </svg></section>
 
-  <h2 class="sec-h">Por qué emprender con acompañamiento</h2>
-  <div class="incl why">${WHY.map((x, i) => `<div class="inc"><span class="n">${pad(i + 1)}</span><div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div></div>`).join("")}</div>
+  <section class="split">
+    <div><h2 class="sec-h">Por qué emprender con acompañamiento</h2><p>Con experiencia en sector público y contratación pública, educación y movilidad sostenible.</p></div>
+    <div class="ruled">${WHY.map(x => `<div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div>`).join("")}</div>
+  </section>
 
   <h2 class="sec-h">Te acompañamos en cada etapa</h2>
   <div class="stages">${STAGES.map((s, i) => `
     <article class="stage">
       <span class="srange">${esc(s.r)}</span>
-      <h3>${i + 1}. ${esc(s.n)}</h3>
+      <h3>${esc(s.n)}</h3>
       <p>${esc(s.d)}</p>
     </article>`).join("")}</div>
 
@@ -916,15 +1010,15 @@ function renderHome() {
   <ol class="steps">${HOW.map(x => `<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`).join("")}</ol>
 
   <section class="bk-services" id="servicios" aria-labelledby="bk-services-title">
-<span class="eyebrow">Servicios y precios</span><h2 id="bk-services-title">Un compañero de viaje para tu negocio</h2><p>Elige cómo quieres acompañarte. Una primera conversación gratuita nos permitirá valorar si Branka encaja con tu proyecto.</p>
+<h2 id="bk-services-title">Un compañero de viaje para tu negocio</h2><p>Elige cómo quieres acompañarte. Una primera conversación gratuita nos permitirá valorar si Branka encaja con tu proyecto.</p>
 <div class="bk-prices"><article class="bk-price "><span class="bk-kicker">Para un reto concreto</span><h3>Sesión estratégica</h3><p class="bk-amount">90 € <small>/ sesión</small></p><p>Una mirada externa para desbloquear una decisión.</p><ul><li>Reunión individual de 90 minutos</li><li>Análisis del reto y alternativas</li><li>Recomendaciones y próximos pasos</li></ul><a class="btn " href="#solicitar?plan=sesion">Solicitar sesión</a></article><article class="bk-price bk-featured"><span class="bk-kicker">Nuestro servicio principal</span><h3>Tu consejero personal</h3><p class="bk-amount">90 € <small>/ mes</small></p><p>Una persona de confianza que conoce tu negocio y te ayuda a avanzar.</p><ul><li>Una reunión mensual de 60 minutos</li><li>Consejero de referencia</li><li>Contraste de decisiones estratégicas</li><li>Seguimiento y prioridades mensuales</li></ul><a class="btn primary" href="#solicitar?plan=personal">Quiero mi consejero</a></article><article class="bk-price "><span class="bk-kicker">Para avanzar con más intensidad</span><h3>Acompañamiento estratégico</h3><p class="bk-amount">120 € <small>/ mes</small></p><p>Más frecuencia para afrontar etapas de crecimiento o cambio.</p><ul><li>Dos reuniones mensuales de 60 minutos</li><li>Todo lo incluido en consejero personal</li><li>Seguimiento de indicadores</li><li>Consultas puntuales entre reuniones</li></ul><a class="btn " href="#solicitar?plan=intensivo">Solicitar acompañamiento</a></article></div><p class="bk-note">Precios sin IVA. Los servicios mensuales se abonan por adelantado y no tienen permanencia. Los trabajos especializados se presupuestan aparte.</p>
 <div class="bk-launch"><div><span class="eyebrow">Programa fundadores</span><h3>Buscamos a nuestros primeros 10 emprendedores</h3><p>Tu consejero personal por <strong>90 €/mes</strong>. Incluye diagnóstico inicial y seguimiento mensual. Sin permanencia.</p></div><a class="btn primary" href="#solicitar?plan=fundadores">Quiero formar parte</a></div>
 <h2 class="sec-h">¿En qué podemos ayudarte?</h2><div class="bk-topics"><article><h3>Estrategia empresarial</h3><p>Modelo de negocio, posicionamiento y prioridades.</p></article><article><h3>Crecimiento y ventas</h3><p>Captación, estrategia comercial y oportunidades.</p></article><article><h3>Viabilidad económica</h3><p>Precios, costes y rentabilidad.</p></article><article><h3>Equipos y liderazgo</h3><p>Organización y decisiones sobre personas.</p></article><article><h3>Nuevos proyectos</h3><p>Validación de ideas y lanzamiento de productos.</p></article><article><h3>Alianzas estratégicas</h3><p>Colaboraciones, socios y nuevas oportunidades.</p></article></div>
-<div class="bk-launch"><div><h3>¿Necesitas algo diferente?</h3><p>Proyectos de consultoría personalizados, con presupuesto a medida.</p></div><a class="btn" href="#solicitar?plan=consultoria">Hablemos de tu reto</a></div>
-<h2 class="sec-h">Preguntas frecuentes</h2><div class="bk-faq"><details><summary>¿Tengo que tener una empresa constituida?</summary><p>No. Podemos acompañarte desde la fase de idea hasta la consolidación de tu negocio.</p></details><details><summary>¿Qué hace mi consejero?</summary><p>Te ayuda a contrastar decisiones, detectar riesgos y definir prioridades. Tú mantienes el control y ejecutas las acciones.</p></details><details><summary>¿Puedo cancelar?</summary><p>Sí. Puedes solicitar la baja antes de la siguiente renovación, sin permanencia.</p></details><details><summary>¿Cómo empezamos?</summary><p>Envíanos tu solicitud. Tendremos una primera conversación gratuita para conocer tu proyecto.</p></details></div></section>
+<div class="bk-launch plain"><div><h3>¿Necesitas algo diferente?</h3><p>Proyectos de consultoría personalizados, con presupuesto a medida.</p></div><a class="btn" href="#solicitar?plan=consultoria">Hablemos de tu reto</a></div>
+<div class="split"><div><h2 class="sec-h">Preguntas frecuentes</h2></div><div class="bk-faq"><details><summary>¿Tengo que tener una empresa constituida?</summary><p>No. Podemos acompañarte desde la fase de idea hasta la consolidación de tu negocio.</p></details><details><summary>¿Qué hace mi consejero?</summary><p>Te ayuda a contrastar decisiones, detectar riesgos y definir prioridades. Tú mantienes el control y ejecutas las acciones.</p></details><details><summary>¿Puedo cancelar?</summary><p>Sí. Puedes solicitar la baja antes de la siguiente renovación, sin permanencia.</p></details><details><summary>¿Cómo empezamos?</summary><p>Envíanos tu solicitud. Tendremos una primera conversación gratuita para conocer tu proyecto.</p></details></div></div></section>
   <div class="bk-launch"><div><span class="eyebrow">Branka Abierta · Gratis</span><h3>Contrasta tu negocio con otros emprendedores</h3><p>Encuentros online en grupos pequeños para compartir retos y tomar mejores decisiones.</p></div><a class="btn primary" href="#encuentros">Ver encuentros gratuitos</a></div>
   <section class="res">
-    <div><span class="eyebrow">Recursos gratuitos</span><h2>Herramientas para avanzar con más claridad</h2></div>
+    <div><h2>Herramientas gratuitas para avanzar con más claridad</h2></div>
     <div class="res-grid">
       <a class="res-card" href="#herramientas"><b>Herramientas</b><span>Plantillas descargables para validar, diseñar y planificar tu proyecto.</span></a>
       <a class="res-card" href="#aprende"><b>Aprende</b><span>Los mejores podcasts para emprendedores y los episodios que más nos han enseñado.</span></a>
@@ -937,7 +1031,6 @@ function renderHome() {
 
   <section class="apply" id="solicitar">
     <div>
-      <span class="eyebrow">Solicitud</span>
       <h2>Cuéntanos tu proyecto</h2>
       <p>Cuéntanos qué estás construyendo y qué decisiones te preocupan. Hablamos en una primera conversación gratuita para valorar qué modalidad encaja contigo.</p>
       <p class="for">Acompañamiento para quienes están poniendo en marcha o haciendo crecer su negocio. Sin grandes estructuras ni necesidad de ceder participaciones: experiencia emprendedora a tu lado.</p>
@@ -1286,7 +1379,7 @@ function renderFree() {
 /* ---------- Newsletter ---------- */
 function newsletterBox() {
   return `<section class="nl" id="newsletter">
-    <div><span class="eyebrow">Newsletter</span><h2>Lo mejor de la semana para emprender, en tu correo</h2>
+    <div><h2>Lo mejor de la semana para emprender, en tu correo</h2>
     <p>Cada semana: las noticias que importan, un episodio para aprender y una herramienta práctica. Gratis y sin spam.</p></div>
     <form class="nl-form"><input type="email" name="email" placeholder="tu@email.com" required autocomplete="email" aria-label="Tu email">
     <input type="text" name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
@@ -1623,78 +1716,13 @@ function wireAdmin() {
 })();
 </script>
 <script>
+/* Filete bajo la cabecera al bajar por la página. */
 (() => {
-  const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const app = document.getElementById("app");
   const header = document.querySelector("header.top");
-
-  // Cabecera que se compacta y barra de progreso de lectura
-  const bar = document.createElement("div");
-  bar.className = "progress";
-  document.body.appendChild(bar);
-  const onScroll = () => {
-    header.classList.toggle("scrolled", window.scrollY > 12);
-    const h = document.documentElement;
-    const max = h.scrollHeight - h.clientHeight;
-    bar.style.transform = `scaleX(${max > 0 ? h.scrollTop / max : 0})`;
-  };
+  const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 12);
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
-
-  const WORDS = ["pasado por ahí", "fundado su empresa", "conseguido sus primeros clientes", "levantado una ronda", "fracasado y vuelto a empezar"];
-  const TOPICS = ["Validar la idea", "Primeros clientes", "Precio", "Ventas", "Producto", "Equipo", "Socios", "Financiación", "Marketing", "Operaciones", "Estrategia", "Crecimiento"];
-  let timer = null, wi = 0;
-
-  function decorate() {
-    observer.disconnect();
-    app.classList.remove("enter");
-    void app.offsetWidth;
-    app.classList.add("enter");
-
-    document.querySelectorAll(".hero, .news-head").forEach(h => {
-      if (!h.querySelector(".blobs")) h.insertAdjacentHTML("afterbegin", '<div class="blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>');
-    });
-
-    clearInterval(timer);
-    const h1 = document.querySelector(".hero.home h1");
-    if (h1 && !h1.querySelector(".rot")) {
-      wi = 0;
-      h1.innerHTML = 'Emprende con alguien que ya ha <span class="rot"><span>pasado por ahí</span></span>';
-      if (!reduce) {
-        timer = setInterval(() => {
-          const r = h1.querySelector(".rot");
-          if (!r || !document.body.contains(r)) return clearInterval(timer);
-          wi = (wi + 1) % WORDS.length;
-          const cur = r.querySelector("span:not(.out)");
-          if (cur) { cur.classList.add("out"); setTimeout(() => cur.remove(), 520); }
-          const s = document.createElement("span");
-          s.textContent = WORDS[wi];
-          r.appendChild(s);
-        }, 2600);
-      }
-    }
-
-    const hero = document.querySelector(".hero.home");
-    if (hero && !app.querySelector(".marquee")) {
-      const items = TOPICS.concat(TOPICS).map(t => `<span>${t}</span>`).join("");
-      hero.insertAdjacentHTML("afterend", `<div class="marquee" aria-hidden="true"><div class="mq-track">${items}</div></div>`);
-    }
-    observer.observe(app, { childList: true });
-  }
-
-  const observer = new MutationObserver(decorate);
-  decorate();
-
-  // Luz que sigue al cursor en las tarjetas
-  document.addEventListener("pointermove", e => {
-    const c = e.target.closest && e.target.closest(".card, .res-card, .stage, .inc, .story, .ep");
-    if (!c) return;
-    const r = c.getBoundingClientRect();
-    c.style.setProperty("--mx", `${e.clientX - r.left}px`);
-    c.style.setProperty("--my", `${e.clientY - r.top}px`);
-  }, { passive: true });
 })();
-
 </script>
 </body>
 </html>
