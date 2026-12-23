@@ -3,8 +3,21 @@
 //   GMAIL_USER          cuenta de Gmail que envía las solicitudes
 //   GMAIL_APP_PASSWORD  contraseña de aplicación de esa cuenta (myaccount.google.com/apppasswords)
 //   CONTACT_EMAIL       opcional; correo que recibe las solicitudes (por defecto, GMAIL_USER)
+// Las confirmaciones a quien se inscribe en un encuentro salen de branka@branka.es, nunca de Gmail:
+//   BRANKA_SMTP_HOST    servidor de envío autorizado para branka.es (puerto 465)
+//   BRANKA_SMTP_USER    usuario de ese servidor
+//   BRANKA_SMTP_PASS    contraseña o clave de ese servidor
+// Si faltan, la inscripción se registra igual, pero no se envía la confirmación.
 
 const nodemailer = require("nodemailer");
+
+const BRANKA_EMAIL = "branka@branka.es";
+
+const brankaTransport = () => {
+  const { BRANKA_SMTP_HOST: host, BRANKA_SMTP_USER: user, BRANKA_SMTP_PASS: pass } = process.env;
+  if (!host || !user || !pass) throw new Error("branka_smtp_not_configured");
+  return nodemailer.createTransport({ host: host.trim(), port: 465, secure: true, auth: { user: user.trim(), pass: pass.trim() }, connectionTimeout: 6000, greetingTimeout: 6000, socketTimeout: 8000 });
+};
 
 const clean = (v, max) => String(v || "").replace(/[\r\n]+/g, " ").trim().slice(0, max);
 
@@ -45,7 +58,7 @@ module.exports = async function handler(req, res) {
       await transporter.sendMail({from:`"Branka" <${GMAIL_USER}>`,to:CONTACT_EMAIL,replyTo:email,subject:"Branka Abierta · Inscripción · "+date,text:"Encuentro: "+title+"\nFecha: "+date+" a las 17:00 (Madrid)\nEmail: "+email});
       // The organizer receives the registration even if the confirmation email fails.
       let confirmationSent = true;
-      try { await transporter.sendMail({from:`"Branka" <${GMAIL_USER}>`,to:email,subject:"Tu inscripción · "+title,text:"Hemos recibido tu inscripción para el "+date+" de 17:00 a 18:00 (hora peninsular). Acceso: "+event.meet+"\nPuedes guardar el encuentro con el archivo de calendario adjunto. Si hubiera algún cambio, te contactaremos.",attachments:[{filename:"branka-abierta-"+date+".ics",content:ics,contentType:"text/calendar; charset=utf-8"}]}); }
+      try { await brankaTransport().sendMail({from:`"Branka" <${BRANKA_EMAIL}>`,replyTo:BRANKA_EMAIL,to:email,subject:"Tu inscripción · "+title,text:"Hemos recibido tu inscripción para el "+date+" de 17:00 a 18:00 (hora peninsular). Acceso: "+event.meet+"\nPuedes guardar el encuentro con el archivo de calendario adjunto. Si hubiera algún cambio, te contactaremos.",attachments:[{filename:"branka-abierta-"+date+".ics",content:ics,contentType:"text/calendar; charset=utf-8"}]}); }
       catch(err) { confirmationSent = false; console.error("meetup_confirmation_failed",err && err.message); }
       return res.status(200).json({ok:true,confirmationSent});
     } catch(err) { console.error("meetup_registration_failed",err && err.message); return res.status(502).json({ok:false}); }
