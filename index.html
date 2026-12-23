@@ -465,15 +465,16 @@ nav.main a.navcta:hover { background: var(--deep); color: #fff; }
 .voyage { height: 470vh; height: 470svh; margin: 0 calc(50% - 50vw + 16px); }
 .stage-view { position: sticky; top: 76px; height: calc(100vh - 92px); height: calc(100svh - 92px); min-height: 480px; border-radius: 32px; overflow: hidden; background: var(--sky); isolation: isolate; }
 .stage-view canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.leg { position: absolute; left: clamp(24px, 6vw, 96px); top: clamp(28px, 8vh, 84px); max-width: 560px; will-change: transform, opacity; }
-.leg h2 { font-size: clamp(42px, min(7.4vw, 12.4vh), 112px); font-weight: 400; line-height: .95; letter-spacing: -.045em; }
-.leg:nth-of-type(2) h2 { font-size: clamp(36px, min(5vw, 9vh), 76px); }
+.leg { position: absolute; left: clamp(24px, 6vw, 96px); top: clamp(28px, 8vh, 84px); max-width: 620px; will-change: transform, opacity; }
+.leg h2 { font-size: clamp(40px, min(5.8vw, 10vh), 88px); font-weight: 400; line-height: .95; letter-spacing: -.045em; }
+.lema { display: block; font-weight: 600; font-size: 16px; color: var(--deep); }
+.leg .lema + h2 { margin-top: 14px; }
 .leg b { display: block; font-weight: 600; font-size: 18px; margin-top: 18px; }
 .leg p { font-size: clamp(17px, min(1.5vw, 2.5vh), 20px); margin: 10px 0 0; max-width: 40ch; color: #3d1d14; text-wrap: pretty; }
 .leg h2 + p { margin-top: 20px; }
-.leg.first { left: 20px; right: 20px; max-width: none; top: clamp(24px, 6.5vh, 72px); display: grid; justify-items: center; text-align: center; gap: clamp(14px, 2.4vh, 22px); }
+.leg.first { left: 20px; right: 20px; max-width: none; top: clamp(20px, 5vh, 60px); display: grid; justify-items: center; text-align: center; gap: clamp(14px, 2.4vh, 22px); }
 .leg.first h1 { font-size: clamp(42px, min(6.7vw, 11.4vh), 100px); font-weight: 400; line-height: .97; letter-spacing: -.045em; max-width: 24ch; animation: unveil 1s cubic-bezier(.16, .8, .24, 1) both; }
-.leg.first p { max-width: 58ch; margin: 0; }
+.leg.first p { max-width: 58ch; text-wrap: balance; margin: 0; }
 .leg.first .btns { justify-content: center; }
 .leg.first .btn { padding: 14px 25px; font-size: 17px; }
 .hint { position: absolute; left: 0; right: 0; bottom: 18px; text-align: center; color: #fff1e8; font-weight: 500; font-size: 16px; pointer-events: none; }
@@ -489,6 +490,7 @@ nav.main a.navcta:hover { background: var(--deep); color: #fff; }
   .voyage { margin: 0 calc(50% - 50vw + 8px); }
   .stage-view { top: 60px; height: calc(100svh - 68px); border-radius: 24px; }
   .leg { left: 20px; right: 20px; }
+  .lema { font-size: 14px; }
   .leg.first { left: 14px; right: 14px; gap: 14px; }
   .leg.first p { font-size: 16px; }
   .leg.first .btn { padding: 12px 14px; font-size: 15px; }
@@ -621,9 +623,6 @@ footer .wrap { display: block; }
 }
 
 /* ---------- Efectos ---------- */
-.say { font-family: var(--font-display); font-size: clamp(34px, 5.4vw, 70px); line-height: 1.06; letter-spacing: -.035em; max-width: 19ch; margin: clamp(80px, 11vw, 150px) 0 0; text-wrap: balance; }
-.say span { color: #d9cdc8; transition: color .35s; }
-.say span.lit { color: var(--text); }
 @keyframes unveil { from { clip-path: inset(0 0 100% 0); transform: translateY(.22em); } to { clip-path: inset(-10% -5% -20% -5%); } }
 #app .draw { --rule: var(--line); border-top-color: transparent !important; background: linear-gradient(var(--rule), var(--rule)) no-repeat 0 0 / 0 1px border-box; transition: background-size .9s cubic-bezier(.16, .8, .24, 1) calc(var(--i) * 110ms); }
 #app .draw.in { background-size: 100% 1px; }
@@ -1036,21 +1035,22 @@ function renderHome() {
   <section class="voyage" id="travesia"><div class="stage-view">
     <canvas aria-hidden="true"></canvas>
     <div class="leg first">
+      <span class="lema">De emprendedores a emprendedores · 90 € al mes</span>
       <h1>Emprende con alguien que ya ha pasado por ahí</h1>
       <p>Emprender no significa decidir solo. Cuenta con un consejero personal que conoce tu negocio, contrasta tus decisiones y te acompaña reunión a reunión. Desde 90&nbsp;€ al&nbsp;mes.</p>
       <div class="btns"><a class="btn primary" href="#servicios">Ver servicios y precios</a><a class="btn ghost" href="#como">Cómo funciona</a></div>
     </div>
-    <div class="leg"><h2>Trece reman de espaldas. Uno ve lo que viene.</h2><p>En una trainera, quien rema no ve hacia dónde va: el patrón mira por todos. Tú mueves el negocio; tu consejero te avisa de lo que hay delante.</p></div>
-    ${STAGES.map(s => `<div class="leg"><h2>${esc(s.n)}</h2><b>${esc(s.r)}</b><p>${esc(s.d)}</p></div>`).join("")}
-    <span class="hint" aria-hidden="true">Baja para remar</span>
+    ${WHY.map((x, i) => `<div class="leg"><span class="lema">Por qué emprender con acompañamiento</span><h2>${esc(x[0])}</h2><p>${esc(x[1])}</p>${i ? "" : "<p>Con experiencia en sector público y contratación pública, educación y movilidad sostenible.</p>"}</div>`).join("")}
+    <span class="hint" aria-hidden="true">↓</span>
   </div></section>
 
-  <p class="say">Sin grandes estructuras ni necesidad de ceder participaciones: experiencia emprendedora a tu lado.</p>
-
-  <section class="split">
-    <div><h2 class="sec-h">Por qué emprender con acompañamiento</h2><p>Con experiencia en sector público y contratación pública, educación y movilidad sostenible.</p></div>
-    <div class="ruled">${WHY.map(x => `<div><h3>${esc(x[0])}</h3><p>${esc(x[1])}</p></div>`).join("")}</div>
-  </section>
+  <h2 class="sec-h">Te acompañamos en cada etapa</h2>
+  <div class="stages">${STAGES.map(s => `
+    <article class="stage">
+      <span class="srange">${esc(s.r)}</span>
+      <h3>${esc(s.n)}</h3>
+      <p>${esc(s.d)}</p>
+    </article>`).join("")}</div>
 
   <h2 class="sec-h" id="como">Cómo funciona</h2>
   <ol class="steps">${HOW.map(x => `<li><b>${esc(x[0])}</b><span>${esc(x[1])}</span></li>`).join("")}</ol>
@@ -1064,7 +1064,7 @@ function renderHome() {
 <div class="split"><div><h2 class="sec-h">Preguntas frecuentes</h2></div><div class="bk-faq"><details><summary>¿Tengo que tener una empresa constituida?</summary><p>No. Podemos acompañarte desde la fase de idea hasta la consolidación de tu negocio.</p></details><details><summary>¿Qué hace mi consejero?</summary><p>Te ayuda a contrastar decisiones, detectar riesgos y definir prioridades. Tú mantienes el control y ejecutas las acciones.</p></details><details><summary>¿Puedo cancelar?</summary><p>Sí. Puedes solicitar la baja antes de la siguiente renovación, sin permanencia.</p></details><details><summary>¿Cómo empezamos?</summary><p>Envíanos tu solicitud. Tendremos una primera conversación gratuita para conocer tu proyecto.</p></details></div></div></section>
   <div class="bk-launch"><div><span class="eyebrow">Branka Abierta · Gratis</span><h3>Contrasta tu negocio con otros emprendedores</h3><p>Encuentros online en grupos pequeños para compartir retos y tomar mejores decisiones.</p></div><a class="btn primary" href="#encuentros">Ver encuentros gratuitos</a></div>
   <section class="res">
-    <div><h2>Herramientas gratuitas para avanzar con más claridad</h2></div>
+    <div><h2>Herramientas para avanzar con más claridad</h2></div>
     <div class="res-grid">
       <a class="res-card" href="#herramientas"><b>Herramientas</b><span>Plantillas descargables para validar, diseñar y planificar tu proyecto.</span></a>
       <a class="res-card" href="#aprende"><b>Aprende</b><span>Los mejores podcasts para emprendedores y los episodios que más nos han enseñado.</span></a>
@@ -1779,21 +1779,15 @@ function wireAdmin() {
 </script>
 <script src="trainera.js"></script>
 <script>
-/* Efectos: trainera (trainera.js), frase que se entinta y filetes que se trazan. */
+/* Efectos: trainera (trainera.js) y filetes que se trazan. */
 (() => {
   const header = document.querySelector("header.top"), app = document.getElementById("app");
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let words = [], queued = false;
+  let queued = false;
 
   const paint = () => {
     queued = false;
     header.classList.toggle("scrolled", window.scrollY > 12);
-    if (calm) return;
-    if (words.length) {
-      const top = words[0].parentElement.getBoundingClientRect().top, vh = window.innerHeight;
-      const lit = (vh * .88 - top) / (vh * .5) * words.length;
-      words.forEach((w, i) => w.classList.toggle("lit", i < lit));
-    }
   };
   const ask = () => { if (!queued) { queued = true; requestAnimationFrame(paint); } };
 
@@ -1804,13 +1798,7 @@ function wireAdmin() {
   const setup = () => {
     const voyage = app.querySelector(".voyage");
     if (voyage) Trainera(voyage);
-    words = [];
-    const say = app.querySelector(".say");
     if (!calm) {
-      if (say) {
-        say.innerHTML = say.textContent.split(" ").map(w => `<span>${w}</span>`).join(" ");
-        words = [...say.children];
-      }
       app.querySelectorAll(".ruled > div, .stage, .res-card, .bk-topics article, .bk-faq details").forEach(el => {
         el.classList.add("draw");
         el.style.setProperty("--i", [...el.parentElement.children].indexOf(el) % 3);
