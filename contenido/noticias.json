@@ -1,6 +1,63 @@
 {
   "items": [
     {
+      "url": "/noticias/sap-negocia-la-compra-de-pigment-la-startup-parisina-de-planificac-1df06be9.html",
+      "tag": "Mercado",
+      "title": "SAP negocia la compra de Pigment, la startup parisina de planificación con IA, por unos 3.000 millones de dólares",
+      "body": "El gigante alemán del software ha entrado en negociaciones exclusivas para adquirir Pigment, fundada en París en 2019, y convertirla en su plataforma de planificación empresarial de referencia.",
+      "lesson": "Pigment no compitió con SAP de frente: resolvió mejor un problema concreto (la planificación de finanzas, plantilla y ventas) para los equipos que más la sufren. Un nicho bien elegido y bien ejecutado puede acabar siendo la pieza que le falta al líder del mercado.",
+      "action": "Escribe en una frase qué tarea dolorosa resuelves mejor que las grandes plataformas de tu sector y comprueba con tres clientes si la describirían igual.",
+      "tool": "24_valoracion_y_terminos_de_inversion",
+      "sources": [
+        [
+          "CIO",
+          "https://www.cio.com/article/4264679/sap-is-buying-french-ai-firm-pigment-will-make-it-saps-enterprise-planning-platform-of-choice.html"
+        ],
+        [
+          "Trending Topics",
+          "https://www.trendingtopics.eu/sap-pigment-3-billion-dollars/"
+        ]
+      ],
+      "paragraphs": [
+        "SAP anunció el 22 de diciembre que ha iniciado negociaciones exclusivas con los accionistas de Pigment, una startup de París que ofrece una plataforma de planificación empresarial apoyada en inteligencia artificial. Ninguna de las dos compañías ha hecho público el precio, pero la cadena CNBC, citando a una persona conocedora de la operación, lo sitúa en torno a 3.000 millones de dólares.",
+        "Pigment nació en 2019 de la mano de Eléonore Crespo y Romain Niccoli, que la dirigen como consejeros delegados y seguirán al frente. Su producto reúne en un mismo lugar la planificación financiera, la de plantilla, la de ventas y la de cadena de suministro, y su motor de cálculo permite que personas y agentes de IA trabajen a la vez sobre los mismos modelos.",
+        "La startup cerró en octubre una ronda de serie E de 250 millones de dólares, liderada por el Scaleup Europe Fund que gestiona EQT, con la que alcanzó una valoración de 2.300 millones. Entre sus inversores figuran también Greenoaks, ICONIQ, IVP, Meritech y Nvidia. Según Trending Topics, sus ingresos recurrentes superan los 100 millones de dólares y más de la mitad llegan de Norteamérica.",
+        "SAP quiere que Pigment se convierta en su plataforma de planificación preferente y conectarla con sus servicios de datos y su asistente Joule, aunque mantendrá sus productos actuales de planificación. Si se confirma el precio publicado, sería su mayor compra desde la de Qualtrics en 2019.",
+        "La operación todavía no está cerrada: antes hay que consultar al comité de empresa de Pigment en Francia y obtener las autorizaciones de los reguladores. La previsión es completarla en el primer semestre de 2027.",
+        "Para el ecosistema europeo es una señal relevante: una empresa de software nacida en Europa, financiada en buena parte con capital europeo, termina siendo una pieza estratégica para uno de los grandes del sector, con clientes como Unilever, Siemens o ServiceNow."
+      ],
+      "published": "2026-12-23T05:45:05.216672+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/desert-ant-labs-levanta-21-millones-de-euros-para-que-la-ia-funcio-2afa2459.html",
+      "tag": "Inteligencia artificial",
+      "title": "Desert Ant Labs levanta 21 millones de euros para que la IA funcione dentro del móvil y no en la nube",
+      "body": "La startup de Ámsterdam, con apenas tres meses de vida como empresa independiente y todavía sin clientes de pago, ha cerrado una ronda semilla codirigida por los fondos europeos Plural y Relentless.",
+      "lesson": "Cada consulta a un modelo en la nube cuesta dinero y tarda en responder. Si tu producto usa IA, el coste por uso y la velocidad son parte del modelo de negocio, no solo un detalle técnico.",
+      "action": "Calcula cuánto te cuesta la IA por cliente activo al mes y qué pasaría con tu margen si multiplicaras por diez el número de usuarios.",
+      "tool": "37_roi_de_un_proyecto_de_ia",
+      "sources": [
+        [
+          "Fortune (vía Yahoo Finance)",
+          "https://ca.finance.yahoo.com/news/exclusive-desert-ant-labs-startup-080000465.html"
+        ],
+        [
+          "Desert Ant Labs",
+          "https://desertant.com/blog/introducing-desert-ant-labs/"
+        ]
+      ],
+      "paragraphs": [
+        "Desert Ant Labs, una startup con sede en Ámsterdam, ha levantado 21 millones de euros, unos 23 millones de dólares, en una ronda semilla codirigida por las gestoras europeas Plural y Relentless, según adelantó Fortune el 21 de diciembre. La empresa se separó hace algo más de tres meses de Detail, una compañía de edición de vídeo.",
+        "Su apuesta es construir modelos de IA pequeños y especializados que se ejecutan directamente en teléfonos y portátiles, en lugar de depender de centros de datos. Ofrece 18 modelos para audio, texto e imagen, que los desarrolladores integran en sus aplicaciones con un kit de desarrollo para iOS, Android y web.",
+        "Sus fundadores, Paul Veugen, Laurier Rochon y Fredrik Wallin, ya trabajaron juntos en la app de actividad física Human, que compró Mapbox en 2016. Hoy el equipo suma 30 personas.",
+        "La compañía todavía no tiene clientes de pago, aunque sus modelos se descargaron más de 90.000 veces en Hugging Face en noviembre. Su modelo de precios es gratuito hasta 100.000 dispositivos activos al mes y, a partir de ahí, una tarifa fija por dispositivo. Según Fortune, uno de sus modelos sustituyó a un modelo en la nube dentro de la app de Detail y redujo el tiempo de respuesta de unos 50 segundos a unos 5.",
+        "Veugen explicó a Fortune que el interés de las empresas por la IA en el dispositivo nace al principio del ahorro de costes. El dinero de la ronda se destinará sobre todo a contratar investigadores e ingenieros, a capacidad de cálculo y a ventas, y la empresa ya explora usos en cámaras de salas de reuniones y en robótica."
+      ],
+      "published": "2026-12-23T05:45:05.216672+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/y-combinator-elige-a-melso-una-gestoria-con-agentes-de-ia-nacida-e-9d32a6f6.html",
       "tag": "Inteligencia artificial",
       "title": "Y Combinator elige a Melso, una gestoría con agentes de IA nacida en Barcelona, como única startup española de su lote",

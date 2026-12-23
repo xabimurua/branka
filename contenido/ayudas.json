@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -611,7 +611,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-09"
+      "checked": "2026-12-23"
     },
     {
       "name": "EMPRECAN Plus y EMPLEA (ayudas permanentes a empresas de nueva creación)",
@@ -677,7 +677,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-18"
+      "checked": "2026-12-23"
     },
     {
       "name": "Fomento del empleo y autoempleo, convocatoria extraordinaria 2026",
@@ -1025,6 +1025,84 @@
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
       "checked": "2026-12-21"
+    },
+    {
+      "name": "Cheque de Innovación Europa 2026",
+      "org": "ADER · Gobierno de La Rioja",
+      "scope": "La Rioja",
+      "type": "Subvención",
+      "amount": "80 % del gasto (hasta 100 % con plan de acción EEN); hasta 30.000 € para preparar propuestas europeas",
+      "for": "Pymes y grandes empresas de La Rioja que quieran innovar o entrar en proyectos europeos: formación, acuerdos, validaciones técnicas, viajes y preparación de propuestas a programas de la UE. Gasto mínimo de 500 €. Se resuelve por orden de llegada hasta agotar 300.000 €.",
+      "deadline": "2027-02-12",
+      "status": "abierta",
+      "url": "https://www.ader.es/fileadmin/redactor/ayudas/normativa/2026-normativa/CHE_convocatoria_2026.pdf",
+      "sources": [
+        [
+          "ADER, convocatoria 2026",
+          "https://www.ader.es/fileadmin/redactor/ayudas/normativa/2026-normativa/CHE_convocatoria_2026.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "FIE 2026: préstamos bonificados con entidad colaboradora (IBERAVAL)",
+      "org": "ADER · Gobierno de La Rioja",
+      "scope": "La Rioja",
+      "type": "Préstamo",
+      "amount": "Bonificación de intereses y comisiones en préstamos de 6.000 € a 1.000.000 €, con microcréditos de 6.000 a 60.000 € para nuevos emprendedores",
+      "for": "Pymes y autónomos de industria, servicios y comercio de La Rioja con préstamos formalizados en 2026 con aval de SGR. Bonificación total de intereses para autónomos y empresas nuevas iniciadas desde el 13 de diciembre de 2025. Hasta dos solicitudes por empresa.",
+      "deadline": "2027-02-12",
+      "status": "abierta",
+      "url": "https://www.ader.es/ayudas/ayudas-por-areas/financiacion/fie-financia-entidad-colaboradora/",
+      "sources": [
+        [
+          "ADER",
+          "https://www.ader.es/ayudas/ayudas-por-areas/financiacion/fie-financia-entidad-colaboradora/"
+        ]
+      ],
+      "tool": "18_mapa_de_financiacion",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Ayudas a la contratación indefinida FSE+, 7ª convocatoria (2027)",
+      "org": "Ciudad Autónoma de Ceuta · PROCESA",
+      "scope": "Ceuta",
+      "type": "Subvención",
+      "amount": "De 7.350 € a 10.265 € por contrato indefinido según grupo de cotización, más 500 € en algunos casos; 300.000 € en total",
+      "for": "Pymes de Ceuta que contraten de forma indefinida (al menos a media jornada) a personas desempleadas inscritas: paradas de larga duración, mayores de 45, menores de 30, mujeres con hijos pequeños o en riesgo de exclusión, entre otras. El empleo debe mantenerse 3 años y solo cuentan contratos posteriores a la solicitud.",
+      "deadline": "2027-04-30",
+      "opens": "2027-01-04",
+      "status": "proxima",
+      "url": "https://elfarodeceuta.es/wp-content/uploads/2026/12/BOCCE_6678_15-12-2026.pdf",
+      "sources": [
+        [
+          "BOCCE nº 6678 (15-12-2026), BDNS 947121",
+          "https://elfarodeceuta.es/wp-content/uploads/2026/12/BOCCE_6678_15-12-2026.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-23"
+    },
+    {
+      "name": "Ayudas a la innovación de pymes 2025-2027 (plazo 2027)",
+      "org": "Conselleria d'Economia, Hisenda i Innovació · Govern de les Illes Balears",
+      "scope": "Illes Balears",
+      "type": "Subvención",
+      "amount": "Subvenciones cofinanciadas con FEDER para innovación, digitalización, aceleración e innovación abierta; importes según cada línea de la convocatoria",
+      "for": "Pymes y asociaciones empresariales o entidades sin ánimo de lucro que operan en las Illes Balears, con proyectos para mejorar su capacidad de innovación, digitalizarse, acelerarse o colaborar en innovación abierta.",
+      "deadline": "2027-02-15",
+      "opens": "2027-01-22",
+      "status": "proxima",
+      "url": "https://www.caib.es/sites/innovacio/ca/n/subvencions_per_a_la_innovacia/",
+      "sources": [
+        [
+          "Govern de les Illes Balears",
+          "https://www.caib.es/sites/innovacio/ca/n/subvencions_per_a_la_innovacia/"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-23"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T06:03:43.116214+00:00",
+  "updated": "2026-12-23T05:45:05.216672+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "Cómo Cobrar Cuando la IA Trabaja: El Negocio de $335M que Usan Vercel y Supabase | Alvaro Morales, Orb",
+      "show": "Startupeable",
+      "lang": "ES",
+      "why": "Álvaro Morales, cofundador de Orb, explica cómo cobrar por uso cuando tu producto funciona con IA y por qué los créditos prepago dan al cliente control sobre su presupuesto. Muy útil para fijar precios sin perder margen.",
+      "tool": "40_estrategia_de_precios",
+      "url": "https://podcasts.apple.com/us/podcast/c%C3%B3mo-cobrar-cuando-la-ia-trabaja-el-negocio-de/id1547337414?i=1000805244985",
+      "published": "2026-12-02T00:00:00+00:00",
+      "added": "2026-12-23"
+    },
     {
       "title": "Episode 863 | Zero Click Marketing: Building a Brand When Traffic Dries Up (with Rand Fishkin)",
       "show": "Startups For the Rest of Us",
