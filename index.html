@@ -622,6 +622,22 @@ footer .wrap { display: block; }
   .bk-launch, .bk-launch.plain { flex-direction: column; align-items: flex-start; }
 }
 
+/* Guiño a la IA: una caja como la de un chat, pero al otro lado hay una persona */
+.ask { margin-top: clamp(80px, 11vw, 144px); display: grid; justify-items: center; text-align: center; }
+.ask h2 { font-size: clamp(38px, 5.6vw, 72px); line-height: 1; letter-spacing: -.035em; max-width: 17ch; margin: 0; text-wrap: balance; }
+.ask p { color: var(--muted); font-size: 18px; max-width: 52ch; margin: 20px 0 0; text-wrap: balance; }
+.ask-box { width: min(720px, 100%); margin-top: 32px; display: flex; align-items: center; gap: 8px; border: 1px solid #b9aaa4; border-radius: 999px; padding: 9px 9px 9px clamp(18px, 3vw, 30px); background: #fff; box-shadow: 0 14px 44px -18px rgba(122,28,13,.38); transition: border-color .2s, box-shadow .2s; }
+.ask-box:focus-within { border-color: var(--brand); box-shadow: 0 0 0 3px rgba(165,43,23,.16), 0 14px 44px -18px rgba(122,28,13,.38); }
+.ask-box input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; color: var(--text); font: 400 clamp(17px, 2.2vw, 22px)/1.3 var(--font-body); padding: 10px 0; }
+.ask-box input::placeholder { color: #75645d; opacity: 1; }
+.ask-box button { flex: none; width: 50px; height: 50px; border: 0; border-radius: 50%; background: var(--brand); color: #fff; display: grid; place-items: center; cursor: pointer; transition: background-color .2s, transform .15s; }
+.ask-box button:hover { background: var(--deep); }
+.ask-box button:active { transform: scale(.94); }
+.ask-box button:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+.ask-box svg { width: 24px; height: 24px; }
+.ask .ask-note { font-size: 15px; margin-top: 16px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
 /* ---------- Efectos ---------- */
 @keyframes unveil { from { clip-path: inset(0 0 100% 0); transform: translateY(.22em); } to { clip-path: inset(-10% -5% -20% -5%); } }
 #app .draw { --rule: var(--line); border-top-color: transparent !important; background: linear-gradient(var(--rule), var(--rule)) no-repeat 0 0 / 0 1px border-box; transition: background-size .9s cubic-bezier(.16, .8, .24, 1) calc(var(--i) * 110ms); }
@@ -1020,7 +1036,7 @@ const STAGES = [
 const WHY = [
   ["Experiencia real", "Te acompaña un emprendedor que ya ha vivido retos como los tuyos. Aprendes de su experiencia, no solo de la teoría."],
   ["Menos errores, menos riesgos", "Contrasta tus decisiones antes de invertir tiempo y dinero. No tienes por qué aprenderlo todo a base de errores."],
-  ["Alguien a tu lado", "Emprender puede ser solitario. Tienes a una persona con experiencia con quien hablar, cuestionar ideas y decidir los siguientes pasos."],
+  ["Alguien a tu lado", "Emprender puede ser solitario. Tienes a una persona con experiencia con quien hablar, cuestionar ideas y decidir los siguientes pasos.", "Una IA siempre tiene una respuesta. Una persona también sabe cuándo hacerte otra pregunta."],
   ["Más claridad para decidir", "Aterriza tus prioridades, identifica alternativas y avanza con criterio en las decisiones importantes."]
 ];
 const HOW = [
@@ -1040,9 +1056,20 @@ function renderHome() {
       <p>Emprender no significa decidir solo. Cuenta con un consejero personal que conoce tu negocio, contrasta tus decisiones y te acompaña reunión a reunión. Desde 90&nbsp;€ al&nbsp;mes.</p>
       <div class="btns"><a class="btn primary" href="#servicios">Ver servicios y precios</a><a class="btn ghost" href="#como">Cómo funciona</a></div>
     </div>
-    ${WHY.map((x, i) => `<div class="leg"><span class="lema">Por qué emprender con acompañamiento</span><h2>${esc(x[0])}</h2><p>${esc(x[1])}</p>${i ? "" : "<p>Con experiencia en sector público y contratación pública, educación y movilidad sostenible.</p>"}</div>`).join("")}
+    ${WHY.map((x, i) => `<div class="leg"><span class="lema">Por qué emprender con acompañamiento</span><h2>${esc(x[0])}</h2><p>${esc(x[1])}</p>${x[2] ? `<p>${esc(x[2])}</p>` : ""}${i ? "" : "<p>Con experiencia en sector público y contratación pública, educación y movilidad sostenible.</p>"}</div>`).join("")}
     <span class="hint" aria-hidden="true">↓</span>
   </div></section>
+
+  <section class="ask" aria-labelledby="ask-t">
+    <h2 id="ask-t">Hay preguntas que se hablan con una persona</h2>
+    <p>La IA te ayuda a redactar, buscar datos y ordenar ideas. Úsala. Para lo demás, alguien que ya ha pasado por ahí.</p>
+    <form class="ask-box">
+      <label class="sr" for="ask-q">Escribe tu pregunta</label>
+      <input id="ask-q" type="text" maxlength="300" autocomplete="off" placeholder="¿Me fío de este socio?">
+      <button type="submit" aria-label="Llevar mi pregunta a la solicitud"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </form>
+    <p class="ask-note">Aquí no contesta un chatbot. Tu pregunta pasa a la solicitud y la lee una persona.</p>
+  </section>
 
   <h2 class="sec-h">Te acompañamos en cada etapa</h2>
   <div class="stages">${STAGES.map(s => `
@@ -1061,7 +1088,7 @@ function renderHome() {
 <div class="bk-launch"><div><span class="eyebrow">Programa fundadores</span><h3>Buscamos a nuestros primeros 10 emprendedores</h3><p>Tu consejero personal por <strong>90 €/mes</strong>. Incluye diagnóstico inicial y seguimiento mensual. Sin permanencia.</p></div><a class="btn primary" href="#solicitar?plan=fundadores">Quiero formar parte</a></div>
 <h2 class="sec-h">¿En qué podemos ayudarte?</h2><div class="bk-topics"><article><h3>Estrategia empresarial</h3><p>Modelo de negocio, posicionamiento y prioridades.</p></article><article><h3>Crecimiento y ventas</h3><p>Captación, estrategia comercial y oportunidades.</p></article><article><h3>Viabilidad económica</h3><p>Precios, costes y rentabilidad.</p></article><article><h3>Equipos y liderazgo</h3><p>Organización y decisiones sobre personas.</p></article><article><h3>Nuevos proyectos</h3><p>Validación de ideas y lanzamiento de productos.</p></article><article><h3>Alianzas estratégicas</h3><p>Colaboraciones, socios y nuevas oportunidades.</p></article></div>
 <div class="bk-launch plain"><div><h3>¿Necesitas algo diferente?</h3><p>Proyectos de consultoría personalizados, con presupuesto a medida.</p></div><a class="btn" href="#solicitar?plan=consultoria">Hablemos de tu reto</a></div>
-<div class="split"><div><h2 class="sec-h">Preguntas frecuentes</h2></div><div class="bk-faq"><details><summary>¿Tengo que tener una empresa constituida?</summary><p>No. Podemos acompañarte desde la fase de idea hasta la consolidación de tu negocio.</p></details><details><summary>¿Qué hace mi consejero?</summary><p>Te ayuda a contrastar decisiones, detectar riesgos y definir prioridades. Tú mantienes el control y ejecutas las acciones.</p></details><details><summary>¿Puedo cancelar?</summary><p>Sí. Puedes solicitar la baja antes de la siguiente renovación, sin permanencia.</p></details><details><summary>¿Cómo empezamos?</summary><p>Envíanos tu solicitud. Tendremos una primera conversación gratuita para conocer tu proyecto.</p></details></div></div></section>
+<div class="split"><div><h2 class="sec-h">Preguntas frecuentes</h2></div><div class="bk-faq"><details><summary>¿Tengo que tener una empresa constituida?</summary><p>No. Podemos acompañarte desde la fase de idea hasta la consolidación de tu negocio.</p></details><details><summary>¿Qué hace mi consejero?</summary><p>Te ayuda a contrastar decisiones, detectar riesgos y definir prioridades. Tú mantienes el control y ejecutas las acciones.</p></details><details><summary>¿Y no me basta con una IA?</summary><p>Para muchas cosas, sí: redactar, investigar o hacer números. Pero una IA no ha montado una empresa ni ha tenido que convivir con una mala decisión. Tu consejero sí sabe lo que es, y te acompaña reunión a reunión.</p></details><details><summary>¿Puedo cancelar?</summary><p>Sí. Puedes solicitar la baja antes de la siguiente renovación, sin permanencia.</p></details><details><summary>¿Cómo empezamos?</summary><p>Envíanos tu solicitud. Tendremos una primera conversación gratuita para conocer tu proyecto.</p></details></div></div></section>
   <div class="bk-launch"><div><span class="eyebrow">Branka Abierta · Gratis</span><h3>Contrasta tu negocio con otros emprendedores</h3><p>Encuentros online en grupos pequeños para compartir retos y tomar mejores decisiones.</p></div><a class="btn primary" href="#encuentros">Ver encuentros gratuitos</a></div>
   <section class="res">
     <div><h2>Herramientas para avanzar con más claridad</h2></div>
@@ -1798,6 +1825,7 @@ function wireAdmin() {
   const setup = () => {
     const voyage = app.querySelector(".voyage");
     if (voyage) Mar(voyage);
+    askBox();
     if (!calm) {
       app.querySelectorAll(".ruled > div, .stage, .res-card, .bk-topics article, .bk-faq details").forEach(el => {
         el.classList.add("draw");
@@ -1807,6 +1835,35 @@ function wireAdmin() {
     }
     paint();
   };
+  /* Caja de preguntas: el ejemplo se escribe solo y lo que se envía pasa a la solicitud */
+  const ASKS = ["¿Me fío de este socio?", "¿Subo ya los precios?", "¿Contrato ya a alguien?", "¿Dejo mi trabajo?", "¿Insisto o lo dejo?"];
+  let typing = 0;
+  const askBox = () => {
+    clearTimeout(typing);
+    const form = app.querySelector(".ask-box"); if (!form) return;
+    const input = form.querySelector("input");
+    let n = 0, len = ASKS[0].length, back = true;
+    const tick = () => {
+      if (!input.isConnected) return;
+      let wait = 60;
+      if (input.value || document.activeElement === input) { len = ASKS[n].length; back = true; input.placeholder = ASKS[n]; wait = 1200; }
+      else if (back && len > 0) { len--; wait = 22; }
+      else if (back) { back = false; n = (n + 1) % ASKS.length; wait = 260; }
+      else if (len < ASKS[n].length) { len++; if (len === ASKS[n].length) wait = 2600; }
+      else back = true;
+      input.placeholder = ASKS[n].slice(0, len);
+      typing = setTimeout(tick, wait);
+    };
+    if (!calm) typing = setTimeout(tick, 2600);
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      const text = input.value.trim() || ASKS[n], msg = document.getElementById("f-msg");
+      if (!msg.value.includes(text)) msg.value = msg.value.trim() ? msg.value.trim() + "\n" + text : text;
+      (window.innerWidth < 800 ? msg.closest("form") : document.getElementById("solicitar")).scrollIntoView();
+      document.getElementById("f-name").focus({ preventScroll: true });
+    });
+  };
+
   new MutationObserver(setup).observe(app, { childList: true });
   setup();
   window.addEventListener("scroll", ask, { passive: true });

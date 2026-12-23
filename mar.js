@@ -46,7 +46,7 @@ window.Mar = section => {
 
   const draw = () => {
     const k = seaAt(shown);
-    if (small) { k.sunY = shown < .5 ? k.sunY : Math.max(k.sunY, .49); k.r *= .8; if (shown > .5 && shown < 1.5) k.sunY = .6; }
+    if (small) { k.sunY = shown < .5 ? k.sunY : Math.max(k.sunY, .525); k.r *= .8; if (shown > .5 && shown < 1.5) k.sunY = .6; }
     const hz = k.hz * H, sx = k.sun * W, sy = k.sunY * H, sr = k.r * u;
     let g = c.createLinearGradient(0, 0, 0, hz); g.addColorStop(0, css(k.top)); g.addColorStop(1, css(k.low));
     c.fillStyle = g; c.fillRect(0, 0, W, H);
