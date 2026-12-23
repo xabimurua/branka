@@ -611,6 +611,8 @@ footer { margin-top: 72px; border-top: 0; padding: 0 0 40px; font-size: 16px; }
 footer .wrap { display: block; }
 .foot { border-top: 1px solid var(--text); padding-top: 28px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px 64px; align-items: start; }
 .foot p { margin: 0; max-width: 46ch; }
+.foot .mail { display: inline-block; margin-top: 14px; color: var(--text); font-weight: 600; }
+.apply .direct a { color: #fff; font-weight: 600; }
 .foot nav { display: grid; grid-template-columns: repeat(2, auto); gap: 6px 40px; }
 .foot nav a { color: var(--text); text-decoration: none; padding: 4px 0; }
 .foot nav a:hover { text-decoration: underline; }
@@ -684,7 +686,7 @@ header.top { view-transition-name: cabecera; }
 
 <footer>
   <div class="wrap"><div class="foot">
-    <p>Branka. Acompañamiento de emprendedores para emprendedores. Recursos gratuitos para quien empieza. Las noticias enlazan siempre a su fuente.</p>
+    <p>Branka. Acompañamiento de emprendedores para emprendedores. Recursos gratuitos para quien empieza. Las noticias enlazan siempre a su fuente.<br><a class="mail" href="mailto:branka@branka.es">branka@branka.es</a></p>
     <nav aria-label="Pie"><a href="#servicios">Servicios y precios</a><a href="#herramientas">Herramientas</a><a href="#encuentros">Encuentros gratis</a><a href="#aprende">Aprende</a><a href="#noticias">Noticias</a><a href="#ayudas">Ayudas</a><a href="#solicitar">Quiero acompañamiento</a><a href="#gratis">Tests</a></nav>
   </div></div>
 </footer>
@@ -1107,6 +1109,7 @@ function renderHome() {
       <h2>Cuéntanos tu proyecto</h2>
       <p>Cuéntanos qué estás construyendo y qué decisiones te preocupan. Hablamos en una primera conversación gratuita para valorar qué modalidad encaja contigo.</p>
       <p class="for">Acompañamiento para quienes están poniendo en marcha o haciendo crecer su negocio. Sin grandes estructuras ni necesidad de ceder participaciones: experiencia emprendedora a tu lado.</p>
+      <p class="direct">También puedes escribirnos a <a href="mailto:branka@branka.es">branka@branka.es</a>.</p>
     </div>
     <form id="apply-form" class="aform" novalidate>
       <label for="f-name">Nombre</label><input id="f-name" name="name" required autocomplete="name">
@@ -1145,7 +1148,7 @@ function renderHome() {
       form.reset();
       out.textContent = "¡Gracias! Hemos recibido tu solicitud y te escribiremos pronto.";
     } catch (err) {
-      out.textContent = "No hemos podido enviar tu solicitud ahora mismo. Inténtalo de nuevo en unos minutos.";
+      out.textContent = "No hemos podido enviar tu solicitud ahora mismo. Inténtalo de nuevo en unos minutos o escríbenos a branka@branka.es.";
     } finally { btn.disabled = false; }
   };
   const target = { solicitar: "solicitar", como: "como", servicios: "servicios" }[location.hash.replace("#", "").split("?")[0]];

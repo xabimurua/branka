@@ -84,7 +84,7 @@ footer{{border-top:1px solid var(--ink);padding:24px 0;margin-top:64px}}
 nav a{{margin-right:20px;color:var(--ink);text-decoration:none}}nav a:hover{{text-decoration:underline}}time{{font-variant-numeric:tabular-nums}}
 </style></head><body><header><a href="/">Branka</a></header><main>
 <nav aria-label="Navegación"><a href="/">Inicio</a><a href="/noticias.html">Noticias</a><a href="/#herramientas">Herramientas</a></nav>
-{content}<footer>Branka · Recursos para emprender. Esta sección enlaza fuentes originales y ofrece una lectura práctica; no sustituye a las fuentes ni constituye asesoramiento financiero.</footer>
+{content}<footer>Branka · Recursos para emprender. Esta sección enlaza fuentes originales y ofrece una lectura práctica; no sustituye a las fuentes ni constituye asesoramiento financiero.<br><a href="mailto:branka@branka.es">branka@branka.es</a></footer>
 </main></body></html>'''
 
 def main():
