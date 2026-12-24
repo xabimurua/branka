@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -370,7 +370,7 @@
         ]
       ],
       "tool": "09_business_model_canvas",
-      "checked": "2026-11-23"
+      "checked": "2026-12-24"
     },
     {
       "name": "Subvención para la promoción del empleo autónomo 2026",
@@ -393,7 +393,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-11-24"
+      "checked": "2026-12-24"
     },
     {
       "name": "Subvenciones para proyectos de creación de empresas 2026 (ICECYL)",
@@ -523,7 +523,7 @@
         ]
       ],
       "tool": "18_mapa_de_financiacion",
-      "checked": "2026-12-03"
+      "checked": "2026-12-24"
     },
     {
       "name": "Programa I de promoción del empleo autónomo 2026",
@@ -546,7 +546,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-03"
+      "checked": "2026-12-24"
     },
     {
       "name": "Ayuda al fomento del empleo autónomo 2026",
@@ -634,7 +634,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-09"
+      "checked": "2026-12-24"
     },
     {
       "name": "Línea de ayudas CAIB-ISBA 2026-2027",
@@ -785,7 +785,7 @@
         ]
       ],
       "tool": "39_experimentos_y_validacion_de_mvp",
-      "checked": "2026-12-18"
+      "checked": "2026-12-24"
     },
     {
       "name": "Cheque Inversión 2026-2027 (preparación de rondas de inversión)",
@@ -939,7 +939,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-21"
+      "checked": "2026-12-24"
     },
     {
       "name": "Apoyo a los emprendedores en Tierra de Campos 2026",
@@ -982,7 +982,7 @@
         ]
       ],
       "tool": "21_estrategia_de_ronda_de_inversion",
-      "checked": "2026-12-21"
+      "checked": "2026-12-24"
     },
     {
       "name": "Fondo Start Up de Andalucía TRADE 2026-2030",
@@ -1103,6 +1103,68 @@
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
       "checked": "2026-12-23"
+    },
+    {
+      "name": "Incentivos a empresas de inserción y entidades promotoras 2027 (TR356A y TR356C)",
+      "org": "Xunta de Galicia · Consellería de Emprego, Comercio e Emigración",
+      "scope": "Galicia",
+      "type": "Subvención",
+      "amount": "Al 80 % del coste: asistencia técnica para crear la empresa, hasta 3.000 € por puesto para la puesta en marcha (máx. 12.000 €) y hasta 12.000 € por nuevo puesto (ampliable a 21.000 €)",
+      "for": "Entidades promotoras y empresas de inserción inscritas (o con calificación provisional) en el registro gallego, que contraten a personas desempleadas en riesgo de exclusión. Emprendimiento social. Se concede por orden de presentación hasta agotar el crédito de 1.945.000 €. El plazo empieza a las 9:00 del octavo día hábil tras la publicación en el DOG del 16/12/2026.",
+      "deadline": "2027-08-31",
+      "opens": "2026-12-29",
+      "status": "proxima",
+      "url": "https://www.xunta.gal/dog/Publicados/2026/20261216/AnuncioG0767-031226-0001_es.html",
+      "sources": [
+        [
+          "DOG núm. 240, 16/12/2026",
+          "https://www.xunta.gal/dog/Publicados/2026/20261216/AnuncioG0767-031226-0001_es.html"
+        ]
+      ],
+      "tool": "17_impacto_positivo",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Incorporación de jóvenes a la actividad agraria 2027 (MR404A)",
+      "org": "Xunta de Galicia · Consellería do Medio Rural",
+      "scope": "Galicia",
+      "type": "Subvención",
+      "amount": "Prima inicial de 30.000 €, que puede llegar a 70.000 €; las inversiones asociadas (MR405D y MR405F) tienen ayudas del 30 % al 75 %",
+      "for": "Jóvenes que se instalan por primera vez al frente de una explotación agraria en Galicia. La prima sube por ser mujer, estar en zona de montaña o Red Natura 2000, producir en ecológico o tener titularidad compartida. Cofinanciada por el FEADER. Orden de 14/12/2026 (DOG del 22/12/2026).",
+      "deadline": "2027-01-22",
+      "status": "abierta",
+      "url": "https://xuventude.xunta.gal/gl/node/5585",
+      "sources": [
+        [
+          "Xunta de Galicia, Xuventude",
+          "https://xuventude.xunta.gal/gl/node/5585"
+        ],
+        [
+          "Unións Agrarias, normativa del 22/12/2026",
+          "https://www.unionsagrarias.org/2026/12/22/normativa-do-dia-22-de-decembro-do-2026/"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-24"
+    },
+    {
+      "name": "Préstamos participativos ICF en coinversión con business angels",
+      "org": "Institut Català de Finances (ICF) · IFEM",
+      "scope": "Cataluña",
+      "type": "Préstamo",
+      "amount": "Préstamo participativo no convertible de 50.000 a 200.000 €, sin superar la inversión privada",
+      "for": "Startups en fase semilla o arranque que cierren una ronda con inversores de una red de business angels homologada; la solicitud la presenta la propia red. Excluye actividades inmobiliarias, financieras y los sectores restringidos por los fondos europeos.",
+      "deadline": null,
+      "status": "permanente",
+      "url": "https://serveisperemprendre.gencat.cat/serveis-per-emprendre/en/funding/barcelona/participatory-loans-co-investment-with-business-angels",
+      "sources": [
+        [
+          "Generalitat de Catalunya, Serveis per emprendre",
+          "https://serveisperemprendre.gencat.cat/serveis-per-emprendre/en/funding/barcelona/participatory-loans-co-investment-with-business-angels"
+        ]
+      ],
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "checked": "2026-12-24"
     }
   ]
 }
