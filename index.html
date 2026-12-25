@@ -663,6 +663,30 @@ footer .wrap { display: block; }
 .res-card b { transition: transform .3s cubic-bezier(.16, .8, .24, 1), color .2s; }
 .res-card span { transition: color .2s; }
 .res-card:hover b { text-decoration: none; }
+/* En qué podemos ayudarte: el mar sube y llena el tema */
+@keyframes drift { to { transform: translateX(-240px); } }
+.bk-topics.sea { gap: 16px; }
+.bk-topics.sea article { position: relative; isolation: isolate; overflow: hidden; min-height: 208px; padding: 26px 26px 74px; border: 0; border-radius: 28px; background: var(--sky); }
+.bk-topics.sea h3 { font-size: 28px; line-height: 1.1; margin: 0 0 8px; }
+.bk-topics.sea h3 button { all: unset; cursor: pointer; }
+.bk-topics.sea h3 button::after { content: ""; position: absolute; inset: 0; border-radius: 28px; }
+.bk-topics.sea h3 button:focus-visible::after { outline: 3px solid var(--text); outline-offset: -5px; }
+.bk-topics.sea p { margin: 0; color: #5d4038; }
+.bk-topics.sea h3, .bk-topics.sea p { transition: color .2s .08s; }
+.bk-topics.sea .wv { position: absolute; z-index: -1; inset: 0; background: linear-gradient(var(--brand), var(--deep)); transform: translateY(calc(100% - 24px)); transition: transform .85s cubic-bezier(.22, .8, .26, 1); }
+.bk-topics.sea .wv::before, .bk-topics.sea .wv::after { content: ""; position: absolute; left: 0; right: -240px; top: -25px; height: 26px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 26' preserveAspectRatio='none'%3E%3Cpath d='M0 26V17C30 17 42 3 74 3S120 19 154 19 206 17 240 17V26Z' fill='%23a52b17'/%3E%3C/svg%3E") 0 0 / 240px 26px repeat-x; animation: drift 7s linear infinite; }
+.bk-topics.sea .wv::before { z-index: -1; top: -34px; left: -90px; height: 34px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 26' preserveAspectRatio='none'%3E%3Cpath d='M0 26V17C30 17 42 3 74 3S120 19 154 19 206 17 240 17V26Z' fill='%23ee9558'/%3E%3C/svg%3E"); background-size: 240px 34px; animation-duration: 11s; }
+.bk-topics.sea article:nth-child(2n) .wv::after { animation-duration: 9s; animation-delay: -3s; }
+.bk-topics.sea article:nth-child(3n) .wv::after { animation-duration: 8s; animation-delay: -5s; }
+.bk-topics.sea .up .wv, .bk-topics.sea article:focus-within:has(:focus-visible) .wv { transform: none; }
+.bk-topics.sea .up h3, .bk-topics.sea article:focus-within:has(:focus-visible) h3 { color: #fff; }
+.bk-topics.sea .up p, .bk-topics.sea article:focus-within:has(:focus-visible) p { color: #ffdccb; }
+@media (hover: hover) {
+  .bk-topics.sea article:hover .wv { transform: none; }
+  .bk-topics.sea article:hover h3 { color: #fff; }
+  .bk-topics.sea article:hover p { color: #ffdccb; }
+}
+@media (max-width: 800px) { .bk-topics.sea article { min-height: 0; } }
 @media (hover: hover) {
   .res-card:hover b { transform: translateX(14px); }
   .res-grid:has(.res-card:hover) .res-card:not(:hover) b { color: #a3948e; }
@@ -1101,7 +1125,7 @@ function renderHome() {
 <h2 id="bk-services-title">Un compañero de viaje para tu negocio</h2><p>Elige cómo quieres acompañarte. Una primera conversación gratuita nos permitirá valorar si Branka encaja con tu proyecto.</p>
 <div class="bk-prices"><article class="bk-price "><span class="bk-kicker">Para un reto concreto</span><h3>Sesión estratégica</h3><p class="bk-amount">250 € <small>/ sesión</small></p><p>Una mirada externa para desbloquear una decisión.</p><ul><li>Reunión individual de 90 minutos</li><li>Análisis del reto y alternativas</li><li>Recomendaciones y próximos pasos</li></ul><a class="btn " href="#solicitar?plan=sesion">Solicitar sesión</a></article><article class="bk-price bk-featured"><span class="bk-kicker">Nuestro servicio principal</span><h3>Tu consejero personal</h3><p class="bk-amount">90 € <small>/ mes</small></p><p>Una persona de confianza que conoce tu negocio y te ayuda a avanzar.</p><ul><li>Una reunión de 60 minutos cada dos meses</li><li>Consejero de referencia</li><li>Contraste de decisiones estratégicas</li><li>Seguimiento por email</li><li>Mínimo de 6 meses: tres reuniones</li></ul><a class="btn primary" href="#solicitar?plan=personal">Quiero mi consejero</a></article><article class="bk-price "><span class="bk-kicker">Para avanzar con más intensidad</span><h3>Acompañamiento estratégico</h3><p class="bk-amount">290 € <small>/ mes</small></p><p>Más frecuencia para afrontar etapas de crecimiento o cambio.</p><ul><li>Dos reuniones mensuales de 60 minutos</li><li>Todo lo incluido en consejero personal</li><li>Seguimiento de indicadores</li><li>Consultas puntuales entre reuniones</li></ul><a class="btn " href="#solicitar?plan=intensivo">Solicitar acompañamiento</a></article></div><p class="bk-note">Precios sin IVA. Los servicios mensuales se abonan por adelantado. Solo el consejero personal tiene un mínimo, de 6 meses. Los trabajos especializados se presupuestan aparte.</p>
 <div class="bk-launch"><div><span class="eyebrow">Programa fundadores</span><h3>Buscamos a nuestros primeros 10 emprendedores</h3><p>El acompañamiento estratégico por <strong>120 €/mes</strong> durante 6 meses, en lugar de 290 €. Incluye diagnóstico inicial. A cambio, nos das tu opinión y permiso para contar tu caso.</p></div><a class="btn primary" href="#solicitar?plan=fundadores">Quiero formar parte</a></div>
-<h2 class="sec-h">¿En qué podemos ayudarte?</h2><div class="bk-topics"><article><h3>Estrategia empresarial</h3><p>Modelo de negocio, posicionamiento y prioridades.</p></article><article><h3>Crecimiento y ventas</h3><p>Captación, estrategia comercial y oportunidades.</p></article><article><h3>Viabilidad económica</h3><p>Precios, costes y rentabilidad.</p></article><article><h3>Equipos y liderazgo</h3><p>Organización y decisiones sobre personas.</p></article><article><h3>Nuevos proyectos</h3><p>Validación de ideas y lanzamiento de productos.</p></article><article><h3>Alianzas estratégicas</h3><p>Colaboraciones, socios y nuevas oportunidades.</p></article></div>
+<h2 class="sec-h">¿En qué podemos ayudarte?</h2><div class="bk-topics sea"><article><i class="wv" aria-hidden="true"></i><h3><button type="button">Estrategia empresarial</button></h3><p>Modelo de negocio, posicionamiento y prioridades.</p></article><article><i class="wv" aria-hidden="true"></i><h3><button type="button">Crecimiento y ventas</button></h3><p>Captación, estrategia comercial y oportunidades.</p></article><article><i class="wv" aria-hidden="true"></i><h3><button type="button">Viabilidad económica</button></h3><p>Precios, costes y rentabilidad.</p></article><article><i class="wv" aria-hidden="true"></i><h3><button type="button">Equipos y liderazgo</button></h3><p>Organización y decisiones sobre personas.</p></article><article><i class="wv" aria-hidden="true"></i><h3><button type="button">Nuevos proyectos</button></h3><p>Validación de ideas y lanzamiento de productos.</p></article><article><i class="wv" aria-hidden="true"></i><h3><button type="button">Alianzas estratégicas</button></h3><p>Colaboraciones, socios y nuevas oportunidades.</p></article></div>
 <div class="bk-launch plain"><div><h3>¿Necesitas algo diferente?</h3><p>Proyectos de consultoría personalizados, con presupuesto a medida.</p></div><a class="btn" href="#solicitar?plan=consultoria">Hablemos de tu reto</a></div>
 <div class="split"><div><h2 class="sec-h">Preguntas frecuentes</h2></div><div class="bk-faq"><details><summary>¿Tengo que tener una empresa constituida?</summary><p>No. Podemos acompañarte desde la fase de idea hasta la consolidación de tu negocio.</p></details><details><summary>¿Qué hace mi consejero?</summary><p>Te ayuda a contrastar decisiones, detectar riesgos y definir prioridades. Tú mantienes el control y ejecutas las acciones.</p></details><details><summary>¿Y no me basta con una IA?</summary><p>Para muchas cosas, sí: redactar, investigar o hacer números. Pero una IA no ha montado una empresa ni ha tenido que convivir con una mala decisión. Tu consejero sí sabe lo que es, y te acompaña reunión a reunión.</p></details><details><summary>¿Puedo cancelar?</summary><p>Sí. Puedes solicitar la baja antes de la siguiente renovación. El consejero personal tiene un mínimo de 6 meses; los demás servicios, no.</p></details><details><summary>¿Cómo empezamos?</summary><p>Envíanos tu solicitud. Tendremos una primera conversación gratuita para conocer tu proyecto.</p></details></div></div></section>
   <section class="res">
@@ -1843,8 +1867,9 @@ function wireAdmin() {
     const voyage = app.querySelector(".voyage");
     if (voyage) Mar(voyage);
     askBox();
+    topics();
     if (!calm) {
-      app.querySelectorAll(".ruled > div, .stage, .res-card, .bk-topics article, .bk-faq details").forEach(el => {
+      app.querySelectorAll(".ruled > div, .stage, .res-card, .bk-topics:not(.sea) article, .bk-faq details").forEach(el => {
         el.classList.add("draw");
         el.style.setProperty("--i", [...el.parentElement.children].indexOf(el) % 3);
         seen.observe(el);
@@ -1872,13 +1897,23 @@ function wireAdmin() {
       typing = setTimeout(tick, wait);
     };
     if (!calm) typing = setTimeout(tick, 2600);
-    form.addEventListener("submit", e => {
-      e.preventDefault();
-      const text = input.value.trim() || ASKS[n], msg = document.getElementById("f-msg");
-      if (!msg.value.includes(text)) msg.value = msg.value.trim() ? msg.value.trim() + "\n" + text : text;
-      (window.innerWidth < 800 ? msg.closest("form") : document.getElementById("solicitar")).scrollIntoView();
-      document.getElementById("f-name").focus({ preventScroll: true });
-    });
+    form.addEventListener("submit", e => { e.preventDefault(); toForm(input.value.trim() || ASKS[n]); });
+  };
+  const toForm = text => {
+    const msg = document.getElementById("f-msg");
+    if (!msg.value.includes(text)) msg.value = msg.value.trim() ? msg.value.trim() + "\n" + text : text;
+    (window.innerWidth < 800 ? msg.closest("form") : document.getElementById("solicitar")).scrollIntoView();
+    document.getElementById("f-name").focus({ preventScroll: true });
+  };
+  /* Temas: al tocar uno pasa a la solicitud. En pantallas táctiles sube el mar del que está en el centro */
+  let center = null;
+  const topics = () => {
+    if (center) { center.disconnect(); center = null; }
+    const box = app.querySelector(".bk-topics.sea"); if (!box) return;
+    box.querySelectorAll("button").forEach(b => b.onclick = () => toForm(b.textContent));
+    if (matchMedia("(hover: hover)").matches) return;
+    center = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle("up", e.isIntersecting)), { rootMargin: "-48% 0px -48% 0px" });
+    box.querySelectorAll("article").forEach(a => center.observe(a));
   };
 
   new MutationObserver(setup).observe(app, { childList: true });
