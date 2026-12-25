@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T05:59:52.582221+00:00",
+  "updated": "2026-12-25T05:52:13.285190+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "Por qué invertiría alguien en tu empresa y cómo funciona el Equity Crowdfunding (Nacho Ormeño)",
+      "show": "Innokabi",
+      "lang": "ES",
+      "why": "Nacho Ormeño, cofundador de Startupxplore, explica cómo miran los inversores una startup y cómo funciona la financiación participativa en capital, una vía útil para levantar tu primera ronda con una comunidad de pequeños inversores.",
+      "tool": "27_crowdfunding_y_comunidad",
+      "url": "https://innokabi.com/inversion-startups-entrevista-nacho-ormeno/",
+      "published": "2026-02-03T00:00:00+00:00",
+      "added": "2026-12-25"
+    },
     {
       "title": "Purely Elizabeth: Elizabeth Stein. How Homemade Granola Became a $300M/Year Brand",
       "show": "How I Built This with Guy Raz",

@@ -1,6 +1,97 @@
 {
   "items": [
     {
+      "url": "/noticias/kintai-cierra-una-linea-de-hasta-250-millones-con-pollen-street-ca-f533599d.html",
+      "tag": "Financiación",
+      "title": "Kintai cierra una línea de hasta 250 millones con Pollen Street Capital para adelantar cobros a pymes",
+      "body": "La fintech barcelonesa Kintai, que financia facturas y derechos de cobro de pymes, ha firmado una línea de financiación senior garantizada de hasta 250 millones de euros con el gestor británico Pollen Street Capital para crecer en España.",
+      "lesson": "En un negocio de préstamo, el capital de los socios no es el combustible: lo es la deuda. Kintai levantó una Serie A de 10 millones en julio y ahora suma una línea de hasta 250 millones. Si tu modelo mueve dinero de terceros, piensa desde el principio en qué datos de morosidad y rentabilidad necesitará un financiador para confiar en ti.",
+      "action": "Calcula hoy tu periodo medio de cobro real (días desde que facturas hasta que cobras) y cuánto efectivo tienes atrapado en facturas pendientes; es la cifra que decide si necesitas financiar circulante.",
+      "tool": "19_tesoreria_burn_rate_y_runway",
+      "sources": [
+        [
+          "El Referente",
+          "https://elreferente.es/actualidad/kintai-cierra-una-linea-de-financiacion-de-hasta-250-me/"
+        ],
+        [
+          "Forbes España",
+          "https://forbes.es/ultima-hora/1094825/la-fintech-kintai-cierra-una-linea-de-financiacion-senior-de-hasta-250-millones-con-pollen-street-capital/"
+        ],
+        [
+          "Dealroom",
+          "https://dealroom.co/news/183381-pollen-street-extends-250m-facility-to-spain-s-kintai/"
+        ]
+      ],
+      "paragraphs": [
+        "Kintai, una fintech nacida en Barcelona en 2021, ha cerrado una línea de financiación senior garantizada de hasta 250 millones de euros con Pollen Street Capital, una gestora británica de activos alternativos especializada en el sector financiero. La operación se ha dado a conocer en los últimos días y sirve para ampliar la capacidad de la compañía de financiar el circulante de pequeñas y medianas empresas españolas.",
+        "Su negocio consiste en adelantar a las pymes el dinero de sus facturas y derechos de cobro. Para decidir rápido a quién presta, combina datos bancarios obtenidos mediante banca abierta, información contable y fiscal y modelos de riesgo propios. Según Dealroom, llega a sus clientes a través de intermediarios financieros y de socios que integran su financiación en otros servicios.",
+        "Las cifras que ha compartido la empresa explican por qué un fondo así se interesa: más de 200 millones de euros financiados desde 2021, más de 1.200 empresas atendidas, una facturación de 4,5 millones en 2025 con un EBITDA de 500.000 euros y una morosidad inferior al 1 %. Dealroom añade que solo 50 millones están comprometidos desde el primer día y que el resto se irá activando a medida que crezca la cartera.",
+        "La línea llega pocos meses después de que Kintai cerrara en julio una Serie A de 10 millones de euros liderada por Barlon Capital, con la participación de Prosegur, TQ Eurocredit y el Institut Català de Finances. Entonces la compañía se fijó como meta alcanzar 1.000 millones financiados y más de 100 millones de ingresos en 2029.",
+        "El contexto ayuda a entender el hueco de mercado: El Referente recuerda, con datos de Cepyme, que el plazo medio de pago en España supera los 80 días y que solo una de cada tres facturas se paga a tiempo. Para muchas pymes eso significa trabajar, pagar nóminas y proveedores, y cobrar meses después.",
+        "Para quien empieza, el caso muestra dos lecciones. La primera, que las empresas que prestan dinero crecen con deuda y no solo con rondas de capital. La segunda, que el cobro tardío es un problema tan extendido que se ha convertido en un mercado propio: conviene vigilar la tesorería desde la primera factura."
+      ],
+      "published": "2026-12-25T05:52:13.285190+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/davant-capta-205-000-euros-para-lanzar-un-asesor-financiero-con-ia-a5d75fba.html",
+      "tag": "Financiación",
+      "title": "Davant capta 205.000 euros para lanzar un asesor financiero con IA que no cobre comisiones por vender productos",
+      "body": "La startup Davant ha cerrado una ronda pre-semilla de 205.000 euros con 11 inversores particulares para lanzar en febrero una app de asesoramiento financiero con IA y tramitar su autorización ante la CNMV.",
+      "lesson": "En sectores regulados la licencia forma parte del producto. Davant separa lo que puede lanzar ya (un diagnóstico financiero) de lo que requiere autorización (recomendaciones personalizadas). Así empieza a aprender de usuarios reales sin saltarse la ley ni esperar a tenerlo todo.",
+      "action": "Escribe en una lista qué parte de tu producto necesita permisos, licencias o certificaciones y qué parte puedes poner en manos de clientes reales ya, sin ellos.",
+      "tool": "39_experimentos_y_validacion_de_mvp",
+      "sources": [
+        [
+          "El Referente",
+          "https://elreferente.es/inversiones/davant-capta-205-000-euros-para-poner-un-asesor-financiero-independiente-en-el-bolsillo-de-todo-el-mundo/"
+        ],
+        [
+          "Ecosistema Startup",
+          "https://ecosistemastartup.com/davant-capta-205-000-euros-para-su-asesor-financiero-ia/"
+        ]
+      ],
+      "paragraphs": [
+        "Davant, una startup española que quiere poner un asesor financiero independiente al alcance de cualquiera, ha cerrado una ronda pre-semilla de 205.000 euros. El dinero procede de 11 inversores particulares y se destinará a desarrollar el producto y a completar el proceso para convertirse en empresa de asesoramiento financiero autorizada por la CNMV.",
+        "La aplicación está pensada para personas con ahorros parados o sin una estrategia clara: quien se pregunta si puede comprarse una casa o cómo preparar su jubilación. El usuario cuenta sus objetivos en una conversación con el agente de Davant y conecta sus cuentas e inversiones a través de un proveedor autorizado por el Banco de España.",
+        "La primera versión, que se lanzará en febrero, ofrecerá un diagnóstico completo y actualizado de la situación financiera de cada persona. Las recomendaciones personalizadas llegarán solo cuando la CNMV dé su autorización. La empresa defiende que su IA debe cumplir las mismas obligaciones que un asesor humano: conocer al cliente, justificar cada consejo y evitar conflictos de interés.",
+        "El modelo de negocio es una suscripción, sin comisiones por recomendar productos. Su cofundador y consejero delegado, Gerard Lozano, explica que hoy mucha gente toma decisiones importantes sola o guiada por quien le vende el producto, y que quiere que cada persona tenga un asesor que trabaje solo para ella.",
+        "La compañía cuenta con la certificación de empresa emergente de ENISA y contempla completar la ronda con un préstamo no dilutivo, aunque por ahora es solo un plan. Su siguiente objetivo es validar la app con los primeros usuarios mientras avanza el expediente con el regulador.",
+        "Es un buen ejemplo de cómo arrancar con poco dinero en un sector regulado: una ronda pequeña de personas cercanas, un primer producto que se puede lanzar legalmente y un modelo de ingresos alineado con el cliente, que además se convierte en argumento de venta."
+      ],
+      "published": "2026-12-25T05:52:13.285190+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/la-alemana-quantum-systems-amplia-su-serie-d-y-alcanza-una-valorac-9f7aa7af.html",
+      "tag": "Mercado",
+      "title": "La alemana Quantum Systems amplía su Serie D y alcanza una valoración de 11.000 millones de dólares",
+      "body": "El fabricante muniqués de drones y sistemas autónomos ha cerrado una primera ampliación de su Serie D con una valoración de 11.000 millones de dólares, casi un 40 % más que en julio, y prepara un cierre final a comienzos de 2027.",
+      "lesson": "Cuando un mercado se mueve rápido, los inversores pagan por la cartera de pedidos y la capacidad de producir. Quantum Systems apoya su valoración en contratos firmados y en fabricar a escala, no en promesas. Aunque tu sector no tenga nada que ver, la prueba que más pesa ante un inversor son clientes que ya pagan y que vuelven a comprar.",
+      "action": "Reúne en una sola página los compromisos firmados de tus clientes (pedidos, cartas de intención o contratos) y su importe; es tu mejor argumento antes de hablar con inversores.",
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "sources": [
+        [
+          "Dealroom",
+          "https://dealroom.co/news/184158-quantum-systems-extends-series-d-at-11b-valuation-on-path-to-ipo/"
+        ],
+        [
+          "sUAS News",
+          "https://www.suasnews.com/2026/12/quantum-systems-raises-additional-capital-to-accelerate-global-growth-and-become-the-global-leader-in-hardware-software-and-ai-for-unmanned-systems/"
+        ]
+      ],
+      "paragraphs": [
+        "Quantum Systems, empresa alemana fundada en 2015 en Múnich, anunció el 22 de diciembre el primer cierre de una ampliación de su Serie D con una valoración de 11.000 millones de dólares. La ronda se suma a la financiación de 1.200 millones de dólares que obtuvo en julio, cuando estaba valorada en unos 8.000 millones, lo que supone una subida cercana al 40 % en cinco meses.",
+        "La compañía no ha revelado cuánto dinero entra ni quiénes son los inversores. Dealroom recoge informaciones según las cuales la firma londinense Hedosophia lideraría la operación y TCV podría participar. La empresa solo indica que hay demanda tanto de accionistas actuales como de nuevos inversores y que el cierre definitivo se producirá a comienzos del primer trimestre de 2027.",
+        "Quantum Systems fabrica drones de reconocimiento, embarcaciones no tripuladas, sistemas antidrones y software que combina hardware e inteligencia artificial en aire, tierra y mar. Sus drones los utiliza el ejército ucraniano y este mismo mes firmó un contrato marco plurianual con la agencia de compras de la OTAN para su modelo Twister.",
+        "El dinero se dedicará a la expansión internacional, a aumentar la producción y a industrializar sus sistemas autónomos. Su director financiero atribuye la valoración a los resultados comerciales y a una cartera de pedidos creciente, y su codirector general aspira a convertir la empresa en un gran contratista de defensa con presencia industrial global. Según Bloomberg, citado por Dealroom, podría salir a Bolsa el próximo año.",
+        "Con esta operación se convierte, según Dealroom, en la cuarta empresa alemana valorada en más de 10.000 millones, junto a Helsing, Trade Republic y Celonis. La tecnología de defensa es uno de los sectores que más capital está atrayendo en Europa este año, impulsada por el aumento del gasto militar.",
+        "Más allá del sector, el caso confirma una tendencia útil para quien emprende con producto físico: el capital fluye hacia empresas que demuestran que saben fabricar y entregar a escala, con contratos que respaldan sus previsiones."
+      ],
+      "published": "2026-12-25T05:52:13.285190+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/la-generalitat-entra-en-el-capital-de-la-cuantica-barcelonesa-qili-02268692.html",
       "tag": "Financiación",
       "title": "La Generalitat entra en el capital de la cuántica barcelonesa Qilimanjaro con 4,5 millones",

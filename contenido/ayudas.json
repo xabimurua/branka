@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -634,7 +634,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-24"
+      "checked": "2026-12-25"
     },
     {
       "name": "Línea de ayudas CAIB-ISBA 2026-2027",
@@ -1165,6 +1165,91 @@
       ],
       "tool": "21_estrategia_de_ronda_de_inversion",
       "checked": "2026-12-24"
+    },
+    {
+      "name": "EIBTS 2026: programa para la creación y escalado de proyectos innovadores de base tecnológica",
+      "org": "SODERCAN (Gobierno de Cantabria)",
+      "scope": "Cantabria",
+      "type": "Programa",
+      "amount": "Talleres de formación, 20 horas de mentoría individual y un concurso final con hasta 10 premios: 30.000 €, 25.000 €, 20.000 € y siete accésits de 10.000 €",
+      "for": "Personas emprendedoras con una idea intensiva en conocimiento que se comprometan a crear la empresa en Cantabria, y empresas o entidades de reciente creación con menos de 10 trabajadores que desarrollen su proyecto en Cantabria, en los ámbitos de la estrategia RIS3 (economía azul, salud, industria 4.0, bioeconomía, turismo sostenible…). El plazo es de dos meses desde la publicación del extracto en el BOC (2 de diciembre de 2026).",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://autonomos.cantabria.es/w/programa-para-la-creaci%C3%B3n-y-escalado-de-proyectos-innovadores-de-base-tecnol%C3%B3gica-eibts-sodercan-",
+      "sources": [
+        [
+          "Autónomos Cantabria (Gobierno de Cantabria)",
+          "https://autonomos.cantabria.es/w/programa-para-la-creaci%C3%B3n-y-escalado-de-proyectos-innovadores-de-base-tecnol%C3%B3gica-eibts-sodercan-"
+        ]
+      ],
+      "tool": "39_experimentos_y_validacion_de_mvp",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Cuota Cero para personas autónomas que inician actividad",
+      "org": "Servicio Cántabro de Empleo (EMCAN)",
+      "scope": "Cantabria",
+      "type": "Subvención",
+      "amount": "Ayuda equivalente al 100 % de la cuota de autónomos el primer año (960 € anuales), ampliable al segundo año (1.920 € en total) si el rendimiento neto no supera el SMI",
+      "for": "Personas que se dan de alta como autónomas en Cantabria, incluidos los regímenes especiales agrario y del mar. La solicitud se presenta en el mes siguiente a cada periodo de 12 meses de reducción de cuota.",
+      "deadline": null,
+      "status": "permanente",
+      "url": "https://autonomos.cantabria.es/w/cuota-cero-2-a%C3%B1os",
+      "sources": [
+        [
+          "Autónomos Cantabria: Cuota Cero",
+          "https://autonomos.cantabria.es/w/cuota-cero"
+        ],
+        [
+          "Autónomos Cantabria: Cuota Cero 2 años",
+          "https://autonomos.cantabria.es/w/cuota-cero-2-a%C3%B1os"
+        ]
+      ],
+      "tool": "19_tesoreria_burn_rate_y_runway",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Línea de préstamos participativos en coinversión IVF-FEDER para startups",
+      "org": "Institut Valencià de Finances (IVF)",
+      "scope": "Comunitat Valenciana",
+      "type": "Préstamo",
+      "amount": "Préstamo participativo de 50.000 a 300.000 € por empresa, hasta 7 años con hasta 3 de carencia, interés entre el 3 % y el 9 %",
+      "for": "Micro y pequeñas empresas de nueva creación (menos de cuatro años), preferentemente innovadoras, que cuenten con un inversor privado que coinvierta en la operación. En diciembre de 2026 la línea agotó su presupuesto tras financiar más de 70 proyectos; el IVF prevé reabrirla si recibe nuevos fondos, así que conviene consultar antes de preparar la solicitud.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://www.ivf.gva.es/es/inicio/-/asset_publisher/UJ1VvxNBuSiv/content/el-ivf-aprueba-cinco-nuevas-operaciones-para-startups-cofinanciadas-por-el-feder-2021-2024",
+      "sources": [
+        [
+          "IVF, Generalitat Valenciana",
+          "https://www.ivf.gva.es/es/inicio/-/asset_publisher/UJ1VvxNBuSiv/content/el-ivf-aprueba-cinco-nuevas-operaciones-para-startups-cofinanciadas-por-el-feder-2021-2024"
+        ],
+        [
+          "Ecosistema Startup",
+          "https://ecosistemastartup.com/el-ivf-valenciano-agota-su-linea-para-startups-70-proyectos/"
+        ]
+      ],
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "checked": "2026-12-25"
+    },
+    {
+      "name": "Subvenciones a proyectos de innovación social en Canarias, procedimiento 2028",
+      "org": "ACIISI, Consejería de Universidades, Ciencia e Innovación y Cultura (Gobierno de Canarias)",
+      "scope": "Canarias",
+      "type": "Subvención",
+      "amount": "Hasta el 100 % del gasto subvencionable, de 50.000 a 100.000 € por proyecto (400.000 € en total para este procedimiento), con pago anticipado sin garantías",
+      "for": "Empresas, profesionales autónomos y entidades de economía social que desarrollen en Canarias proyectos de innovación que den respuesta a necesidades sociales, de hasta 18 meses. Cada entidad puede presentar hasta tres propuestas, pero solo se financia una. El plazo de este procedimiento abre el 15 de octubre de 2027 a las 9:00.",
+      "deadline": null,
+      "opens": "2027-10-15",
+      "status": "proxima",
+      "url": "https://www3.gobiernodecanarias.org/noticias/hemeroteca/canarias-impulsa-nuevas-soluciones-a-los-retos-sociales-a-traves-de-la-innovacion/",
+      "sources": [
+        [
+          "Gobierno de Canarias, nota de prensa",
+          "https://www3.gobiernodecanarias.org/noticias/hemeroteca/canarias-impulsa-nuevas-soluciones-a-los-retos-sociales-a-traves-de-la-innovacion/"
+        ]
+      ],
+      "tool": "17_impacto_positivo",
+      "checked": "2026-12-25"
     }
   ]
 }
