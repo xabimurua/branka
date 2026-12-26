@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T05:52:13.285190+00:00",
+  "updated": "2026-12-26T05:51:18.484651+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "Así venden las grandes tecnológicas sin contratar a miles de comerciales",
+      "show": "Itnig Podcast",
+      "lang": "ES",
+      "why": "Hugo Fernández, directivo de distribución tecnológica, explica cómo los fabricantes llegan a miles de empresas a través de mayoristas y socios: qué aporta el canal y cómo cuidar la relación para crecer sin un gran equipo comercial.",
+      "tool": "41_plan_comercial_y_embudo_de_ventas",
+      "url": "https://itnig.net/podcast/as-venden-las-grandes-tecnol-gicas-sin-contratar-a-mil-5ba2814735/",
+      "published": "2026-12-14T00:00:00+00:00",
+      "added": "2026-12-26"
+    },
     {
       "title": "Por qué invertiría alguien en tu empresa y cómo funciona el Equity Crowdfunding (Nacho Ormeño)",
       "show": "Innokabi",

@@ -1,6 +1,68 @@
 {
   "items": [
     {
+      "url": "/noticias/bionit-labs-capta-6-7-millones-para-llevar-su-mano-bionica-de-las--a005f966.html",
+      "tag": "Financiación",
+      "title": "BionIT Labs capta 6,7 millones para llevar su mano biónica de las prótesis a los robots humanoides",
+      "body": "La startup italiana BionIT Labs, que fabrica la mano protésica Adam's Hand, ha levantado 6,7 millones de euros mediante un SAFE dentro de su Serie A para adaptar su tecnología a robots industriales y humanoides.",
+      "lesson": "Una tecnología que ya funciona en un mercado exigente puede abrir otro mucho mayor. BionIT no empieza de cero en robótica: llega con un producto que usan cada día unas 300 personas, y esa prueba de uso real es lo que convence a socios industriales y a inversores.",
+      "action": "Escribe en una línea qué sabe hacer tu producto mejor que nadie y busca dos sectores distintos al tuyo donde ese mismo problema exista. Llama esta semana a una empresa de cada uno para comprobarlo.",
+      "tool": "43_plan_de_escalabilidad_de_impacto",
+      "sources": [
+        [
+          "The AI Insider",
+          "https://theaiinsider.tech/2026/12/23/italys-bionit-labs-raises-e6-7m-in-funding-to-bring-bionic-hand-technology-to-robots/"
+        ],
+        [
+          "Unite.AI",
+          "https://www.unite.ai/bionit-labs-raises-6-7m-series-a-safe-to-develop-robotic-hands/"
+        ]
+      ],
+      "paragraphs": [
+        "BionIT Labs, una startup italiana dirigida por su fundador Giovanni Zappatore, ha cerrado una financiación de 6,7 millones de euros. La operación, anunciada el 23 de diciembre por CDP Venture Capital, se ha hecho con un SAFE, un instrumento convertible en acciones, como parte de su Serie A. No se ha comunicado valoración.",
+        "En la ronda repiten accionistas que ya estaban dentro, como CDP Venture Capital y Simest, y entran nuevos inversores: Eureka! Venture, RIF-T y tres inversores vinculados a Faro, un grupo industrial italiano. Que un grupo industrial invierta tiene sentido: la empresa va a probar su tecnología en sus propias instalaciones.",
+        "Su producto de partida es Adam's Hand, una mano protésica mioeléctrica en la que un solo motor mueve cuatro dedos que se adaptan a la forma de cada objeto. Según la compañía, la usan a diario unas 300 personas en más de diez países. Sobre esa base ha creado Adam's Hand Plus, una versión pensada para robots que presentó este mes en el congreso IEEE Humanoids, en Santa Clara.",
+        "El plan inmediato incluye un piloto de coger y colocar piezas en las fábricas de Faro, una integración con la startup italiana Tactile Robots para logística hospitalaria y evaluaciones técnicas con varios fabricantes europeos de robots humanoides. También prevé mostrar una versión para brazos robóticos en el CES de Las Vegas en enero y crecer comercialmente en Europa y Estados Unidos.",
+        "Zappatore insiste en que las manos tienen que funcionar en la vida real y no solo en el laboratorio: los robots necesitan fiabilidad y una instalación rápida y sencilla. Esa es justo la ventaja que trae de las prótesis, donde un fallo afecta a una persona en su día a día.",
+        "Para quien emprende, el caso muestra cómo un producto probado en un nicho puede convertirse en la puerta de entrada a un mercado más grande. Antes de saltar, BionIT ha buscado socios que le dan acceso a clientes reales y ha usado un instrumento flexible para financiar el paso sin tener que fijar todavía una valoración."
+      ],
+      "published": "2026-12-26T05:51:18.484651+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/mistral-crea-mistral-discovery-un-equipo-para-usar-su-ia-abierta-e-78d89a29.html",
+      "tag": "Inteligencia artificial",
+      "title": "Mistral crea Mistral Discovery, un equipo para usar su IA abierta en la investigación científica",
+      "body": "La francesa Mistral AI ha presentado Mistral Discovery, un equipo de una docena de científicos que trabaja con universidades y empresas como CERN o ASML para aplicar modelos abiertos a la física, las matemáticas y los materiales.",
+      "lesson": "Mistral compite con gigantes que tienen más dinero eligiendo un terreno concreto, la ciencia, y una forma distinta de trabajar: abierta y con socios. Cuando no puedes ganar en tamaño, puedes ganar eligiendo bien el campo de juego y aliándote con quien ya está en él.",
+      "action": "Elige un problema técnico difícil de un cliente o un sector y propón a una universidad o centro tecnológico cercano un pequeño proyecto conjunto para resolverlo con IA. Anota qué datos necesitarías y quién los tiene.",
+      "tool": "33_canvas_de_caso_de_uso_de_ia",
+      "sources": [
+        [
+          "Mistral AI",
+          "https://mistral.ai/news/mistral-discovery"
+        ],
+        [
+          "YourStory",
+          "https://yourstory.com/ai-story/mistral-launches-discovery-as-rivals-put-limits-on-ai-research"
+        ],
+        [
+          "RuntimeWire",
+          "https://runtimewire.com/article/mistral-discovery-pledges-to-publish-its-methods-datasets-and-ai-reasoning"
+        ]
+      ],
+      "paragraphs": [
+        "Mistral AI, la startup francesa de inteligencia artificial dirigida por Arthur Mensch, anunció el 22 de diciembre Mistral Discovery, un nuevo equipo de investigación dentro de la empresa dedicado al descubrimiento científico. Lo forman alrededor de una docena de científicos, lleva unos meses funcionando y la compañía espera que crezca bastante durante el próximo año.",
+        "El equipo tiene dos objetivos: investigar junto a científicos de dentro y fuera de Mistral, y usar problemas científicos difíciles para mejorar sus futuros modelos y herramientas abiertas. Empieza por la física y las matemáticas, con especial interés en la simulación de materiales y moléculas, con aplicaciones en energía limpia, ingeniería química y desarrollo de fármacos.",
+        "Mistral cita como socios al CNRS, al INRIA, varias universidades, el CERN, ASML y Samsung. Con el CERN ha firmado una declaración de intenciones para entrenar un modelo con miles de millones de colisiones simuladas del LHC, y con ASML ha trabajado en un modelo que anticipa campos de presión y velocidad. Además prepara con el CNRS, el INRIA y matemáticos un conjunto de datos abierto de matemáticas.",
+        "La empresa sostiene que sus modelos pequeños Mistral 5 Flash y Nano están entre los mejores modelos abiertos en pruebas de física y matemáticas, y que se pueden usar con muy poco coste, incluso en un portátil. Son datos de la propia compañía: medios como YourStory recuerdan que esas cifras necesitarán evaluaciones independientes.",
+        "Mistral también se compromete a publicar los métodos, los datos y los razonamientos que hay detrás de sus resultados. Lo hace en un momento en que otros laboratorios han anunciado límites al uso de algunos modelos para ciertas investigaciones, y aspira a diferenciarse precisamente por esa apertura.",
+        "Para una startup, la lección está en la estrategia: en lugar de competir en todo, Mistral escoge un campo donde la apertura y las alianzas con centros de prestigio le dan ventaja. Muchas empresas pequeñas pueden copiar esta idea a su escala, uniendo su tecnología con el conocimiento de una universidad o de un cliente industrial."
+      ],
+      "published": "2026-12-26T05:51:18.484651+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/kintai-cierra-una-linea-de-hasta-250-millones-con-pollen-street-ca-f533599d.html",
       "tag": "Financiación",
       "title": "Kintai cierra una línea de hasta 250 millones con Pollen Street Capital para adelantar cobros a pymes",

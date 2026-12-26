@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -280,28 +280,28 @@
       "checked": "2026-11-23"
     },
     {
-      "name": "Ayudas para el crecimiento de autónomos y microempresas",
+      "name": "Ayudas para el crecimiento o consolidación de autónomos y microempresas (plazo 2027)",
       "org": "Comunidad de Madrid",
       "scope": "Madrid",
       "type": "Subvención",
       "amount": "Ayudas directas de hasta 150.000 €",
-      "for": "Autónomos y microempresas madrileñas con proyectos de crecimiento o consolidación. El próximo plazo de solicitud está previsto del 1 al 31 de enero de 2027.",
+      "for": "Autónomos y microempresas de hasta 9 personas con al menos 3 años de actividad en la Comunidad de Madrid y un plan de crecimiento a ejecutar en 18 meses. Plazo del 1 al 31 de enero de 2027; el crédito de 2026 se agotó en diciembre, así que conviene confirmar la dotación de 2027.",
       "deadline": "2027-01-31",
       "opens": "2027-01-01",
       "status": "proxima",
-      "url": "https://sede.comunidad.madrid/perfil/emprendedores?page=11",
+      "url": "https://sede.comunidad.madrid/ayudas-becas-subvenciones/crecimiento-autonomos-microempresas",
       "sources": [
         [
-          "Sede Comunidad de Madrid",
-          "https://sede.comunidad.madrid/perfil/emprendedores?page=11"
+          "Comunidad de Madrid (sede electrónica)",
+          "https://sede.comunidad.madrid/ayudas-becas-subvenciones/crecimiento-autonomos-microempresas"
         ],
         [
-          "Comunidad de Madrid",
-          "https://www.comunidad.madrid/node/113415"
+          "Comunidad de Madrid (nota de prensa)",
+          "https://www.comunidad.madrid/press-releases/download/116104"
         ]
       ],
       "tool": "15_escenarios",
-      "checked": "2026-11-23"
+      "checked": "2026-12-26"
     },
     {
       "name": "Incentivos al inicio de actividad de nuevos autónomos",
@@ -1250,6 +1250,73 @@
       ],
       "tool": "17_impacto_positivo",
       "checked": "2026-12-25"
+    },
+    {
+      "name": "Línea ENISA Audiovisual 2026: préstamos participativos para pymes audiovisuales y de videojuegos",
+      "org": "ENISA y Ministerio para la Transformación Digital y de la Función Pública",
+      "scope": "España",
+      "type": "Préstamo",
+      "amount": "Préstamos participativos de 25.000 a 1.500.000 euros, con hasta 10 años de plazo y hasta 7 de carencia, de una línea dotada con 2,5 millones.",
+      "for": "Pequeñas y medianas empresas del sector audiovisual y de los videojuegos con domicilio social en España, con un proyecto viable e innovador con fuerte componente digital. Se solicita en línea en el portal de clientes de ENISA mientras haya fondos.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26627.pdf",
+      "sources": [
+        [
+          "BOE-A-2026-26627",
+          "https://www.boe.es/boe/dias/2026/12/19/pdfs/BOE-A-2026-26627.pdf"
+        ],
+        [
+          "Ministerio para la Transformación Digital (nota de prensa)",
+          "https://digital.gob.es/content/dam/portal-mtdfp/comunicacion/comunicacion_sedia/2026/2026-12-22/261222NPEnisaAudiovisual.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Premios al Trabajo Autónomo en Andalucía 2026",
+      "org": "Junta de Andalucía, Consejería de Empleo, Empresa y Trabajo Autónomo",
+      "scope": "Andalucía",
+      "type": "Programa",
+      "amount": "4.800 euros por categoría premiada, además de trofeo y diploma.",
+      "for": "Personas trabajadoras autónomas de Andalucía que cumplan los requisitos de la Orden de 29 de octubre de 2025. Cada persona solo puede presentarse a una categoría. Solicitud solo por vía electrónica.",
+      "deadline": "2027-01-29",
+      "status": "abierta",
+      "url": "https://juntadeandalucia.es/boja/2026/233/2",
+      "sources": [
+        [
+          "BOJA nº 233, 2 de diciembre de 2026",
+          "https://juntadeandalucia.es/boja/2026/233/2"
+        ],
+        [
+          "La Administración al Día (INAP)",
+          "https://laadministracionaldia.inap.es/noticia.asp?id=1271751"
+        ]
+      ],
+      "tool": "14_plan_negocio",
+      "checked": "2026-12-26"
+    },
+    {
+      "name": "Premios Rural Emprende 2027 (5ª edición)",
+      "org": "Embou, Fundación Caja Rural de Aragón y Corporación Aragonesa de Radio y Televisión (CARTV)",
+      "scope": "Aragón",
+      "area": "Municipios de menos de 25.000 habitantes",
+      "type": "Programa",
+      "amount": "7.000 euros en total (4.000 a la mejor nueva iniciativa y 3.000 a la evolución empresarial), más campaña en Aragón TV y Aragón Radio, mentoría financiera y asesoría.",
+      "for": "Personas mayores de edad, autónomos y empresas con sede o actividad en municipios aragoneses de menos de 25.000 habitantes. Categoría nueva iniciativa: negocios de menos de 12 meses a 1 de febrero de 2027. Categoría evolución: al menos 12 meses y una mejora tecnológica o de sostenibilidad en el último año.",
+      "deadline": "2027-03-07",
+      "opens": "2027-02-01",
+      "status": "proxima",
+      "url": "https://www.aragonplay.es/cartv/sala-de-prensa/rural-emprende-convoca-quinta-edicion-nuevas-categorias-impulsar-negocios-pueblos-aragon.html",
+      "sources": [
+        [
+          "CARTV (sala de prensa)",
+          "https://www.aragonplay.es/cartv/sala-de-prensa/rural-emprende-convoca-quinta-edicion-nuevas-categorias-impulsar-negocios-pueblos-aragon.html"
+        ]
+      ],
+      "tool": "17_impacto_positivo",
+      "checked": "2026-12-26"
     }
   ]
 }
