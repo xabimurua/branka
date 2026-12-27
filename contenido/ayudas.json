@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -48,27 +48,31 @@
       "checked": "2026-11-23"
     },
     {
-      "name": "EIC Accelerator",
+      "name": "EIC Accelerator Open 2027",
       "org": "Consejo Europeo de Innovación (UE)",
       "scope": "Europa",
       "type": "Mixta",
-      "amount": "Subvención de hasta 2,5 M€ y/o inversión en capital",
-      "for": "Startups y pymes con innovaciones de alto riesgo y alto impacto. La propuesta corta (fase 1) se puede enviar en cualquier momento; las fechas de la propuesta completa de 2027 están pendientes de publicar.",
-      "deadline": null,
-      "status": "permanente",
+      "amount": "Subvención de hasta 2,5 M€ (fases TRL 6-8) e inversión en capital o cuasicapital de 1 a 10 M€; presupuesto de 428 M€ en 2027",
+      "for": "Startups y pymes (también personas que vayan a crear una en la UE o países asociados, y small mid-caps de hasta 499 empleados solo para inversión) con innovaciones de alto riesgo en cualquier tecnología. La propuesta corta se envía en cualquier momento; las propuestas completas se evalúan en los cortes del 20/01, 17/03, 01/09 y 04/11/2027.",
+      "deadline": "2027-11-04",
+      "status": "abierta",
       "url": "https://eic.ec.europa.eu/eic-accelerator_en",
       "sources": [
         [
-          "EIC",
+          "EIC · Accelerator",
           "https://eic.ec.europa.eu/eic-accelerator_en"
         ],
         [
-          "USI",
-          "https://www.usi.ch/en/feeds/33615"
+          "EIC · Oportunidades de financiación 2027",
+          "https://eic.ec.europa.eu/eic-funding-opportunities/eic-funding-opportunities-2027_en"
+        ],
+        [
+          "FFG · EIC Accelerator Open 2027",
+          "https://www.ffg.at/europa/heu/eic/calls/accelerator_open_2027"
         ]
       ],
       "tool": "21_estrategia_de_ronda_de_inversion",
-      "checked": "2026-11-23"
+      "checked": "2026-12-27"
     },
     {
       "name": "Ayudas de Lanbide a personas emprendedoras 2026",
@@ -881,18 +885,22 @@
       "scope": "Extremadura",
       "type": "Subvención",
       "amount": "Para pymes, el 80% de una inversión subvencionable de hasta 120.000 € (sin IVA); para grandes empresas, el 50% hasta 200.000 €. Presupuesto de 2,5 M€ para pymes y 1 M€ para grandes empresas.",
-      "for": "Empresas con centro productivo en Extremadura y al menos 5 trabajadores de media. Las creadas después del 1/1/2020 quedan exentas de ese mínimo si están certificadas como startup por ENISA, son pyme innovadora o su proyecto viene de un I+D+i con fondos públicos. Plazo de un mes desde la publicación en el DOE del 23/11/2026.",
-      "deadline": null,
-      "status": "consultar",
+      "for": "Empresas con centro productivo en Extremadura y al menos 5 trabajadores de media. Las creadas después del 1/1/2020 quedan exentas de ese mínimo si están certificadas como startup por ENISA, son pyme innovadora o su proyecto viene de un I+D+i con fondos públicos. El plazo de esta segunda convocatoria terminó el 23/12/2026.",
+      "deadline": "2026-12-23",
+      "status": "cerrada",
       "url": "https://doe.juntaex.es/pdfs/doe/2026/2250o/26062895.pdf",
       "sources": [
         [
           "DOE nº 225, 23/11/2026, convocatoria GoToMarket",
           "https://doe.juntaex.es/pdfs/doe/2026/2250o/26062895.pdf"
+        ],
+        [
+          "Extremadura Empresarial · GoToMarket",
+          "https://gotomarket.extremaduraempresarial.es/"
         ]
       ],
       "tool": "39_experimentos_y_validacion_de_mvp",
-      "checked": "2026-12-20"
+      "checked": "2026-12-27"
     },
     {
       "name": "Fondo Crecimiento Emprendedores Innovadores (SRP)",
@@ -1024,7 +1032,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-21"
+      "checked": "2026-12-27"
     },
     {
       "name": "Cheque de Innovación Europa 2026",
@@ -1317,6 +1325,86 @@
       ],
       "tool": "17_impacto_positivo",
       "checked": "2026-12-26"
+    },
+    {
+      "name": "EIC Accelerator Challenges 2027",
+      "org": "Consejo Europeo de Innovación (EIC) · Horizonte Europa",
+      "scope": "Europa",
+      "type": "Mixta",
+      "amount": "Subvención de hasta 2,5 M€ (70 % de los costes de desarrollo TRL 6-8) e inversión en capital de hasta 10 M€; presupuesto de 150 M€ en 2027",
+      "for": "Startups y pymes (incluidas spin-offs), personas que vayan a crear una pyme y mid-caps de hasta 499 empleados (solo TRL 9) con tecnologías en los retos fijados para 2027: observación oceánica in situ, tecnologías para centrales de fusión, ciudades climáticamente neutras e inteligentes, y retirada de carbono y circularidad. Mismos cortes que el Accelerator Open: 20/01, 17/03, 01/09 y 04/11/2027.",
+      "deadline": "2027-11-04",
+      "status": "abierta",
+      "url": "https://eic.ec.europa.eu/eic-accelerator_en",
+      "sources": [
+        [
+          "EIC · Accelerator",
+          "https://eic.ec.europa.eu/eic-accelerator_en"
+        ],
+        [
+          "FFG · EIC Accelerator Challenges 2027",
+          "https://www.ffg.at/en/call/horizon-europe-european-innovation-council-eic-accelerator-challenges-2027"
+        ]
+      ],
+      "tool": "03_tecnologia_disruptiva",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Incentivos Autonómicos a la Inversión Empresarial 2026",
+      "org": "Junta de Extremadura · Extremadura Empresarial",
+      "scope": "Extremadura",
+      "type": "Subvención",
+      "amount": "Hasta el 50 % de la inversión subvencionable en pequeñas empresas, el 40 % en medianas y el 30 % en grandes, con más intensidad en sectores prioritarios; inversión mínima de 25.000 €",
+      "for": "Empresas, sobre todo pymes, que abran un centro de trabajo en Extremadura o amplíen, modernicen o trasladen uno existente. Modalidades: inversión por actividad, relevo generacional (continuidad de negocios por jubilación, incapacidad o fallecimiento del titular) y digitalización y empresa 4.0. La solicitud, electrónica, debe presentarse antes de empezar la inversión.",
+      "deadline": "2026-12-31",
+      "status": "abierta",
+      "url": "https://incentivos.extremaduraempresarial.es/",
+      "sources": [
+        [
+          "Extremadura Empresarial",
+          "https://www.extremaduraempresarial.es/2026/12/17/ultimos-dias-para-solicitar-los-incentivos-autonomicos-a-la-inversion-empresarial-en-extremadura/"
+        ]
+      ],
+      "tool": "14_plan_negocio",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "FoodLab 2027 (2ª edición): laboratorio de innovación agroalimentaria",
+      "org": "Junta de Extremadura y CTAEX (Centro Tecnológico Nacional Agroalimentario)",
+      "scope": "Extremadura",
+      "type": "Programa",
+      "amount": "Gratuito: seis meses de asesoramiento especializado, acompañamiento individual, formación y acceso a los laboratorios y la planta piloto de CTAEX para 10 proyectos",
+      "for": "Empresas, personas emprendedoras y startups que quieran crear un producto agroalimentario, mejorar un proceso productivo o probar su potencial comercial en agricultura 4.0, biomateriales, alimentación del futuro, aprovechamiento de subproductos, agroindustria inteligente o descarbonización.",
+      "deadline": "2027-01-22",
+      "status": "abierta",
+      "url": "https://www.extremaduraempresarial.es/2026/12/17/convocatoria-abierta-foodlab-seleccionara-diez-proyectos-para-impulsar-nuevos-productos-y-procesos-agroalimentarios/",
+      "sources": [
+        [
+          "Extremadura Empresarial",
+          "https://www.extremaduraempresarial.es/2026/12/17/convocatoria-abierta-foodlab-seleccionara-diez-proyectos-para-impulsar-nuevos-productos-y-procesos-agroalimentarios/"
+        ]
+      ],
+      "tool": "39_experimentos_y_validacion_de_mvp",
+      "checked": "2026-12-27"
+    },
+    {
+      "name": "Premios EmprendeXXI 2027 (fase territorial de Extremadura)",
+      "org": "CaixaBank (DayOne) y ENISA, con la colaboración de la Junta de Extremadura",
+      "scope": "Extremadura",
+      "type": "Programa",
+      "amount": "6.000 € a la empresa ganadora en Extremadura, con formación y mentoría; en la fase nacional, 15.000 € por cada uno de los nueve retos y dos accésits de 9.000 € (impacto social e innovación disruptiva)",
+      "for": "Empresas innovadoras y de base tecnológica constituidas a partir del 1 de enero de 2023. Las ganadoras territoriales se anuncian entre febrero y abril de 2027 y pasan a la fase nacional.",
+      "deadline": "2027-01-22",
+      "status": "abierta",
+      "url": "https://www.extremaduraempresarial.es/2026/12/17/hasta-15-000-euros-de-premio-para-startups-en-los-premios-emprendexxi/",
+      "sources": [
+        [
+          "Extremadura Empresarial",
+          "https://www.extremaduraempresarial.es/2026/12/17/hasta-15-000-euros-de-premio-para-startups-en-los-premios-emprendexxi/"
+        ]
+      ],
+      "tool": "22_pitch_deck_para_inversores",
+      "checked": "2026-12-27"
     }
   ]
 }

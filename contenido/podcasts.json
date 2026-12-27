@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:51:18.484651+00:00",
+  "updated": "2026-12-27T05:49:02.251513+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "How To Build The Future: Supabase",
+      "show": "Y Combinator Startup Podcast",
+      "lang": "EN",
+      "why": "Los cofundadores de Supabase cuentan cómo crecieron dando a los desarrolladores una base de datos fácil de usar y por qué ahora son agentes de IA quienes crean la mayoría de sus nuevas bases de datos: una clase sobre producto y distribución.",
+      "tool": "11_product_market_fit",
+      "url": "https://podcasts.apple.com/us/podcast/how-to-build-the-future-supabase/id1236907421?i=1000805711747",
+      "published": "2026-12-04T00:00:00+00:00",
+      "added": "2026-12-27"
+    },
     {
       "title": "Así venden las grandes tecnológicas sin contratar a miles de comerciales",
       "show": "Itnig Podcast",

@@ -1,6 +1,98 @@
 {
   "items": [
     {
+      "url": "/noticias/einride-consigue-mas-de-20-millones-de-dolares-sin-ceder-acciones--c0eb5c46.html",
+      "tag": "Financiación",
+      "title": "Einride consigue más de 20 millones de dólares sin ceder acciones gracias a un contrato con un cliente",
+      "body": "La empresa sueca de transporte eléctrico y autónomo ha cerrado una financiación no dilutiva de más de 20 millones de dólares respaldada por un nuevo contrato de cliente, que usará para operar y crecer sin emitir acciones.",
+      "lesson": "Un contrato firmado con un cliente no solo es ingreso futuro: también puede ser la garantía que convenza a un financiador. Cuando los ingresos son recurrentes y están por escrito, hay alternativas a vender parte de la empresa para conseguir caja.",
+      "action": "Haz una lista de tus contratos y pedidos recurrentes firmados, suma lo que te garantizan en los próximos 12 meses y pregunta a tu banco o a una fintech qué financiación podrían darte con ellos como respaldo.",
+      "tool": "18_mapa_de_financiacion",
+      "sources": [
+        [
+          "GlobeNewswire (nota de Einride)",
+          "https://www.globenewswire.com/news-release/2026/12/22/3425823/0/en/einride-secures-more-than-20-million-in-non-dilutive-financing-backed-by-a-customer-contract.html"
+        ],
+        [
+          "Grafa",
+          "https://grafa.com/en/news/united-states/einride-secures-20-million-non-dilutive-financing"
+        ]
+      ],
+      "paragraphs": [
+        "Einride, la compañía nacida en Estocolmo en 2016 que opera camiones eléctricos y vehículos autónomos de mercancías, anunció el 22 de diciembre que ha asegurado más de 20 millones de dólares en financiación no dilutiva. Es decir, dinero que llega sin que la empresa tenga que emitir nuevas acciones ni repartir más su propiedad.",
+        "Lo llamativo es la garantía: la operación está respaldada por un nuevo contrato con un cliente. El financiador adelanta capital apoyándose en los ingresos que ese contrato generará. La empresa no ha desvelado quién pone el dinero ni las condiciones, pero sí que trabaja con sus socios financieros para repetir la fórmula con otros contratos, nuevos y existentes.",
+        "Einride funciona con un modelo doble: vende capacidad de transporte como servicio y ofrece una plataforma de software para gestionar flotas. Según sus propios datos, en noviembre tenía unos 167 millones de dólares de ingresos anuales contratados, un 76 % más que a final de junio, aunque avisa de que esa cifra depende de condiciones y no equivale a ingresos contables.",
+        "La compañía cotiza en el Nasdaq y aspira a alcanzar una facturación anualizada de unos 250 millones de dólares a final de 2027 y a dejar de quemar caja en 2028. Su consejero delegado, Roozbeh Charli, resumió la idea en que una base de clientes creciente les da más formas de financiar la expansión.",
+        "Para quien empieza, la lección no depende del tamaño. Los préstamos ligados a ingresos, el factoring de facturas o la financiación basada en contratos existen también para pymes. La condición es la misma que en Einride: tener ingresos previsibles, firmados y fáciles de demostrar."
+      ],
+      "published": "2026-12-27T05:49:02.251513+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/plaud-levanta-73-millones-y-supera-los-1-000-millones-de-valoracio-4cd70d1f.html",
+      "tag": "Inteligencia artificial",
+      "title": "Plaud levanta 73 millones y supera los 1.000 millones de valoración con su grabadora de notas con IA",
+      "body": "La empresa de San Francisco que fabrica grabadoras que transcriben y resumen reuniones con IA ha cerrado una Serie A de 73 millones de dólares con Vertex Ventures y Carbide Ventures y prevé vender unos 560 millones en 2026.",
+      "lesson": "Plaud demuestra que el hardware sencillo puede ser la puerta de entrada a un negocio de IA con suscripción. Pero también recuerda que, si tu producto toca datos de otras personas, el consentimiento y la privacidad forman parte del producto, no son un trámite.",
+      "action": "Si tu producto graba, procesa o guarda datos de terceros, escribe hoy en una página qué datos recoges, cómo pides permiso y quién puede verlos, y revísalo con alguien que conozca el RGPD.",
+      "tool": "36_datos_privacidad_y_riesgos_de_ia",
+      "sources": [
+        [
+          "Entrepreneur Loop",
+          "https://entrepreneurloop.com/plaud-73-million-series-a-ai-note-taker-1-billion-valuation/"
+        ],
+        [
+          "Dealroom",
+          "https://dealroom.co/news/183768-plaud-raises-73m-series-a-to-scale-its-ai-note-taking-hardware/"
+        ],
+        [
+          "Silicon Valley Investclub",
+          "https://siliconvalleyinvestclub.com/2026/12/23/plaud-raises-73-million-at-a-1-billion-valuation/"
+        ]
+      ],
+      "paragraphs": [
+        "Plaud, fundada en 2021 en San Francisco por Nathan Xu y Charles Liu, ha cerrado una ronda Serie A de 73 millones de dólares en la que participan Vertex Ventures y Carbide Ventures. Su consejero delegado sitúa la valoración por encima de los 1.000 millones de dólares.",
+        "La empresa vende pequeños dispositivos que graban conversaciones presenciales y las convierten en transcripciones y resúmenes con IA: una grabadora del tamaño de una tarjeta que se pega al móvil, un colgante y, desde este año, unos auriculares. Combina la venta del aparato con planes de suscripción de 100 y 240 dólares al año.",
+        "Las cifras que da la propia compañía, sin auditar, muestran un crecimiento muy rápido: 70 millones de dólares de ventas en 2024, 280 millones en 2025 y una previsión de unos 560 millones en 2026. Dice tener más de 3 millones de usuarios y más de 8.000 clientes empresariales, la mayoría pequeños negocios.",
+        "Antes de lanzar su primer producto en 2023, Plaud se apoyó en campañas de crowdfunding. Hoy compite con aplicaciones de notas con IA como Granola y su apuesta, según Xu, es ganar los flujos de trabajo presenciales de las empresas, donde hoy no llega el software de videollamadas.",
+        "El gran reto es el consentimiento. En lugares como California grabar una conversación confidencial sin permiso de todos es delito, y la propia Plaud pide a sus usuarios que avisen antes de grabar. La empresa asegura que no usa las conversaciones para entrenar modelos salvo que el usuario lo acepte."
+      ],
+      "published": "2026-12-27T05:49:02.251513+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/la-vienesa-earendil-capta-25-millones-para-convertir-su-agente-de--e16d118d.html",
+      "tag": "Inteligencia artificial",
+      "title": "La vienesa Earendil capta 25 millones para convertir su agente de IA de código abierto en un negocio",
+      "body": "Earendil, la startup de Viena cofundada por Armin Ronacher, creador de Flask, ha levantado una ronda semilla de 25 millones de dólares liderada por USV, Accel y Balderton y lanza Pi Roam, una plataforma para crear y compartir agentes.",
+      "lesson": "El código abierto puede ser la mejor herramienta de distribución: Earendil regala su producto base y cobra por la infraestructura que lo hace más cómodo y barato de usar. El valor está en decidir con claridad qué es gratis y qué resuelve un problema por el que alguien pagará.",
+      "action": "Dibuja en una hoja qué parte de tu producto darías gratis para atraer usuarios y qué servicio añadido cobrarías, y pregunta a tres clientes potenciales por cuál de las dos pagarían.",
+      "tool": "09_business_model_canvas",
+      "sources": [
+        [
+          "TechCrunch",
+          "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+        ],
+        [
+          "SiliconANGLE",
+          "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding/"
+        ],
+        [
+          "Trending Topics",
+          "https://www.trendingtopics.eu/earendil-funding-25-million-dollars/"
+        ]
+      ],
+      "paragraphs": [
+        "Earendil, una empresa fundada en Viena en 2025, anunció el 21 de diciembre una ronda semilla de 25 millones de dólares, unos 23 millones de euros. La lideran los fondos Union Square Ventures, Accel y Balderton, y participan como inversores particulares fundadores de empresas como Shopify, Cohere, Slack, Sentry, n8n o Revolut.",
+        "Detrás está Armin Ronacher, conocido por crear el framework de Python Flask y por dirigir durante años la ingeniería de Sentry en Viena. El consejero delegado es Colin Daymond Hanna, que procede de Balderton, y la empresa está constituida como corporación de beneficio público.",
+        "Su producto central es Pi, un arnés de código abierto: el software que convierte un modelo de lenguaje en un agente capaz de usar herramientas. Es gratuito y, según la compañía, empresas como Cloudflare, Hugging Face o Vercel construyen sobre él. Junto con la ronda han lanzado Pi Roam, en versión alfa, para que varias personas creen, compartan y ejecuten agentes juntas.",
+        "El dinero llega a través de Radius, un servicio de pago opcional que añade inferencia, control de presupuestos de uso de modelos, almacenamiento y extensiones a medida. Es el mismo esquema que han seguido otras empresas de código abierto: el núcleo es libre y la empresa cobra por operarlo mejor.",
+        "La ronda servirá para ampliar el equipo y construir negocio alrededor del software. Las cifras de uso que maneja la empresa, como millones de descargas semanales, son propias y no se han verificado de forma independiente, algo a tener en cuenta al leer cualquier anuncio de ronda."
+      ],
+      "published": "2026-12-27T05:49:02.251513+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/bionit-labs-capta-6-7-millones-para-llevar-su-mano-bionica-de-las--a005f966.html",
       "tag": "Financiación",
       "title": "BionIT Labs capta 6,7 millones para llevar su mano biónica de las prótesis a los robots humanoides",
