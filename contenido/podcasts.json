@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:49:02.251513+00:00",
+  "updated": "2026-12-28T05:53:27.588180+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "83. ¿Es más fácil emprender la segunda vez? - Xoul",
+      "show": "Startupeando",
+      "lang": "ES",
+      "why": "Alejo Miragaya, cofundador de Viapool, cuenta qué cambia al montar una segunda startup tras vender la primera: qué aprendizajes se trasladan y qué sigue siendo igual de difícil.",
+      "tool": "39_experimentos_y_validacion_de_mvp",
+      "url": "https://www.ivoox.com/en/83-es-mas-facil-emprender-segunda-vez-audios-mp3_rf_185381343_1.html",
+      "published": "2026-12-15T00:00:00+00:00",
+      "added": "2026-12-28"
+    },
     {
       "title": "How To Build The Future: Supabase",
       "show": "Y Combinator Startup Podcast",

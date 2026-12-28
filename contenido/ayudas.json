@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -681,7 +681,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-23"
+      "checked": "2026-12-28"
     },
     {
       "name": "Fomento del empleo y autoempleo, convocatoria extraordinaria 2026",
@@ -1405,6 +1405,92 @@
       ],
       "tool": "22_pitch_deck_para_inversores",
       "checked": "2026-12-27"
+    },
+    {
+      "name": "Ayudas a proyectos empresariales innovadores FEDER, 9ª convocatoria (2027)",
+      "org": "Ciudad Autónoma de Ceuta · PROCESA",
+      "scope": "Ceuta",
+      "type": "Subvención",
+      "amount": "Porcentaje de la inversión subvencionable: base del 25 % más hasta un 30 % adicional según sector, con tope del 50 % para micro y pequeñas empresas y del 40 % para medianas; 350.000 € en total.",
+      "for": "Pymes que creen un establecimiento nuevo o amplíen o modernicen uno existente en Ceuta (industria, comercio o servicios), con componente tecnológico o innovador y que inviertan, mantengan o creen empleo.",
+      "deadline": "2027-08-31",
+      "opens": "2027-05-03",
+      "status": "proxima",
+      "url": "https://elfarodeceuta.es/wp-content/uploads/2026/12/BOCCE_6678_15-12-2026.pdf",
+      "sources": [
+        [
+          "BOCCE nº 6.678, 15-12-2026 (BDNS 947272)",
+          "https://elfarodeceuta.es/wp-content/uploads/2026/12/BOCCE_6678_15-12-2026.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-28"
+    },
+    {
+      "name": "Compensación de cuotas por inicio de actividad como autónomo, anualidad 2027",
+      "org": "Govern de les Illes Balears · Consejería de Empresa, Autónomos y Energía",
+      "scope": "Illes Balears",
+      "type": "Subvención",
+      "amount": "Compensa la cuota de autónomo: hasta 80 €/mes durante los dos primeros años de cuota reducida y el 50 % de la cuota (máximo 175 €) el tercer año; 1,59 M€ por anualidad.",
+      "for": "Personas residentes y empadronadas en Baleares, con domicilio fiscal allí, dadas de alta sin interrupción en el RETA o en una mutualidad colegial y al corriente con Hacienda y la Seguridad Social. No incluye socios de cooperativas ni de sociedades laborales.",
+      "deadline": "2027-06-10",
+      "opens": "2027-05-10",
+      "status": "proxima",
+      "url": "https://www.caib.es/seucaib/es/tramites/tramite/6315318",
+      "sources": [
+        [
+          "BOIB núm. 59, 10-05-2025 (convocatoria 2025-2027)",
+          "https://www.caib.es/seucaib/ca/arxiuServlet?id=6338974"
+        ],
+        [
+          "Sede electrónica CAIB",
+          "https://www.caib.es/seucaib/es/tramites/tramite/6315318"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-28"
+    },
+    {
+      "name": "Puesta en marcha de nuevos establecimientos industriales 2026",
+      "org": "Junta de Comunidades de Castilla-La Mancha · Consejería de Economía, Empresas y Empleo",
+      "scope": "Castilla-La Mancha",
+      "type": "Subvención",
+      "amount": "Hasta el 100 % del gasto, con tope de 80.000, 90.000 o 100.000 € según puntuación (de minimis); 6 M€ en total para 2026-2028.",
+      "for": "Pymes con ánimo de lucro, cooperativas de trabajo asociado y sociedades laborales que abran un establecimiento industrial (sección C del CNAE) en Castilla-La Mancha. No pueden pedirla personas físicas, comunidades de bienes ni sociedades civiles. Se concede por orden de entrada mientras haya crédito.",
+      "deadline": "2027-07-05",
+      "status": "abierta",
+      "url": "https://www.jccm.es/index.php/tramites/1023856",
+      "sources": [
+        [
+          "JCCM, ficha del trámite (BDNS 932454)",
+          "https://www.jccm.es/index.php/tramites/1023856"
+        ],
+        [
+          "Acuerdo del Consejo de Gobierno 29-09-2026",
+          "https://www.castillalamancha.es/gobierno/acuerdosdegobierno/2026-09-29"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-28"
+    },
+    {
+      "name": "Digitalización básica de microempresas de Castilla y León 2026-2027",
+      "org": "Junta de Castilla y León · ICECYL",
+      "scope": "Castilla y León",
+      "type": "Subvención",
+      "amount": "1.200, 1.500 o 1.800 € a fondo perdido según el gasto, con un proyecto mínimo de 1.500 € sin impuestos.",
+      "for": "Microempresas (menos de 10 personas y hasta 2 M€ de facturación o balance), incluidas personas autónomas, con domicilio social o centro de trabajo en Castilla y León. Excluye algunas formas jurídicas y sectores como programación o telecomunicaciones.",
+      "deadline": "2027-02-15",
+      "status": "abierta",
+      "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285693554264/Propuesta",
+      "sources": [
+        [
+          "Tramita Castilla y León (BOCyL 28-10-2026, BDNS 937837)",
+          "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285693554264/Propuesta"
+        ]
+      ],
+      "tool": "32_mapa_de_procesos_para_automatizar_con_ia",
+      "checked": "2026-12-28"
     }
   ]
 }

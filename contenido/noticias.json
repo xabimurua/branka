@@ -1,6 +1,70 @@
 {
   "items": [
     {
+      "url": "/noticias/las-startups-espanolas-superan-los-5-000-millones-de-inversion-en--a1024120.html",
+      "tag": "Financiación",
+      "title": "Las startups españolas superan los 5.000 millones de inversión en 2026, pero 19 megarrondas se llevan el 70%",
+      "body": "Los datos del Observatorio de Start Up de la Fundación Innovación Bankinter, publicados por Expansión, sitúan la inversión de 2026 por encima de 5.000 millones, un 66% más que el año anterior, con más de 330 operaciones contadas hasta el 18 de diciembre.",
+      "lesson": "Que el dinero crezca no significa que llegue igual a todos: el capital se concentra en pocas operaciones enormes y la financiación de las primeras fases es más irregular. Quien empieza compite por rondas pequeñas y debe llegar con pruebas, no solo con una buena historia.",
+      "action": "Antes de buscar inversión, apunta en una hoja tres métricas que demuestren tracción real (clientes que pagan, retención o crecimiento mensual) y cuánto necesitas para llegar al siguiente hito.",
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "sources": [
+        [
+          "Forbes España",
+          "https://forbes.es/economia/1093836/startups-espanolas-financiacion-2026/"
+        ],
+        [
+          "El Ecosistema Startup",
+          "https://ecosistemastartup.com/startups-espanolas-5-000me-y-19-megarrondas-en-2026/"
+        ],
+        [
+          "El Ecosistema Startup (datos a septiembre)",
+          "https://ecosistemastartup.com/inversion-startup-espana-2026-software-y-espacio-lideran/"
+        ]
+      ],
+      "paragraphs": [
+        "El ecosistema emprendedor español cierra 2026 con su mejor año en inversión. Según el análisis que Expansión publicó en su suplemento Start Up con datos del Observatorio de la Fundación Innovación Bankinter, las startups españolas han captado más de 5.000 millones de euros, un 66% más que el ejercicio anterior. El recuento llega hasta el 18 de diciembre, así que la cifra final todavía puede moverse algo.",
+        "El número de operaciones crece mucho menos que el dinero: algo más de 330 rondas, un 7% más que en 2025. La diferencia se explica por el tamaño medio de cada ronda, que sube un 75% hasta unos 16,5 millones. Detrás de ese salto están 19 megarrondas de 50 millones o más, que concentran alrededor del 70% de todo el capital del año.",
+        "Las operaciones más grandes tienen nombres conocidos: ID Finance con 545 millones entre deuda y capital, Multiverse Computing con hasta 500 millones y estatus de unicornio, Open Cosmos con 300 millones y PLD Space con 288 millones. El espacio suma 910 millones en 13 operaciones, el software y la computación supera los 1.000 millones en 66 rondas, el doble que el año pasado, y fintech e insurtech reúnen 859 millones.",
+        "Los datos hasta septiembre del mismo observatorio ayudan a leer la letra pequeña. Sin las megarrondas, la inversión de los nueve primeros meses bajaba un 8% respecto al año anterior. Las rondas semilla crecieron un 22% y fueron el 38% de las operaciones, mientras que el presemilla cayó un 29% y las Series C un 35%. Barcelona y Madrid captaron cada una algo más de 1.100 millones, y el resto de España también creció con fuerza.",
+        "Para quien está empezando, la foto tiene dos lecturas. La buena: hay más dinero que nunca y la fase semilla está activa. La menos buena: el capital se reparte de forma muy desigual y las primerísimas rondas son más difíciles. Conviene preparar la búsqueda de financiación pronto, combinar fuentes (ayudas públicas, préstamos, business angels) y llegar a la conversación con inversores con datos que demuestren que el negocio funciona."
+      ],
+      "published": "2026-12-28T05:53:27.588180+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/apkudo-capta-105-millones-de-dolares-para-dar-un-pasaporte-a-los-m-fe8970d0.html",
+      "tag": "Impacto social",
+      "title": "Apkudo capta 105 millones de dólares para dar un 'pasaporte' a los móviles usados y alargar su vida",
+      "body": "La empresa de Baltimore, que prueba y clasifica dispositivos usados para programas de recompra, ha cerrado 105 millones de dólares con MUFG y Grotech Ventures para ampliar su plataforma Device Passport y sus herramientas de IA.",
+      "lesson": "La economía circular puede ser un gran negocio cuando conviertes un problema físico (millones de aparatos de segunda mano) en datos fiables. Quien controla la información sobre el estado y el historial de un producto puede decidir qué se repara, qué se revende y qué se recicla.",
+      "action": "Piensa qué dato sobre tus productos o clientes acumulas sin aprovecharlo y escribe una frase sobre cómo podría ayudar a otro actor de tu sector a tomar mejores decisiones.",
+      "tool": "17_impacto_positivo",
+      "sources": [
+        [
+          "The Next Web",
+          "https://thenextweb.com/news/apkudo-105m-device-passport-mufg-grotech"
+        ],
+        [
+          "Citybiz",
+          "https://www.citybiz.co/article/949979/baltimores-apkudo-raises-105-million-to-expand-ai-and-device-passport-platform/"
+        ],
+        [
+          "Pulse 2.0",
+          "https://pulse2.com/apkudo-raises-105-million-to-scale-device-passport-platform-and-ai-capabilities/"
+        ]
+      ],
+      "paragraphs": [
+        "Apkudo, una empresa de Baltimore (Estados Unidos) dirigida por Josh Matthews, ha anunciado una financiación de 105 millones de dólares. La operación la encabezan el grupo financiero japonés MUFG y el fondo Grotech Ventures, con la participación de Harbert Growth Partners, Lavrock Ventures y MissionOG. La compañía no ha detallado qué parte es capital y qué parte es deuda, ni a qué valoración se ha hecho.",
+        "Su negocio está en el mercado de los dispositivos usados. Las operadoras de telefonía y otros socios usan su tecnología para gestionar programas de recompra: los móviles que entregan los clientes pasan por sistemas robotizados que comprueban su estado y los clasifican. Con esa información se decide qué hacer con cada aparato.",
+        "La pieza central es lo que llaman Device Passport, un registro del estado y la historia de cada dispositivo que se va actualizando cuando pasa por recompra, reacondicionamiento, seguros o reciclaje. Apkudo asegura que sus modelos de IA se han entrenado con datos de más de 80 millones de dispositivos y que sirven para elegir el siguiente paso que más valor da a cada aparato.",
+        "El dinero servirá para reforzar esas capacidades de IA, la infraestructura del pasaporte y su programa Powered by Apkudo, con el que fabricantes y proveedores de servicios pueden construir sobre su plataforma. Según los medios que han cubierto la operación, la idea es convertir esos datos en una ventaja que otros no puedan copiar fácilmente.",
+        "La lección va más allá de los móviles. Muchos negocios de impacto ambiental fracasan porque reutilizar o reparar sale caro y es incierto. Apkudo ataca justo esa incertidumbre con datos: si sabes exactamente en qué estado está un producto, puedes darle una segunda vida con menos riesgo. Para quien emprende en economía circular, medir y documentar bien puede ser tan importante como la propia operación física."
+      ],
+      "published": "2026-12-28T05:53:27.588180+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/einride-consigue-mas-de-20-millones-de-dolares-sin-ceder-acciones--c0eb5c46.html",
       "tag": "Financiación",
       "title": "Einride consigue más de 20 millones de dólares sin ceder acciones gracias a un contrato con un cliente",
