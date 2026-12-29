@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -714,16 +714,16 @@
       "amount": "Hasta 40.000 € por proyecto (55.000 € para jóvenes emprendedores), con hasta el 60% de la inversión y hasta 10.000 € para alquiler.",
       "for": "Pymes con domicilio fiscal en Melilla que se crean, amplían o diversifican. Excluye la construcción y las empresas creadas sobre todo para trabajar con la Administración. Sujeta a minimis.",
       "deadline": null,
-      "status": "consultar",
-      "url": "https://bomemelilla.es/bome/descargar/BOME-A-2026-1142.pdf",
+      "status": "cerrada",
+      "url": "https://bomemelilla.es/bome/descargar/BOME-A-2026-1141.pdf",
       "sources": [
         [
-          "BOME nº 6422 (13-10-2026)",
-          "https://bomemelilla.es/bome/descargar/BOME-A-2026-1142.pdf"
+          "BOME nº 6422 (13-10-2026), extracto de la convocatoria, BDNS 934621",
+          "https://bomemelilla.es/bome/descargar/BOME-A-2026-1141.pdf"
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-18"
+      "checked": "2026-12-29"
     },
     {
       "name": "ENISA Emprendedoras Digitales",
@@ -1120,8 +1120,7 @@
       "amount": "Al 80 % del coste: asistencia técnica para crear la empresa, hasta 3.000 € por puesto para la puesta en marcha (máx. 12.000 €) y hasta 12.000 € por nuevo puesto (ampliable a 21.000 €)",
       "for": "Entidades promotoras y empresas de inserción inscritas (o con calificación provisional) en el registro gallego, que contraten a personas desempleadas en riesgo de exclusión. Emprendimiento social. Se concede por orden de presentación hasta agotar el crédito de 1.945.000 €. El plazo empieza a las 9:00 del octavo día hábil tras la publicación en el DOG del 16/12/2026.",
       "deadline": "2027-08-31",
-      "opens": "2026-12-29",
-      "status": "proxima",
+      "status": "abierta",
       "url": "https://www.xunta.gal/dog/Publicados/2026/20261216/AnuncioG0767-031226-0001_es.html",
       "sources": [
         [
@@ -1130,7 +1129,7 @@
         ]
       ],
       "tool": "17_impacto_positivo",
-      "checked": "2026-12-24"
+      "checked": "2026-12-29"
     },
     {
       "name": "Incorporación de jóvenes a la actividad agraria 2027 (MR404A)",
@@ -1237,7 +1236,7 @@
         ]
       ],
       "tool": "21_estrategia_de_ronda_de_inversion",
-      "checked": "2026-12-25"
+      "checked": "2026-12-29"
     },
     {
       "name": "Subvenciones a proyectos de innovación social en Canarias, procedimiento 2028",
@@ -1491,6 +1490,75 @@
       ],
       "tool": "32_mapa_de_procesos_para_automatizar_con_ia",
       "checked": "2026-12-28"
+    },
+    {
+      "name": "Ayudas a la inversión en pymes industriales 2027",
+      "org": "Gobierno de Navarra · Departamento de Industria y de Transición Ecológica y Digital Empresarial",
+      "scope": "Navarra",
+      "type": "Subvención",
+      "amount": "Del 10 % al 20 % de la inversión según tamaño (20 % micro, 18 % pequeña, 10 % mediana), hasta 400.000 € por empresa; 11 M€ en total.",
+      "for": "Micro, pequeñas y medianas empresas industriales (manufactura, valorización de residuos, almacenaje y logística, información y comunicaciones) con establecimiento en Navarra que creen, amplíen, diversifiquen o transformen su producción. Inversión mínima de 15.000 € (micro), 50.000 € (pequeña) o 100.000 € (mediana) y no iniciada antes de pedir la ayuda.",
+      "deadline": "2027-02-26",
+      "status": "abierta",
+      "url": "https://www.navarra.es/es/tramites/on/-/line/ayudas-a-la-inversion-en-pymes-industriales-2027",
+      "sources": [
+        [
+          "BDNS 945896 (resumen de la convocatoria)",
+          "https://bm.consulting/es/crecimiento/convocatorias/945896/"
+        ],
+        [
+          "Ayming, ficha de la convocatoria 2027",
+          "https://www.ayming.es/buscador-de-ayudas/ayudas-inversion-pymes-industriales-navarra/"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "Incorporación de socios trabajadores a cooperativas y sociedades laborales (convocatoria 2026)",
+      "org": "Principado de Asturias · Consejería de Ciencia, Industria y Empleo",
+      "scope": "Asturias",
+      "type": "Subvención",
+      "amount": "10.000 € por persona incorporada a jornada completa (5.000 € si ya tenía contrato indefinido), +20 % por colectivo hasta un 60 % y 625 € por hijo menor de 3 años.",
+      "for": "Cooperativas de trabajo asociado y sociedades laborales que, entre el 1-7-2025 y el 31-12-2026, incorporaron como socio indefinido a una persona desempleada o con contrato temporal en la empresa, con al menos 1.000 € de capital suscrito y aumento del empleo indefinido.",
+      "deadline": "2027-01-11",
+      "status": "abierta",
+      "url": "https://www.idepa.es/detalle-ayuda/-/asset_publisher/EorU9gEBOv3g/content/ayuda-no-idepa-ayudas-a-las-cooperativas-y-sociedades-laborales-empresas-de-economia-social-por-la-incorporacion-de-socios-trabajadores-o-socios-de-1",
+      "sources": [
+        [
+          "IDEPA, ficha de la ayuda (extracto BOPA 11-12-2026)",
+          "https://www.idepa.es/detalle-ayuda/-/asset_publisher/EorU9gEBOv3g/content/ayuda-no-idepa-ayudas-a-las-cooperativas-y-sociedades-laborales-empresas-de-economia-social-por-la-incorporacion-de-socios-trabajadores-o-socios-de-1"
+        ],
+        [
+          "ASATA, convocatorias de economía social",
+          "https://asata.es/innovabes-ayudas-cooperativas-y-sociedades-laborales/"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-29"
+    },
+    {
+      "name": "Préstamos bonificados del IVF 2027 (IVF Pyme Inversión y líneas anticrisis)",
+      "org": "Generalitat Valenciana · Institut Valencià de Finances (IVF)",
+      "scope": "Comunitat Valenciana",
+      "type": "Préstamo",
+      "amount": "Bonificación del tipo de interés de préstamos a empresas; 24 M€ para empresas dentro de una cartera de 25 M€ para 2027.",
+      "for": "Pymes, grandes empresas y operadores agroalimentarios de la Comunitat Valenciana que necesiten financiar inversión o circulante (líneas IVF Pyme Inversión, Liquidez Anticrisis, Recuperación DANA y Agro Anticrisis). Las condiciones y fechas de cada línea se publicarán en el IVF.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://comunica.gva.es/es/detalle?id=418805456&site=373422916",
+      "sources": [
+        [
+          "Valencia Extra (17-12-2026)",
+          "https://www.valenciaextra.com/es/sociedad/el-banco-publico-valenciano-moviliza-25-millones-para-abaratar-creditos-a-empresas-y-entidades-sociales-en-2027_607330_102.html"
+        ],
+        [
+          "Ecos de Valencia (18-12-2026)",
+          "https://ecosdevalencia.es/ayudas-del-ivf-financiar-empresas/"
+        ]
+      ],
+      "tool": "19_tesoreria_burn_rate_y_runway",
+      "checked": "2026-12-29"
     }
   ]
 }

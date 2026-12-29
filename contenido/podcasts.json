@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T05:53:27.588180+00:00",
+  "updated": "2026-12-29T05:51:03.021689+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+      "show": "Lenny's Podcast",
+      "lang": "EN",
+      "why": "Jeff Patton, autor de User Story Mapping, recuerda que lo esencial de crear producto no ha cambiado: la IA a menudo solo ayuda a hacer más rápido lo equivocado. Explica la diferencia entre lo que entregas, el resultado que cambia en el cliente y el impacto en el negocio.",
+      "tool": "39_experimentos_y_validacion_de_mvp",
+      "url": "https://podcasts.apple.com/us/podcast/a-grounding-conversation-on-what-ai-is-not-changing/id1627920305?i=1000807264174",
+      "published": "2026-12-13T00:00:00+00:00",
+      "added": "2026-12-29"
+    },
     {
       "title": "83. ¿Es más fácil emprender la segunda vez? - Xoul",
       "show": "Startupeando",

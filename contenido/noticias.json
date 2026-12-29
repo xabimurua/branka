@@ -1,6 +1,102 @@
 {
   "items": [
     {
+      "url": "/noticias/pickle-capta-73-millones-de-dolares-para-su-agente-de-ia-que-llama-ecacd38b.html",
+      "tag": "Inteligencia artificial",
+      "title": "Pickle capta 73 millones de dólares para su agente de IA que llama, reserva y compra por el usuario",
+      "body": "La startup de San Francisco, fundada por un equipo coreano y salida de Y Combinator, ha cerrado una Serie A de 73 millones de dólares tras pasar de unos 40.000 a más de un millón de usuarios mensuales en Corea en menos de dos meses.",
+      "lesson": "Un mercado pequeño y bien elegido puede servir de laboratorio: Pickle se construyó pensando en Estados Unidos, pero encontró tracción en Corea. Y en agentes que actúan en tu nombre, la confianza (pedir permiso antes de cada acción) es parte del producto, no un añadido.",
+      "action": "Elige una tarea repetitiva que hoy haces a mano para tus clientes (reservar, llamar, rellenar un formulario) y escribe en una página cómo la haría un agente y en qué punto exacto pediría confirmación al usuario.",
+      "tool": "35_evaluacion_de_asistentes_y_agentes_ia",
+      "sources": [
+        [
+          "Dealroom",
+          "https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/"
+        ],
+        [
+          "Ventureburn",
+          "https://ventureburn.com/pickle-raises-73m-series-a-ai-agent/"
+        ],
+        [
+          "Pulse 2.0",
+          "https://pulse2.com/pickle-raises-73-million-for-personal-ai-agent-that-completes-tasks-online/"
+        ]
+      ],
+      "paragraphs": [
+        "Pickle, una startup con sede en San Francisco creada en 2024 por un equipo coreano, ha levantado 73 millones de dólares en una Serie A. Según Dealroom, la ronda la lidera Altos Ventures, con la participación de HongShan, DSC Investment, Bass Ventures, Krew Capital y Three Body Partners, además de Y Combinator y NFX, que ya eran inversores. La empresa pasó por el programa de invierno de 2025 de Y Combinator.",
+        "Su producto es un agente personal de inteligencia artificial que hace tareas en webs y aplicaciones en nombre del usuario: hacer llamadas, reservar mesa en un restaurante, pedir cita médica o comprar por internet. Entre los usos que destaca la compañía está ayudar a personas con discapacidad visual a moverse por servicios digitales y a personas con discapacidad auditiva a hacer llamadas.",
+        "Lo llamativo son las cifras de uso. Pickle se pensó para el mercado estadounidense, pero abrió una beta en Corea del Sur en octubre y, según los datos de la propia empresa y de Y Combinator, pasó de unos 40.000 a más de un millón de usuarios activos mensuales en menos de dos meses. Lo ha hecho con un equipo de unas seis personas. Algunos medios recuerdan que estos datos no los ha verificado un tercero y que la empresa no ha publicado ingresos.",
+        "El dinero irá a mejorar las capacidades de la IA, reforzar la seguridad de los datos y cerrar acuerdos con plataformas, operadoras de telecomunicaciones y entidades financieras coreanas. Su consejero delegado, Daniel Park, insiste en que cada acción del agente está pensada para requerir la aprobación del usuario, porque sin ese control no habrá confianza suficiente para usar agentes a gran escala.",
+        "Pickle participa además, junto a empresas como Sierra o Meta, en el Personal Agent Protocol, un estándar abierto para que los agentes personales puedan interactuar con negocios. Es una señal de hacia dónde va el mercado: no basta con que el agente funcione, también tiene que poder hablar con los sistemas de las empresas de forma segura."
+      ],
+      "published": "2026-12-29T05:51:03.021689+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/oviva-compra-hellobetter-y-suma-la-salud-mental-a-su-plataforma-de-38053516.html",
+      "tag": "Impacto social",
+      "title": "Oviva compra HelloBetter y suma la salud mental a su plataforma de salud digital",
+      "body": "La suiza Oviva, especializada en tratar obesidad, diabetes tipo 2 e hipertensión, ha acordado comprar la alemana HelloBetter, que ofrece programas digitales para depresión, ansiedad, estrés o insomnio. El precio no se ha hecho público y el cierre se espera en el primer trimestre de 2027.",
+      "lesson": "En salud digital, la validación clínica y el reembolso público son un activo que se puede vender: HelloBetter llega a la compra con seis programas recetables en Alemania y decenas de ensayos. Construir pruebas de impacto desde el principio no es solo ética, también es estrategia de salida.",
+      "action": "Apunta qué evidencia tendría que ver un comprador o un financiador público para confiar en tu solución (datos, estudios, certificaciones) y elige un indicador de impacto que puedas empezar a medir este mes.",
+      "tool": "31_indicadores_de_impacto_social",
+      "sources": [
+        [
+          "Dealroom",
+          "https://dealroom.co/news/184297-oviva-buys-hellobetter-to-add-mental-healthcare-to-its-platform/"
+        ],
+        [
+          "Startup Researcher",
+          "https://www.startupresearcher.com/news/oviva-to-acquire-hellobetter-and-expand-mental-health-care"
+        ],
+        [
+          "Nelson Advisors (healthcare.digital)",
+          "https://www.healthcare.digital/single-post/nelson-advisors-beyond-obesity-and-diabetes-strategic-analysis-of-oviva-s-acquisition-of-hellobet"
+        ]
+      ],
+      "paragraphs": [
+        "Oviva, una empresa de salud digital con sede en Zúrich, ha anunciado la compra de HelloBetter, una compañía alemana de salud mental digital. No se han dado detalles económicos y la operación debería cerrarse en el primer trimestre de 2027. HelloBetter mantendrá su marca y su equipo directivo se incorporará a Oviva.",
+        "Oviva combina una aplicación certificada como producto sanitario con médicos, dietistas y especialistas en conducta para tratar la obesidad, la hipertensión y la diabetes tipo 2. Dice haber atendido a más de un millón y medio de personas en Alemania, Reino Unido y Suiza, y este año completó una ronda Serie D.",
+        "HelloBetter nació en 2015 a partir de investigación de la Universidad Leuphana y ofrece programas digitales para depresión, ansiedad, estrés, burnout, insomnio, dolor crónico o vaginismo. Seis de ellos están en la lista alemana de aplicaciones de salud que pueden recetar los médicos y que cubre el sistema público (DiGA). Más de 20.000 médicos los han prescrito y han ayudado a más de 175.000 personas.",
+        "Entre las dos empresas suman más de 370 publicaciones científicas, con más de 35 ensayos clínicos aleatorizados. Ese respaldo científico es uno de los puntos fuertes de la operación: permite a Oviva entrar en un área nueva con productos que ya están validados y reembolsados, en lugar de construirlos desde cero.",
+        "Hannes Klöpper, consejero delegado y cofundador de HelloBetter, explica que dentro de Oviva podrán llegar a muchas más personas. Para quien emprende en salud, la operación muestra cómo se está consolidando el sector en Europa: las plataformas grandes compran soluciones especializadas con evidencia para ofrecer una atención más completa."
+      ],
+      "published": "2026-12-29T05:51:03.021689+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/somebodymakeit-reune-mas-de-6-millones-de-coronas-para-su-platafor-16e628a5.html",
+      "tag": "Financiación",
+      "title": "SomebodyMakeIt reúne más de 6 millones de coronas para su plataforma de licencias con IA, con el fundador de Angry Birds",
+      "body": "La startup noruega, que usa IA para emparejar marcas con fabricantes y vendedores que las licencien, ha sumado más de 6 millones de coronas noruegas (unos 590.000 dólares) con Random Ventures, Peter Vesterbacka, Innovation Norway y business angels.",
+      "lesson": "Si los inversores de tu entorno dicen que es demasiado pronto, quizá no es tu idea, sino tu mapa de inversores. SomebodyMakeIt encontró mejor acogida en Finlandia que en Noruega, y combinó ángeles, un fondo pequeño y apoyo público.",
+      "action": "Haz una lista de 10 inversores fuera de tu ciudad o país que ya hayan invertido en tu sector o en tu fase, y anota qué tienen en común con tu proyecto antes de escribir a ninguno.",
+      "tool": "28_mapa_de_inversores_y_crm_de_ronda",
+      "sources": [
+        [
+          "Dealroom",
+          "https://dealroom.co/news/184917-angry-birds-founder-backs-oslo-licensing-startup-in-590k-raise/"
+        ],
+        [
+          "QUASA (en noruego)",
+          "https://quasa.io/no/media/somebodymakeit-henter-seks-millioner-til-ki-lisensiering"
+        ],
+        [
+          "IT BOLTWISE (en alemán)",
+          "https://www.it-boltwise.de/somebodymakeit-sammelt-590-000-us-dollar-fuer-ki-lizenzplattform.html"
+        ]
+      ],
+      "paragraphs": [
+        "SomebodyMakeIt, una startup noruega fundada por Tonje Brattås y Weronika Budnik, ha reunido más de 6 millones de coronas noruegas, unos 590.000 dólares. Entre quienes la respaldan están Random Ventures, el fondo de Peter Vesterbacka (cofundador de la empresa de Angry Birds), Innovation Norway y varios business angels. Según QUASA, esa cifra es el total captado desde la fundación, incluida la aportación pública, y no una única ampliación.",
+        "La empresa ha creado una plataforma que usa inteligencia artificial para conectar marcas con licenciatarios: fabricantes y socios comerciales que producen y venden productos con esa marca en otros mercados. Es una forma de que una marca crezca sin tener que montar fábrica ni red de distribución propia en cada país.",
+        "Su mayor acuerdo hasta ahora es un contrato de un año con Rights & Brands, que gestiona unas 50 propiedades, entre ellas los Mumin, Pippi Calzaslargas y The Beatles, para encontrar y evaluar licenciatarios. La plataforma dice haber iniciado 65 proyectos y entregado 435 productos en Noruega, Francia y Estados Unidos.",
+        "El modelo de negocio mezcla suscripciones con una comisión del 10 % sobre cada operación. Publicar y buscar socios es gratis; se paga cuando se firma un acuerdo, y la suscripción arranca en 30 euros al mes. El dinero servirá para escalar el software que une marcas con fabricantes y vendedores en distintos mercados.",
+        "Brattås ha contado que los fondos noruegos veían el proyecto demasiado inmaduro, demasiado temprano y con poco ingreso recurrente, y que en Finlandia encontraron una recepción más cálida. Es un recordatorio útil: el mismo proyecto puede encajar o no según el inversor, y buscar fuera del entorno inmediato puede abrir puertas."
+      ],
+      "published": "2026-12-29T05:51:03.021689+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/las-startups-espanolas-superan-los-5-000-millones-de-inversion-en--a1024120.html",
       "tag": "Financiación",
       "title": "Las startups españolas superan los 5.000 millones de inversión en 2026, pero 19 megarrondas se llevan el 70%",
