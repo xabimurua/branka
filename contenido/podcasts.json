@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T05:51:03.021689+00:00",
+  "updated": "2026-12-31T05:52:31.921052+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "250 millones en juego: la presión real del venture capital | Miguel Arias",
+      "show": "SeedRocket Podcast",
+      "lang": "ES",
+      "why": "El emprendedor e inversor Miguel Arias explica por qué mueren las startups, cómo decide un inversor antes de entrar en una empresa y qué aprendió sobre talento, cultura, elección de cofundadores y montar una compañía con agentes de IA.",
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "url": "https://podcasts.apple.com/au/podcast/250-millones-en-juego-la-presi%C3%B3n-real-del-venture-capital/id1464657775?i=1000807869993",
+      "published": "2026-12-16T15:30:00+00:00",
+      "added": "2026-12-31"
+    },
     {
       "title": "A grounding conversation on what AI is not changing | Jeff Patton",
       "show": "Lenny's Podcast",

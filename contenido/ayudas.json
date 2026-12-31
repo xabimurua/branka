@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -305,7 +305,7 @@
         ]
       ],
       "tool": "15_escenarios",
-      "checked": "2026-12-26"
+      "checked": "2026-12-31"
     },
     {
       "name": "Incentivos al inicio de actividad de nuevos autónomos",
@@ -723,7 +723,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31"
     },
     {
       "name": "ENISA Emprendedoras Digitales",
@@ -1499,7 +1499,7 @@
       "amount": "Del 10 % al 20 % de la inversión según tamaño (20 % micro, 18 % pequeña, 10 % mediana), hasta 400.000 € por empresa; 11 M€ en total.",
       "for": "Micro, pequeñas y medianas empresas industriales (manufactura, valorización de residuos, almacenaje y logística, información y comunicaciones) con establecimiento en Navarra que creen, amplíen, diversifiquen o transformen su producción. Inversión mínima de 15.000 € (micro), 50.000 € (pequeña) o 100.000 € (mediana) y no iniciada antes de pedir la ayuda.",
       "deadline": "2027-02-26",
-      "status": "abierta",
+      "status": "proxima",
       "url": "https://www.navarra.es/es/tramites/on/-/line/ayudas-a-la-inversion-en-pymes-industriales-2027",
       "sources": [
         [
@@ -1509,10 +1509,15 @@
         [
           "Ayming, ficha de la convocatoria 2027",
           "https://www.ayming.es/buscador-de-ayudas/ayudas-inversion-pymes-industriales-navarra/"
+        ],
+        [
+          "Iberley (BON 24-12-2026, Resolución 491E/2026)",
+          "https://www.iberley.es/subvenciones/ayudas-inversion-pymes-industriales-27215802"
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-29"
+      "checked": "2026-12-31",
+      "opens": "2027-01-11"
     },
     {
       "name": "Incorporación de socios trabajadores a cooperativas y sociedades laborales (convocatoria 2026)",
@@ -1559,6 +1564,72 @@
       ],
       "tool": "19_tesoreria_burn_rate_y_runway",
       "checked": "2026-12-29"
+    },
+    {
+      "name": "Ayudas para la sustitución de autónomos y cotizaciones durante la baja (convocatoria 2027)",
+      "org": "Comunidad de Madrid · Consejería de Economía, Hacienda y Empleo",
+      "scope": "Madrid",
+      "type": "Subvención",
+      "amount": "Hasta 1.250 €/mes por contratar un sustituto y hasta 1.606 €/mes de cuotas en los primeros 60 días de baja; 4 M€ en total, por orden de solicitud.",
+      "for": "Autónomos que trabajan en la Comunidad de Madrid (RETA o mutualidad alternativa). La línea de sustitución es para quien ha estado de baja por nacimiento, adopción, guarda o acogimiento, riesgo en embarazo o lactancia, o incapacidad temporal de más de 120 días y ha contratado a un demandante de empleo inscrito en Madrid. Cubre contrataciones y cuotas de 2026.",
+      "deadline": "2027-02-28",
+      "opens": "2027-01-01",
+      "status": "proxima",
+      "url": "https://www.comunidad.madrid/en/servicios/empleo/ayudas-personas-trabajadoras-autonomas-emprendedoras-entidades-economia-social",
+      "sources": [
+        [
+          "Comunidad de Madrid (nota de prensa, 11-11-2026)",
+          "https://www.comunidad.madrid/node/121782"
+        ],
+        [
+          "Comunidad de Madrid, portal de empleo",
+          "https://www.comunidad.madrid/en/servicios/empleo/ayudas-personas-trabajadoras-autonomas-emprendedoras-entidades-economia-social"
+        ]
+      ],
+      "tool": "19_tesoreria_burn_rate_y_runway",
+      "checked": "2026-12-31"
+    },
+    {
+      "name": "Ayudas al fomento y consolidación de empresas emergentes y digitales en Melilla 2026",
+      "org": "Ciudad Autónoma de Melilla · Consejería de Economía, Comercio, Innovación Tecnológica, Turismo y Fomento",
+      "scope": "Melilla",
+      "type": "Subvención",
+      "amount": "Línea 1: de 3.000 a 6.000 € (100% del gasto subvencionable). Línea 2: de 15.000 a 57.000 € (85% del presupuesto subvencionable). Sujeta a minimis.",
+      "for": "Empresas emergentes y digitales con un modelo de negocio escalable e impacto económico y en el empleo en Melilla (referencia a la Ley 28/2022 de startups). La línea 2 exige escritura de constitución inscrita en el Registro Mercantil. Los dos plazos de 2026 ya han cerrado; conviene estar atento a la próxima convocatoria.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://bomemelilla.es/bome/descargar/BOME-P-2026-1888.pdf",
+      "sources": [
+        [
+          "BOME nº 6371 (17-04-2026), convocatoria",
+          "https://bomemelilla.es/bome/descargar/BOME-P-2026-1888.pdf"
+        ],
+        [
+          "BOME nº 6371, texto complementario",
+          "https://bomemelilla.es/bome/descargar/BOME-P-2026-1894.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2026-12-31"
+    },
+    {
+      "name": "Creación y consolidación de empresas con potencial tecnológico y escalabilidad (INFO, 2026)",
+      "org": "Instituto de Fomento de la Región de Murcia (INFO)",
+      "scope": "Murcia",
+      "type": "Subvención",
+      "amount": "70% del gasto (base tecnológica) o 50% (innovadoras escalables), hasta 80.000 € por beneficiario; 2,2 M€ para 2026-2028 con fondos FEDER.",
+      "for": "Empresas innovadoras de nueva creación o en consolidación con centro de trabajo abierto en la Región de Murcia y actividad en las áreas prioritarias de la estrategia RIS4. El plazo de 2026 fue del 26 de mayo al 25 de julio; consulta en el INFO si habrá nueva convocatoria.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://www.institutofomentomurcia.es/es/web/portal/ayudas-y-subvenciones",
+      "sources": [
+        [
+          "Extracto BORM 25-05-2026 (BDNS 907274), reproducido por el Ayuntamiento de Cartagena",
+          "https://www.cartagena.es/gestion/documentos/96405.pdf"
+        ]
+      ],
+      "tool": "39_experimentos_y_validacion_de_mvp",
+      "checked": "2026-12-31"
     }
   ]
 }

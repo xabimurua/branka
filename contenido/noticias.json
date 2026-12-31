@@ -1,6 +1,102 @@
 {
   "items": [
     {
+      "url": "/noticias/indra-compra-la-tecnologia-de-graphext-la-startup-madrilena-que-co-d493fa74.html",
+      "tag": "Inteligencia artificial",
+      "title": "Indra compra la tecnología de Graphext, la startup madrileña que convierte datos complejos en mapas visuales con IA",
+      "body": "IndraMind, la filial de inteligencia artificial de Indra Group, ha acordado adquirir los activos tecnológicos de Graphext, una startup de Madrid fundada en 2019, junto a parte de su equipo especializado. No se ha comunicado el precio.",
+      "lesson": "Una salida no siempre es vender la empresa entera: a veces lo que más vale es el producto y el equipo. Si tu tecnología resuelve bien un problema concreto, puede encajar como pieza en la estrategia de un gran grupo aunque tu negocio no haya escalado al ritmo esperado.",
+      "action": "Escribe en una página qué partes de tu startup tendrían valor por sí solas (código, datos, propiedad intelectual, equipo) y comprueba que la propiedad de cada una está bien documentada a nombre de la empresa.",
+      "tool": "25_due_diligence_y_data_room",
+      "sources": [
+        [
+          "Indra Group",
+          "https://www.indragroup.com/en/news/indramind-acquires-graphexts-assets-to-expand-its-capabilities-in-terms-of-agentic-ai-and-advanced-data-analytics"
+        ],
+        [
+          "El Referente",
+          "https://elreferente.es/actualidad/indra-acuerda-la-compra-de-los-activos-tecnologicos-de-graphext-para-reforzar-su-division-de-inteligencia-artificial/"
+        ],
+        [
+          "EU-Startups",
+          "https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities/"
+        ]
+      ],
+      "paragraphs": [
+        "Indra Group ha anunciado que su filial IndraMind se quedará con los activos tecnológicos de Graphext, una empresa madrileña especializada en analizar y visualizar datos con inteligencia artificial. No es la compra de la sociedad completa, sino de sus productos: Graphext, Datoflow, Datocat y Achent, con sus desarrollos, plataformas, documentación y derechos de propiedad intelectual. Indra también incorporará a parte del talento especializado de la startup. Las condiciones económicas no se han hecho públicas.",
+        "Graphext nació en 2019 de la mano de Victoriano Izquierdo y Miguel Cantón, que antes habían montado Contexto, una startup de análisis de redes sociales. Su herramienta permite convertir grandes volúmenes de datos en mapas visuales de relaciones, comunidades y patrones sin necesidad de programar, combinando analítica de grafos con procesamiento del lenguaje natural, IA generativa y agentes. Según EU-Startups, tenía más de 13.000 usuarios y había captado más de 7 millones de euros, incluida una ronda semilla de 4,6 millones de dólares liderada por Hoxton Ventures en 2023.",
+        "IndraMind, creada por Indra en 2024 para desarrollar inteligencia artificial soberana, quiere usar esta tecnología para acelerar su hoja de ruta en IA analítica y agéntica. Los usos que plantea van desde la inteligencia empresarial y social hasta la de recursos estratégicos y nacional, con foco en infraestructuras críticas, seguridad y defensa, un terreno en el que el grupo factura más de 5.400 millones de euros al año.",
+        "Izquierdo explicó que su equipo lleva años trabajando en cómo ayudar a las personas a tomar decisiones muy complejas, y defendió que, aunque la IA automatiza buena parte del análisis, el diseño de la interfaz sigue siendo clave: quien decide necesita ver la información adecuada y bien presentada.",
+        "Para quien emprende, la operación muestra un tipo de salida cada vez más habitual en IA: la compra de activos y equipo por parte de un grupo grande que necesita capacidades concretas rápido. Tener la propiedad intelectual ordenada, el producto bien documentado y un equipo con conocimiento difícil de replicar es lo que hace posible ese tipo de acuerdo."
+      ],
+      "published": "2026-12-31T05:52:31.921052+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/la-sueca-rerun-capta-unos-33-millones-para-que-los-robots-puedan-r-0b16e9c0.html",
+      "tag": "Financiación",
+      "title": "La sueca Rerun capta unos 33 millones para que los robots puedan 'revisar' lo que vieron, según registros públicos",
+      "body": "Rerun, que desarrolla herramientas para guardar y visualizar los datos de sensores de robots, drones y vehículos autónomos, habría levantado 380 millones de coronas (unos 33 millones de euros) con una valoración que casi se triplica. La empresa no lo ha confirmado.",
+      "lesson": "Rerun empezó con software de código abierto que adoptaron grandes equipos de robótica y ahora vende una base de datos comercial encima. Regalar la herramienta que todo el mundo necesita y cobrar por la capa que resuelve el problema a escala es una vía probada para crear demanda antes de vender.",
+      "action": "Identifica qué parte de tu producto podrías ofrecer gratis o en abierto para atraer usuarios y cuál es la funcionalidad por la que un cliente grande pagaría; apúntalo como hipótesis de precio y pruébala con tres clientes.",
+      "tool": "40_estrategia_de_precios",
+      "sources": [
+        [
+          "EU-Startups",
+          "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples"
+        ],
+        [
+          "Breakit",
+          "https://www.breakit.se/artikel/48388/svenska-robot-doldisen-rerun-tar-in-380-miljoner-kronor"
+        ],
+        [
+          "Ventureburn",
+          "https://ventureburn.com/rerun-raises-36-million-for-robotics-physical-ai-data/"
+        ]
+      ],
+      "paragraphs": [
+        "El medio sueco Breakit ha revelado, a partir de documentos presentados en el registro mercantil de Suecia, que la startup de Estocolmo Rerun ha cerrado una ronda de unos 380 millones de coronas, alrededor de 33 millones de euros. La valoración rondaría los 1.700 millones de coronas, unos 151 millones de euros, lo que supone multiplicarla casi por tres. La compañía no ha confirmado la operación y la ampliación de capital, presentada el 14 de diciembre, seguía en revisión a finales de mes.",
+        "Según EU-Startups, el fondo estadounidense Spark Capital, uno de los primeros inversores de Anthropic, sería el principal participante, y su socia Natalie Vais entraría en el consejo; Ventureburn lo presenta directamente como líder de la ronda. Entre los inversores previos de Rerun están Point Nine, Costanoa Ventures, Seedcamp y Sunflower Capital. En marzo de 2025 la empresa ya había levantado una ronda semilla de 15,6 millones de euros liderada por Point Nine.",
+        "Rerun fue fundada en 2022 por Nikolaus West, Moritz Schiebold y Emil Ernerfeldt. Su software recoge, guarda, consulta y visualiza en una única línea de tiempo sincronizada los datos de cámaras y sensores, de forma que los ingenieros pueden reproducir lo que un robot vio e hizo. Combina herramientas de grabación y visualización de código abierto con una base de datos comercial, todavía en beta abierta. West lo resume así: cuando un robot choca contra una pared, necesitas ver el mundo a través de sus ojos.",
+        "Su herramienta abierta ya se usa en LeRobot, el proyecto de robótica de Hugging Face, y en equipos de empresas como Google, Meta, NVIDIA o Unitree, según Ventureburn. La ronda llega en un año en el que otras startups europeas de datos para la llamada IA física, como Encord, Worldmodeldata o LatentWorlds, también han captado financiación.",
+        "La lección para quien empieza es doble. Primero, que en las olas tecnológicas suele haber negocio en las herramientas que necesitan todos los que construyen, no solo en el producto final. Segundo, que una comunidad de usuarios técnicos ganada con software abierto puede ser el mejor argumento ante inversores antes incluso de tener grandes ingresos."
+      ],
+      "published": "2026-12-31T05:52:31.921052+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/la-fintech-espanola-sipay-supera-los-15-000-millones-en-pagos-proc-52a7af86.html",
+      "tag": "Emprendimiento",
+      "title": "La fintech española Sipay supera los 15.000 millones en pagos procesados en 2026 y entra en el piloto del euro digital",
+      "body": "La empresa de pagos fundada por José Luis Nevado ha procesado más de 15.000 millones de euros este año, más de un 20% que en 2025 y el doble que en 2024, y es uno de los 36 proveedores elegidos para el piloto del euro digital.",
+      "lesson": "Sipay crece combinando producto propio con compras pequeñas y bien elegidas (software para restauración, devolución de impuestos a turistas) que le abren nuevos clientes. Para una empresa de servicios, ampliar lo que vendes a quien ya te compra suele ser más barato que salir a buscar clientes nuevos.",
+      "action": "Haz una lista de tus diez mejores clientes y anota qué otro problema relacionado tienen que hoy resuelve otro proveedor; elige uno y pregunta a tres de ellos si te lo comprarían.",
+      "tool": "41_plan_comercial_y_embudo_de_ventas",
+      "sources": [
+        [
+          "El Referente",
+          "https://elreferente.es/startups/sipay-supera-los-15-000-millones-de-euros-en-pagos-procesados-y-crece-mas-de-un-20-en-2026/"
+        ],
+        [
+          "El Ecosistema Startup",
+          "https://ecosistemastartup.com/sipay-la-fintech-espanola-de-pagos-supera-15-000me/"
+        ],
+        [
+          "Forbes España",
+          "https://forbes.es/ultima-hora/1096505/sipay-supera-los-15-000-millones-de-euros-procesados-en-2026-con-un-crecimiento-superior-al-20/"
+        ]
+      ],
+      "paragraphs": [
+        "Sipay, la empresa española de pagos digitales dirigida por su fundador José Luis Nevado, cerrará 2026 con más de 15.000 millones de euros en pagos procesados. Es un volumen más de un 20% superior al de 2025 y el doble que el de 2024. Hay que tener en cuenta que se trata del valor de las transacciones que pasan por su plataforma, no de sus ingresos.",
+        "Entre enero y noviembre, frente al mismo periodo del año anterior, el número de operaciones creció un 22,6%, el de clientes activos un 21,4% y el de terminales activos un 19,3%. La compañía trabaja con más de un millar de clientes y espera que diciembre mantenga la tendencia.",
+        "Parte del crecimiento viene de operaciones corporativas. Este año Sipay compró el 48% restante de Sipos, una empresa de software de gestión y cobro para hostelería y restauración en la que había entrado en 2025, y se quedó con el 100%. También ha incorporado al grupo a Woonivers, especializada en la devolución digital de impuestos a viajeros. Además, ha llevado los pagos con Bizum desde el comercio electrónico hasta los terminales físicos de las tiendas.",
+        "El otro hito es el euro digital. A través de Uinku Payments, su entidad de pago autorizada por el Banco de España, Sipay es uno de los 36 proveedores de pago seleccionados para el piloto del Eurosistema, que arrancará en la segunda mitad de 2027 y durará unos doce meses. Su papel se centrará en que los comercios puedan aceptar el euro digital e integrarlo en sus puntos de venta, y para prepararlo ha firmado un acuerdo con KPMG.",
+        "Para quien emprende, el caso enseña que un negocio de infraestructura puede crecer de forma sostenida sumando capas de servicio alrededor del cliente que ya tiene, y que estar pendiente de los cambios regulatorios, como el euro digital, puede convertirse en una ventaja si te posicionas antes que tus competidores."
+      ],
+      "published": "2026-12-31T05:52:31.921052+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/pickle-capta-73-millones-de-dolares-para-su-agente-de-ia-que-llama-ecacd38b.html",
       "tag": "Inteligencia artificial",
       "title": "Pickle capta 73 millones de dólares para su agente de IA que llama, reserva y compra por el usuario",
