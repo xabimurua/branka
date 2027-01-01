@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -291,8 +291,7 @@
       "amount": "Ayudas directas de hasta 150.000 €",
       "for": "Autónomos y microempresas de hasta 9 personas con al menos 3 años de actividad en la Comunidad de Madrid y un plan de crecimiento a ejecutar en 18 meses. Plazo del 1 al 31 de enero de 2027; el crédito de 2026 se agotó en diciembre, así que conviene confirmar la dotación de 2027.",
       "deadline": "2027-01-31",
-      "opens": "2027-01-01",
-      "status": "proxima",
+      "status": "abierta",
       "url": "https://sede.comunidad.madrid/ayudas-becas-subvenciones/crecimiento-autonomos-microempresas",
       "sources": [
         [
@@ -407,7 +406,7 @@
       "amount": "Subvención a fondo perdido del 35 % de la inversión subvencionable, con un 5 % o 10 % adicional según criterios, para proyectos de entre 10.000 y 150.000 €",
       "for": "Autónomos y pymes que pongan en marcha una nueva actividad en Castilla y León dentro de los sectores admitidos. Se aceptan gastos desde el 1 de enero de 2026 y hay que solicitarla antes de terminar el proyecto. Se concede por orden de presentación hasta agotar fondos.",
       "deadline": "2026-12-31",
-      "status": "abierta",
+      "status": "cerrada",
       "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285638707227/Propuesta",
       "sources": [
         [
@@ -1356,7 +1355,7 @@
       "amount": "Hasta el 50 % de la inversión subvencionable en pequeñas empresas, el 40 % en medianas y el 30 % en grandes, con más intensidad en sectores prioritarios; inversión mínima de 25.000 €",
       "for": "Empresas, sobre todo pymes, que abran un centro de trabajo en Extremadura o amplíen, modernicen o trasladen uno existente. Modalidades: inversión por actividad, relevo generacional (continuidad de negocios por jubilación, incapacidad o fallecimiento del titular) y digitalización y empresa 4.0. La solicitud, electrónica, debe presentarse antes de empezar la inversión.",
       "deadline": "2026-12-31",
-      "status": "abierta",
+      "status": "cerrada",
       "url": "https://incentivos.extremaduraempresarial.es/",
       "sources": [
         [
@@ -1573,8 +1572,7 @@
       "amount": "Hasta 1.250 €/mes por contratar un sustituto y hasta 1.606 €/mes de cuotas en los primeros 60 días de baja; 4 M€ en total, por orden de solicitud.",
       "for": "Autónomos que trabajan en la Comunidad de Madrid (RETA o mutualidad alternativa). La línea de sustitución es para quien ha estado de baja por nacimiento, adopción, guarda o acogimiento, riesgo en embarazo o lactancia, o incapacidad temporal de más de 120 días y ha contratado a un demandante de empleo inscrito en Madrid. Cubre contrataciones y cuotas de 2026.",
       "deadline": "2027-02-28",
-      "opens": "2027-01-01",
-      "status": "proxima",
+      "status": "abierta",
       "url": "https://www.comunidad.madrid/en/servicios/empleo/ayudas-personas-trabajadoras-autonomas-emprendedoras-entidades-economia-social",
       "sources": [
         [
@@ -1630,6 +1628,99 @@
       ],
       "tool": "39_experimentos_y_validacion_de_mvp",
       "checked": "2026-12-31"
+    },
+    {
+      "name": "Bonos Impulsa de Internacionalización 2027",
+      "org": "Gobierno de Navarra, Servicio de Proyección Internacional (Plan Internacional de Navarra)",
+      "scope": "Navarra",
+      "type": "Subvención",
+      "amount": "Cubre el 60% de los gastos de internacionalización, hasta 15.000, 20.000 o 50.000 € según la facturación de 2025; presupuesto total de 1.009.000 €.",
+      "for": "Pymes dadas de alta en el IAE en Navarra con un producto, servicio o marca exportable y web corporativa en inglés. Financia consultoría y estudios de mercado, ferias y promoción, propiedad industrial, homologaciones y selección de personal para salir fuera, con gastos pagados en 2027. Concurrencia competitiva y régimen de minimis. La web oficial la marca como abierta, pero no publica fecha de cierre: confírmala antes de solicitar.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://www.planinternacionaldenavarra.es/es/bonos-impulsa-de-internacionalizacion",
+      "sources": [
+        [
+          "Plan Internacional de Navarra",
+          "https://www.planinternacionaldenavarra.es/es/bonos-impulsa-de-internacionalizacion"
+        ],
+        [
+          "Merca2 (11-11-2026)",
+          "https://www.merca2.es/2026/11/11/bonos-impulsa-navarra-internacionalizacion-pymes-2503193/"
+        ]
+      ],
+      "tool": "41_plan_comercial_y_embudo_de_ventas",
+      "checked": "2027-01-01"
+    },
+    {
+      "name": "Préstec Participatiu Cultura (ICEC e ICF)",
+      "org": "Institut Català de les Empreses Culturals (ICEC) e Institut Català de Finances (ICF)",
+      "scope": "Cataluña",
+      "type": "Préstamo",
+      "amount": "Préstamo participativo de 40.000 a 200.000 € a 3-5 años, con hasta 2 años de carencia e interés ligado a resultados.",
+      "for": "Empresas culturales digitales constituidas en los últimos cuatro años, con sede social u operativa en Cataluña y un proyecto de crecimiento o de servicios digitales interactivos (apps, videojuegos, plataformas o distribución online) viable y escalable. Financia activo fijo o circulante y se solicita en el Espai Client del ICF.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://integracio.icf.gencat.cat/en/prestecs/cultura-esports/prestec-participatiu-cultura",
+      "sources": [
+        [
+          "ICF: Préstec Participatiu Cultura",
+          "https://integracio.icf.gencat.cat/en/prestecs/cultura-esports/prestec-participatiu-cultura"
+        ],
+        [
+          "ICF: catálogo de préstamos",
+          "https://integracio.icf.gencat.cat/en/prestecs"
+        ]
+      ],
+      "tool": "18_mapa_de_financiacion",
+      "checked": "2027-01-01"
+    },
+    {
+      "name": "Bonificación del tipo de interés de préstamos para autónomos 2026 (Canarias)",
+      "org": "Gobierno de Canarias, Dirección General de Autónomos",
+      "scope": "Canarias",
+      "type": "Subvención",
+      "amount": "Rebaja de 2 puntos al año (2,5 si tienes menos de 45 años) del interés durante hasta 3 años, en préstamos de inversión de hasta 500.000 €.",
+      "for": "Personas autónomas o mutualistas con domicilio fiscal y actividad en Canarias que tengan un préstamo de inversión avalado por AvalCanarias SGR, estén al corriente con Hacienda y la Seguridad Social y mantengan la actividad tres años. El plazo de 2026 fue del 10 de julio al 30 de octubre; consulta si habrá convocatoria en 2027.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://sede.gobiernodecanarias.org/sede/tramites/10934",
+      "sources": [
+        [
+          "Sede del Gobierno de Canarias, trámite 10934",
+          "https://sede.gobiernodecanarias.org/sede/tramites/10934"
+        ],
+        [
+          "BOC n.º 127, 26-06-2026 (bases)",
+          "https://www.gobiernodecanarias.org/boc/2026/127/2222.html"
+        ]
+      ],
+      "tool": "19_tesoreria_burn_rate_y_runway",
+      "checked": "2027-01-01"
+    },
+    {
+      "name": "Fomento de iniciativas empresariales y competitividad en La Gomera 2026",
+      "org": "Cabildo Insular de La Gomera",
+      "scope": "Canarias",
+      "area": "La Gomera",
+      "type": "Subvención",
+      "amount": "Hasta el 55% del gasto, con un máximo de 6.000 € por beneficiario (gasto mínimo 2.000 €); 1 M€ en total, 300.000 € para negocios nuevos.",
+      "for": "Autónomos, microempresas y pequeñas empresas (también comunidades de bienes, cooperativas y sociedades civiles) con domicilio fiscal y actividad en La Gomera. La línea 1 es para negocios que empezaron entre el 23-11-2023 y el 31-12-2024 y cubre cuota de autónomo, alquiler o equipos. La convocatoria de 2026 ya cerró; es anual, consulta la siguiente en el Cabildo.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/885475/document/1397278",
+      "sources": [
+        [
+          "BDNS 885475, extracto de la convocatoria",
+          "https://www.pap.hacienda.gob.es/bdnstrans/GE/es/convocatoria/885475/document/1397278"
+        ],
+        [
+          "Cabildo de La Gomera, bases (BOP n.º 9, 21-01-2026)",
+          "https://www.lagomera.es/media/Industria/subvencion-pymes-2026/bases-reguladoras-subvenciones-pymes.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2027-01-01"
     }
   ]
 }

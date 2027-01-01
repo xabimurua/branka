@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T05:52:31.921052+00:00",
+  "updated": "2027-01-01T06:00:20.657072+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "20VC: 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense and Are BS | with Ed Lando",
+      "show": "The Twenty Minute VC (20VC)",
+      "lang": "EN",
+      "why": "El business angel Ed Lando comparte lo aprendido en unas 1.000 inversiones: cómo mira las valoraciones, por qué critica los fondos pre-semilla y qué le enseñó dejar pasar Etched y Hugging Face. Útil para entender cómo decide quien firma tu primer cheque.",
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "url": "https://metacast.app/podcast/the-twenty-minute-vc-20vc-venture-capital-startup/KqRhhx0o/20vc-10-investing-lessons-from-1-000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are/bF94v5Sq",
+      "published": "2026-12-19T00:00:00+00:00",
+      "added": "2027-01-01"
+    },
     {
       "title": "250 millones en juego: la presión real del venture capital | Miguel Arias",
       "show": "SeedRocket Podcast",
