@@ -1,6 +1,98 @@
 {
   "items": [
     {
+      "url": "/noticias/las-startups-catalanas-captan-unos-1-573-millones-en-2026-y-id-fin-63acc7d0.html",
+      "tag": "Financiación",
+      "title": "Las startups catalanas captan unos 1.573 millones en 2026 y ID Finance lidera con una ronda de 545 millones",
+      "body": "Según el ranking anual de Expansión, la inversión en startups catalanas (sin biotech) creció un 63% en 2026. Las operaciones de más de 50 millones se llevaron el 80% del dinero.",
+      "lesson": "Cuando casi todo el capital va a unas pocas megarrondas, la cifra récord no dice mucho de lo fácil que es levantar una ronda pequeña. Además, la mayor operación del año fue sobre todo deuda: el capital riesgo no es la única palanca para crecer.",
+      "action": "Haz una lista de tus fuentes de financiación posibles (capital, deuda bancaria, préstamos participativos, ayudas públicas) y apunta al lado de cada una qué requisito te falta cumplir hoy.",
+      "tool": "18_mapa_de_financiacion",
+      "sources": [
+        [
+          "El Ecosistema Startup",
+          "https://ecosistemastartup.com/id-finance-y-open-cosmos-lideran-la-inversion-en-catalunya/"
+        ],
+        [
+          "Beloud",
+          "https://www.beloud.com/news/155112228"
+        ]
+      ],
+      "paragraphs": [
+        "El ranking anual de Expansión, recogido el 1 de enero por varios medios, cifra en unos 1.573 millones de euros lo que captaron en 2026 las startups catalanas, sin contar las biotecnológicas. Es un 63% más que el año anterior, en un año de récord para el conjunto de España.",
+        "El dinero se repartió de forma muy desigual. Las rondas de más de 50 millones concentraron el 80% del total, y hubo menos operaciones. Dicho de otro modo: el crecimiento viene sobre todo de unas pocas empresas ya maduras y no de una subida general de las rondas iniciales.",
+        "Encabeza el ranking ID Finance, la fintech de Barcelona detrás de la app Plazo, con 545 millones. Según El Periódico, citado por El Ecosistema Startup, unos 500 millones son deuda estructurada y unos 45 millones capital. Le sigue Open Cosmos, con 300 millones para fabricar más satélites. Después vienen Stark Future con 150 millones y Factorial con 129.",
+        "Conviene tomar estas cifras como orientativas: los balances de fin de año cambian según cómo cuente cada medio qué es una startup y qué operaciones incluye, y otros análisis publicados estos días dan totales algo distintos para Barcelona y Cataluña.",
+        "Para quien empieza, la lección principal es que la mayor operación del año fue sobre todo deuda. Una empresa con ingresos recurrentes y una cartera de clientes predecible puede financiar su crecimiento con préstamos en vez de ceder capital. Para llegar a ese punto hace falta tener métricas sólidas mucho antes."
+      ],
+      "published": "2027-01-02T05:59:13.600143+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/las-startups-de-ee-uu-captan-un-record-de-618-500-millones-de-dola-03a26b50.html",
+      "tag": "Mercado",
+      "title": "Las startups de EE. UU. captan un récord de 618.500 millones de dólares en 2026 y la IA se lleva el 80%",
+      "body": "Los datos preliminares de PitchBook muestran que la inversión en startups estadounidenses casi se duplicó en 2026. En el cuarto trimestre, la ronda de 10.000 millones de Blue Origin explica más de la mitad del crecimiento.",
+      "lesson": "Los totales récord esconden una concentración extrema: unas pocas rondas gigantes de IA inflan la media. El dinero que llega a las rondas pequeñas no crece al mismo ritmo, así que conviene planificar la tuya con prudencia.",
+      "action": "Revisa tu plan de ronda y calcula cuántos meses puedes aguantar si la ronda tarda el doble de lo previsto. Adapta el plan a ese escenario.",
+      "tool": "21_estrategia_de_ronda_de_inversion",
+      "sources": [
+        [
+          "GeekWire",
+          "https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/"
+        ],
+        [
+          "Trending Topics",
+          "https://www.trendingtopics.eu/us-startups-record-2026-europe-china-comparison/"
+        ],
+        [
+          "AI Brief",
+          "https://dailyaibrief.com/news/ai-companies-80-percent-record-us-startup-funding-2026-pitchbook-uuXklg5g"
+        ]
+      ],
+      "paragraphs": [
+        "Según datos preliminares de PitchBook publicados el 1 de enero, las startups de Estados Unidos captaron en 2026 un récord de 618.500 millones de dólares, casi el doble que en 2025. Las empresas de IA se llevaron el 80% de ese dinero, y más del 40% del total entró en el primer trimestre.",
+        "En el cuarto trimestre, las startups estadounidenses sumaron 96.900 millones, un 22% más que un año antes. GeekWire explica que la primera ronda externa de Blue Origin, de 10.000 millones y con una valoración de más de 140.000 millones, causó más de la mitad de esa subida: sin ella, el crecimiento se habría quedado en torno al 10%.",
+        "Las mayores operaciones del mundo, según la lista de PitchBook, fueron Isomorphic Labs (5.000 millones), Databricks (4.000 millones) y Cognition, Ramp y Baseten (3.000 millones cada una). OpenAI no entra en esa clasificación: según lo publicado, en noviembre cerró la primera parte de una ronda de 11.000 millones que aún no ha terminado.",
+        "Trending Topics compara estas cifras con otras regiones. Usando datos de KPMG de enero a septiembre, Estados Unidos sumaba unos 516.000 millones de dólares, China 81.000 y Europa 80.000, casi lo mismo que Europa en todo 2025. El medio cita también a Atomico, según la cual el peso de Europa en la inversión mundial ha caído al 9,4%, frente al 20% de 2022.",
+        "Para un emprendedor español o europeo, la conclusión es que hay mucho dinero, pero muy concentrado en IA y en unas pocas empresas enormes. El informe completo de PitchBook y la NVCA, previsto para la semana siguiente, dará más detalle del resto del mercado. Mientras tanto, conviene no suponer que la euforia de los titulares llega también a las rondas semilla."
+      ],
+      "published": "2027-01-02T05:59:13.600143+00:00",
+      "generated_with_ai": true
+    },
+    {
+      "url": "/noticias/la-chilena-kauel-levanta-28-millones-con-ia-que-vigila-oleoductos--787c086f.html",
+      "tag": "Inteligencia artificial",
+      "title": "La chilena Kauel levanta 28 millones con IA que vigila oleoductos y sus fundadores siguen teniendo el 70%",
+      "body": "Kauel, que detecta fugas y averías en ductos y líneas eléctricas con visión artificial, cerró una Serie B de 28 millones de dólares con una valoración de 350 millones. Solo ha cedido un 8% de la empresa.",
+      "lesson": "Llegar a una ronda siendo ya rentable deja a los fundadores negociar desde una posición fuerte: ceden poco capital y mantienen el control. Aplicar IA a un problema caro y concreto de la industria también permite cobrar contratos grandes y recurrentes.",
+      "action": "Calcula cuánto de la empresa conservarías tras tus próximas dos rondas con el ritmo de dilución actual. Fija un mínimo que no quieras bajar.",
+      "tool": "23_cap_table_y_dilucion",
+      "sources": [
+        [
+          "Diario Financiero",
+          "https://www.df.cl/df-lab/tech-empresas/kauel-tecnologica-chilena-que-vigila-oleoductos-con-ia-cierra-ronda-para"
+        ],
+        [
+          "Enter.co",
+          "https://www.enter.co/startups/kauel-levanta-28-millones-serie-b/"
+        ],
+        [
+          "Diario Semilla",
+          "https://diariosemilla.es/noticias/kauel-serie-b-28-millones-valoracion-350-millones/"
+        ]
+      ],
+      "paragraphs": [
+        "Kauel, una tecnológica nacida en Chile hace unos 20 años, ha cerrado una Serie B de 28 millones de dólares. La lidera el fondo californiano A4X4 Investment Fund, con Portfolia Rising America Fund III y Portfolia SPV 4. Según su consejero delegado, Edmundo Casas, la operación valora la empresa en 350 millones de dólares después de la ronda.",
+        "Los nuevos inversores se quedan con el 8% de la compañía, y los tres fundadores (Casas, Cristián Romero y Alejandra Mustakis) mantienen cerca del 70%. Casas dice que la valoración duplica la anterior. Enter.co matiza que, frente a los 200 millones de 2024, la subida es del 75%, y recuerda rondas anteriores de 3 millones en 2018 y 14 millones en 2023, según Forbes Chile.",
+        "Su plataforma, Kauel Matrix, reúne datos de drones, satélites, cámaras y sensores para detectar fugas de metano, corrosión y fallos eléctricos. La empresa dice usar unos 25.000 modelos de IA y haber revisado más de 40.000 kilómetros de ductos y líneas. Entre sus clientes en Chile están ENAP, Antofagasta Minerals, Enel, Sonacol y Electrogas.",
+        "Cobra un pago inicial por la implantación y después una cuota mensual, y según Diario Financiero sus contratos van de 5 a 72 millones de dólares. Casas asegura que la empresa es rentable, que factura unos 60 millones de dólares y que quiere superar los 200 millones en ventas en 2031. Estas cifras las da la propia empresa y no proceden de cuentas auditadas.",
+        "El 90% del plan ligado a la ronda se dedicará a conseguir contratos en Texas, donde tiene su oficina de operaciones en Houston. Además, la empresa abrió una oficina en Irlanda para atender España e Italia y empezará a operar en Brasil en enero. Casas dice que ha rechazado ofertas de compra de 200 millones porque quiere llegar a valer más de 1.000 millones."
+      ],
+      "published": "2027-01-02T05:59:13.600143+00:00",
+      "generated_with_ai": true
+    },
+    {
       "url": "/noticias/vocals-capta-1-3-millones-para-dar-a-los-tecnicos-de-mantenimiento-ca748b1c.html",
       "tag": "Inteligencia artificial",
       "title": "Vocals capta 1,3 millones para dar a los técnicos de mantenimiento un asistente de voz con IA",

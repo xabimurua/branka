@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T06:00:20.657072+00:00",
+  "updated": "2027-01-02T05:59:13.600143+00:00",
   "podcasts": [
     {
       "name": "Startups for the Rest of Us",
@@ -81,6 +81,16 @@
     }
   ],
   "episodes": [
+    {
+      "title": "Emprender y escalar negocios globales desde Dubái – con Xavier Anglada de Accenture",
+      "show": "Growth: el podcast de Product Hackers",
+      "lang": "ES",
+      "why": "Xavier Anglada (Accenture Middle East, cofundador de Delta Partners) cuenta cómo pasó de la pastelería familiar a crear una consultora global: escalar en mercados emergentes, atraer talento internacional y superar crisis de capital.",
+      "tool": "18_mapa_de_financiacion",
+      "url": "https://podcasts.apple.com/es/podcast/emprender-y-escalar-negocios-globales-desde-dub%C3%A1i-con/id1236733939?i=1000808669304",
+      "published": "2026-12-22T00:00:00+00:00",
+      "added": "2027-01-02"
+    },
     {
       "title": "20VC: 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense and Are BS | with Ed Lando",
       "show": "The Twenty Minute VC (20VC)",

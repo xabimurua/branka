@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
       "name": "Ekintzaile 2026",
@@ -22,7 +22,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-11-23"
+      "checked": "2027-01-02"
     },
     {
       "name": "ENISA Jóvenes Emprendedores",
@@ -79,10 +79,10 @@
       "org": "Lanbide · Gobierno Vasco",
       "scope": "Euskadi",
       "type": "Subvención",
-      "amount": "Ayudas al establecimiento y a la consolidación de la actividad",
-      "for": "Personas que inician una actividad empresarial o la han iniciado recientemente en Euskadi. Consulta en la ficha oficial el plazo y los requisitos.",
-      "deadline": null,
-      "status": "consultar",
+      "amount": "Idea empresarial 2.000 €, establecimiento 3.500 € (con inversión mínima de 5.000 €) y consolidación 2.500 €, con un 15 % más para menores de 30 años y otro 15 % para mujeres.",
+      "for": "Personas que inician una actividad empresarial o la han iniciado recientemente en Euskadi. En 2026 las líneas de establecimiento y consolidación cerraron el 30-10-2026 y la de idea empresarial el 20-11-2026; es anual, consulta la próxima convocatoria en Lanbide.",
+      "deadline": "2026-10-30",
+      "status": "cerrada",
       "url": "https://www.euskadi.eus/servicios/1102125",
       "sources": [
         [
@@ -92,10 +92,14 @@
         [
           "Euskadi.eus",
           "https://www.euskadi.eus/servicios/1102124"
+        ],
+        [
+          "BOPV nº 187 (30-09-2026), Resolución de Lanbide",
+          "https://www.euskadi.eus/bopv2/datos/2026/09/2604054a.pdf"
         ]
       ],
       "tool": "14_plan_negocio",
-      "checked": "2026-11-23"
+      "checked": "2027-01-02"
     },
     {
       "name": "NEOTEC 2026",
@@ -141,7 +145,7 @@
         ]
       ],
       "tool": "13_okrs",
-      "checked": "2026-11-23"
+      "checked": "2027-01-02"
     },
     {
       "name": "Txekintek 2026 (creación y desarrollo empresarial)",
@@ -164,7 +168,7 @@
         ]
       ],
       "tool": "09_business_model_canvas",
-      "checked": "2026-11-23",
+      "checked": "2027-01-02",
       "area": "Gipuzkoa"
     },
     {
@@ -188,7 +192,7 @@
         ]
       ],
       "tool": "14_plan_negocio",
-      "checked": "2026-11-23",
+      "checked": "2027-01-02",
       "area": "Bizkaia"
     },
     {
@@ -373,7 +377,7 @@
         ]
       ],
       "tool": "09_business_model_canvas",
-      "checked": "2026-12-24"
+      "checked": "2027-01-02"
     },
     {
       "name": "Subvención para la promoción del empleo autónomo 2026",
@@ -419,7 +423,7 @@
         ]
       ],
       "tool": "14_plan_negocio",
-      "checked": "2026-12-21"
+      "checked": "2027-01-02"
     },
     {
       "name": "Subvenciones para la promoción del empleo autónomo 2026",
@@ -465,7 +469,7 @@
         ]
       ],
       "tool": "14_plan_negocio",
-      "checked": "2026-11-24"
+      "checked": "2027-01-02"
     },
     {
       "name": "Ayudas al autoempleo 2026-2027: Programa I, establecimiento como autónomo",
@@ -614,7 +618,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-23"
+      "checked": "2027-01-02"
     },
     {
       "name": "EMPRECAN Plus y EMPLEA (ayudas permanentes a empresas de nueva creación)",
@@ -637,7 +641,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-25"
+      "checked": "2027-01-02"
     },
     {
       "name": "Línea de ayudas CAIB-ISBA 2026-2027",
@@ -769,7 +773,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-18"
+      "checked": "2027-01-02"
     },
     {
       "name": "Impulso Emprendedor, XIV edición (2026)",
@@ -966,7 +970,7 @@
         ]
       ],
       "tool": "14_plan_negocio",
-      "checked": "2026-12-21"
+      "checked": "2027-01-02"
     },
     {
       "name": "Mercat-PoC: garantías para spin-offs de investigación 2024-2027",
@@ -1050,7 +1054,7 @@
         ]
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
-      "checked": "2026-12-23"
+      "checked": "2027-01-02"
     },
     {
       "name": "FIE 2026: préstamos bonificados con entidad colaboradora (IBERAVAL)",
@@ -1069,7 +1073,7 @@
         ]
       ],
       "tool": "18_mapa_de_financiacion",
-      "checked": "2026-12-23"
+      "checked": "2027-01-02"
     },
     {
       "name": "Ayudas a la contratación indefinida FSE+, 7ª convocatoria (2027)",
@@ -1189,7 +1193,7 @@
         ]
       ],
       "tool": "39_experimentos_y_validacion_de_mvp",
-      "checked": "2026-12-25"
+      "checked": "2027-01-02"
     },
     {
       "name": "Cuota Cero para personas autónomas que inician actividad",
@@ -1212,7 +1216,7 @@
         ]
       ],
       "tool": "19_tesoreria_burn_rate_y_runway",
-      "checked": "2026-12-25"
+      "checked": "2027-01-02"
     },
     {
       "name": "Línea de préstamos participativos en coinversión IVF-FEDER para startups",
@@ -1235,7 +1239,7 @@
         ]
       ],
       "tool": "21_estrategia_de_ronda_de_inversion",
-      "checked": "2026-12-29"
+      "checked": "2027-01-02"
     },
     {
       "name": "Subvenciones a proyectos de innovación social en Canarias, procedimiento 2028",
@@ -1322,7 +1326,7 @@
         ]
       ],
       "tool": "17_impacto_positivo",
-      "checked": "2026-12-26"
+      "checked": "2027-01-02"
     },
     {
       "name": "EIC Accelerator Challenges 2027",
@@ -1488,7 +1492,7 @@
         ]
       ],
       "tool": "32_mapa_de_procesos_para_automatizar_con_ia",
-      "checked": "2026-12-28"
+      "checked": "2027-01-02"
     },
     {
       "name": "Ayudas a la inversión en pymes industriales 2027",
@@ -1562,7 +1566,7 @@
         ]
       ],
       "tool": "19_tesoreria_burn_rate_y_runway",
-      "checked": "2026-12-29"
+      "checked": "2027-01-02"
     },
     {
       "name": "Ayudas para la sustitución de autónomos y cotizaciones durante la baja (convocatoria 2027)",
@@ -1721,6 +1725,72 @@
       ],
       "tool": "26_subvenciones_y_financiacion_publica",
       "checked": "2027-01-01"
+    },
+    {
+      "name": "Ayudas para apoyar a las personas emprendedoras en el Nordeste de Segovia 2026",
+      "org": "Junta de Castilla y León · FAFECYL (Consejería de Industria, Universidades, Empleo y Comercio)",
+      "scope": "Castilla y León",
+      "area": "Nordeste de Segovia",
+      "type": "Subvención",
+      "amount": "15.000 € fijos por persona que se establezca como autónoma en un municipio del Nordeste de Segovia.",
+      "for": "Personas desempleadas e inscritas como demandantes de empleo que se den de alta en el RETA o en una mutualidad entre el 15/12/2025 y el 31/12/2026, con centro de trabajo en un municipio del anexo II. Deben mantener el alta y el centro 2 años e invertir al menos 5.000 € (sin IVA) alrededor de la fecha de alta. No vale haber sido autónomo en los 6 meses anteriores. Es incompatible con otras ayudas ligadas al alta.",
+      "deadline": "2027-01-15",
+      "status": "abierta",
+      "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285649572734/Propuesta",
+      "sources": [
+        [
+          "Tramita Castilla y León (extracto BOCyL 16-06-2026, BDNS 912206)",
+          "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285649572734/Propuesta"
+        ],
+        [
+          "BIDECYL, Junta de Castilla y León",
+          "https://servicios3.jcyl.es/enbo/siau/contenido/Nk5FTlNoTzFyNjl1NUtha2VlTW1xY1FhV0RXMFFpT09qWlUvc1ZKRkNFYz0="
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2027-01-02"
+    },
+    {
+      "name": "Plan de Consolidación del Trabajo Autónomo, 6ª convocatoria (2027)",
+      "org": "ADER · Gobierno de La Rioja",
+      "scope": "La Rioja",
+      "type": "Subvención",
+      "amount": "Pago único de 2.100 € (de 30 a 59 años) o 2.700 € (menores de 30 y mayores de 60); 1,9 M€ en total.",
+      "for": "Personas autónomas de La Rioja dadas de alta en el RETA (en cualquier modalidad, incluidos autónomos colaboradores y societarios) o mutualistas, con más de un año de alta al solicitar y que no hayan cobrado esta ayuda en la legislatura. Pensada sobre todo para quienes se dieron de alta en 2025 o 2026 y no pudieron entrar en las cinco convocatorias anteriores. El Gobierno de La Rioja prevé publicarla en el primer trimestre de 2027, sin fecha oficial aún, y se pedirá con formulario electrónico en la web de la ADER.",
+      "deadline": null,
+      "status": "consultar",
+      "url": "https://www.larioja.org/innovacion/es/noticias/noticia-innovacion/consejo-gobierno-autoriza-ader-gasto-1-9-millones-euros-sex",
+      "sources": [
+        [
+          "Gobierno de La Rioja (24-11-2026)",
+          "https://www.larioja.org/innovacion/es/noticias/noticia-innovacion/consejo-gobierno-autoriza-ader-gasto-1-9-millones-euros-sex"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2027-01-02"
+    },
+    {
+      "name": "Subvención al fomento del inicio de actividad como autónomo (EMCAN)",
+      "org": "Servicio Cántabro de Empleo (EMCAN) · Gobierno de Cantabria",
+      "scope": "Cantabria",
+      "type": "Subvención",
+      "amount": "De 2.000 a 5.400 € a tanto alzado según edad y sexo, con incrementos por colectivo, municipio y actividad; hasta 16.920 € en total.",
+      "for": "Personas desempleadas que se den de alta como autónomas (RETA, otro régimen por cuenta propia o mutualidad) en Cantabria, y personas residentes fuera de España que vuelvan a Cantabria para establecerse. Hace falta un informe de viabilidad: se solicita en los dos meses siguientes al informe y siempre antes del alta. Es incompatible con la subvención de cuotas para perceptores de paro.",
+      "deadline": null,
+      "status": "permanente",
+      "url": "https://autonomos.cantabria.es/w/ayudas-para-el-fomento-del-inicio-de-actividad",
+      "sources": [
+        [
+          "Autónomos Cantabria (Gobierno de Cantabria)",
+          "https://autonomos.cantabria.es/w/ayudas-para-el-fomento-del-inicio-de-actividad"
+        ],
+        [
+          "Decreto 70/2024 (BOC 24-09-2024), modificación de las bases del Decreto 35/2023",
+          "https://autonomos.cantabria.es/wp-content/uploads/2024/10/2-MODIFICACION-BASES.pdf"
+        ]
+      ],
+      "tool": "26_subvenciones_y_financiacion_publica",
+      "checked": "2027-01-02"
     }
   ]
 }
